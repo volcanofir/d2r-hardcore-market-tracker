@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-29T07:47:54.241252+00:00",
+  "updated_at": "2026-11-29T17:56:33.706346+00:00",
   "forum": "https://forums.d2jsp.org/forum.php?f=123&c=2",
   "topic_count": 0,
   "cached_topics": 4401,
-  "parsed_topics": 4400,
-  "completed_topics": 3358,
-  "parsed_this_run": 0,
-  "sample_count": 1036,
+  "parsed_topics": 4401,
+  "completed_topics": 3371,
+  "parsed_this_run": 13,
+  "sample_count": 1033,
   "legacy_sample_count": 0,
   "market": [
     {
@@ -2467,7 +2467,7 @@
       "iso_fg": 20.0,
       "ft_fg": 20.0,
       "trade_fg": 17.5,
-      "samples": 84,
+      "samples": 83,
       "confidence": "high",
       "last_seen_at": "2026-11-28T23:44:32.337954+00:00",
       "sources": [
@@ -2484,20 +2484,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/28 08:41"
-        },
-        {
-          "kind": "rune",
-          "id": "Um",
-          "label": "Um",
-          "side": "ft",
-          "price_fg": 10.0,
-          "title": "Vtmatt Ft List With Bins",
-          "url": "https://forums.d2jsp.org/topic.php?t=110787212&f=123",
-          "observed_at": "2026-11-28T23:43:14.273034+00:00",
-          "topic_date": "2026-11-28",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/11/28 16:13"
         },
         {
           "kind": "rune",
@@ -2800,6 +2786,20 @@
           "side": "unknown",
           "price_fg": 55.0,
           "title": "Runes & Items",
+          "url": "https://forums.d2jsp.org/topic.php?t=110701170&f=123",
+          "observed_at": "2026-11-20T02:23:41.923129+00:00",
+          "topic_date": "2026-11-19",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/19 14:07"
+        },
+        {
+          "kind": "rune",
+          "id": "Um",
+          "label": "Um",
+          "side": "trade",
+          "price_fg": 55.0,
+          "title": "Runes & Items · T4T/sold signal",
           "url": "https://forums.d2jsp.org/topic.php?t=110701170&f=123",
           "observed_at": "2026-11-20T02:23:41.923129+00:00",
           "topic_date": "2026-11-19",
@@ -7927,7 +7927,7 @@
       "iso_fg": 25.0,
       "ft_fg": 10.0,
       "trade_fg": 8.0,
-      "samples": 47,
+      "samples": 46,
       "confidence": "high",
       "last_seen_at": "2026-11-28T23:44:50.808337+00:00",
       "sources": [
@@ -7944,20 +7944,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/28 13:00"
-        },
-        {
-          "kind": "rune",
-          "id": "Pul",
-          "label": "Pul",
-          "side": "ft",
-          "price_fg": 8.33,
-          "title": "Vtmatt Ft List With Bins",
-          "url": "https://forums.d2jsp.org/topic.php?t=110787212&f=123",
-          "observed_at": "2026-11-28T23:43:14.273034+00:00",
-          "topic_date": "2026-11-28",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/11/28 16:13"
         },
         {
           "kind": "rune",
@@ -8266,6 +8252,20 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/3 07:59"
+        },
+        {
+          "kind": "rune",
+          "id": "Pul",
+          "label": "Pul",
+          "side": "trade",
+          "price_fg": 5.0,
+          "title": "Runes · T4T/sold signal",
+          "url": "https://forums.d2jsp.org/topic.php?t=110559295&f=123",
+          "observed_at": "2026-11-04T17:18:22.912028+00:00",
+          "topic_date": "2026-11-03",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/3 07:59"
         }
       ]
     },
@@ -8275,9 +8275,9 @@
       "label": "Lem",
       "fair_fg": 10.0,
       "iso_fg": 10.0,
-      "ft_fg": 6.5,
+      "ft_fg": 7.0,
       "trade_fg": 6.0,
-      "samples": 41,
+      "samples": 40,
       "confidence": "high",
       "last_seen_at": "2026-11-28T23:46:45.125541+00:00",
       "sources": [
@@ -8308,20 +8308,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/28 11:41"
-        },
-        {
-          "kind": "rune",
-          "id": "Lem",
-          "label": "Lem",
-          "side": "ft",
-          "price_fg": 1.5,
-          "title": "Vtmatt Ft List With Bins",
-          "url": "https://forums.d2jsp.org/topic.php?t=110787212&f=123",
-          "observed_at": "2026-11-28T23:43:14.273034+00:00",
-          "topic_date": "2026-11-28",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/11/28 16:13"
         },
         {
           "kind": "rune",
@@ -8610,6 +8596,20 @@
           "side": "unknown",
           "price_fg": 30.0,
           "title": "2",
+          "url": "https://forums.d2jsp.org/topic.php?t=110701529&f=123&o=10",
+          "observed_at": "2026-11-20T11:48:59.573039+00:00",
+          "topic_date": "2026-11-19",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/19 21:42"
+        },
+        {
+          "kind": "rune",
+          "id": "Lem",
+          "label": "Lem",
+          "side": "trade",
+          "price_fg": 30.0,
+          "title": "2 · T4T/sold signal",
           "url": "https://forums.d2jsp.org/topic.php?t=110701529&f=123&o=10",
           "observed_at": "2026-11-20T11:48:59.573039+00:00",
           "topic_date": "2026-11-19",

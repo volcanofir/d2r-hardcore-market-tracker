@@ -11,7 +11,9 @@
       "status": "parsed",
       "samples": [],
       "topic_date": null,
-      "last_attempt_at": "2026-11-25T19:34:04.679662+00:00"
+      "last_attempt_at": "2026-11-29T07:47:54.234621+00:00",
+      "needs_reparse": true,
+      "last_error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://forums.d2jsp.org/topic.php?f=123&t=110372497&v=1"
     },
     "https://forums.d2jsp.org/topic.php?t=110560849&f=123": {
       "title": "Lf Team For Reset Eu",
@@ -9751,5 +9753,5 @@
       "samples": []
     }
   },
-  "updated_at": "2026-11-28T23:47:58.809477+00:00"
+  "updated_at": "2026-11-29T07:47:54.235123+00:00"
 }

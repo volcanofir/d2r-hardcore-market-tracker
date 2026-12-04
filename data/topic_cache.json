@@ -6,42 +6,6 @@
   "rune_source_policy": "runes-c2-full-backfill-v5-eth-disambiguation",
   "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
   "topics": {
-    "https://forums.d2jsp.org/topic.php?t=110423721&f=123&o=10": {
-      "title": "2",
-      "url": "https://forums.d2jsp.org/topic.php?t=110423721&f=123&o=10",
-      "first_seen_at": "2026-10-05T05:46:40.063877+00:00",
-      "last_checked_at": "2026-10-05T05:47:54.262601+00:00",
-      "completed": true,
-      "status": "parsed",
-      "samples": []
-    },
-    "https://forums.d2jsp.org/topic.php?t=110423721&f=123&o=20": {
-      "title": "3",
-      "url": "https://forums.d2jsp.org/topic.php?t=110423721&f=123&o=20",
-      "first_seen_at": "2026-10-05T05:46:40.063877+00:00",
-      "last_checked_at": "2026-10-05T05:47:05.393486+00:00",
-      "completed": true,
-      "status": "parsed",
-      "samples": []
-    },
-    "https://forums.d2jsp.org/topic.php?t=110423413&f=123&o=10": {
-      "title": "2",
-      "url": "https://forums.d2jsp.org/topic.php?t=110423413&f=123&o=10",
-      "first_seen_at": "2026-10-05T05:46:40.063877+00:00",
-      "last_checked_at": "2026-10-05T14:47:48.895112+00:00",
-      "completed": true,
-      "status": "parsed",
-      "samples": []
-    },
-    "https://forums.d2jsp.org/topic.php?t=110423282&f=123": {
-      "title": "Barb Needs",
-      "url": "https://forums.d2jsp.org/topic.php?t=110423282&f=123",
-      "first_seen_at": "2026-10-05T05:46:40.063877+00:00",
-      "last_checked_at": "2026-10-05T05:47:09.445146+00:00",
-      "completed": true,
-      "status": "parsed",
-      "samples": []
-    },
     "https://forums.d2jsp.org/topic.php?t=110424635&f=123": {
       "title": "Cham Please",
       "url": "https://forums.d2jsp.org/topic.php?t=110424635&f=123",
@@ -59117,7 +59081,9 @@
       "last_checked_at": "2026-12-04T04:24:26.231886+00:00",
       "completed": false,
       "status": "parsed",
-      "samples": []
+      "samples": [],
+      "last_attempt_at": "2026-12-04T15:06:52.643271+00:00",
+      "last_error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://forums.d2jsp.org/topic.php?t=110823773&f=123"
     },
     "https://forums.d2jsp.org/topic.php?t=110823759&f=123": {
       "title": "Hermione Grangers Shop",
@@ -59290,7 +59256,9 @@
       "last_checked_at": "2026-12-04T04:25:23.349047+00:00",
       "completed": false,
       "status": "parsed",
-      "samples": []
+      "samples": [],
+      "last_attempt_at": "2026-12-04T15:08:02.777375+00:00",
+      "last_error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://forums.d2jsp.org/topic.php?t=110823618&f=123"
     },
     "https://forums.d2jsp.org/topic.php?t=110823613&f=123": {
       "title": "Gul",
@@ -59403,7 +59371,9 @@
       "last_checked_at": "2026-12-04T04:24:30.260730+00:00",
       "completed": false,
       "status": "parsed",
-      "samples": []
+      "samples": [],
+      "last_attempt_at": "2026-12-04T15:07:37.164236+00:00",
+      "last_error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://forums.d2jsp.org/topic.php?t=110823448&f=123"
     },
     "https://forums.d2jsp.org/topic.php?t=110823447&f=123": {
       "title": "O Lo - Need Fg",
@@ -59421,7 +59391,9 @@
       "last_checked_at": "2026-12-04T04:25:06.275125+00:00",
       "completed": false,
       "status": "parsed",
-      "samples": []
+      "samples": [],
+      "last_attempt_at": "2026-12-04T15:08:46.661933+00:00",
+      "last_error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://forums.d2jsp.org/topic.php?t=110823435&f=123"
     },
     "https://forums.d2jsp.org/topic.php?t=110823424&f=123": {
       "title": "Lo Rune",
@@ -59462,7 +59434,9 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
         }
-      ]
+      ],
+      "last_attempt_at": "2026-12-04T15:08:24.711721+00:00",
+      "last_error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://forums.d2jsp.org/topic.php?t=110823378&f=123"
     },
     "https://forums.d2jsp.org/topic.php?t=110823362&f=123": {
       "title": "Ft High Runes - Hcl S16",
@@ -59656,8 +59630,8 @@
       "completed": false,
       "status": "pending",
       "samples": [],
-      "last_attempt_at": "2026-12-04T04:30:24.273188+00:00",
-      "last_error": "429 Too Many Requests (5/5)"
+      "last_attempt_at": "2026-12-04T15:06:52.596894+00:00",
+      "last_error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://forums.d2jsp.org/topic.php?t=110823022&f=123"
     },
     "https://forums.d2jsp.org/topic.php?t=110822971&f=123": {
       "title": "Ber Ft",
@@ -59738,7 +59712,9 @@
       "last_checked_at": "2026-12-04T04:24:33.900895+00:00",
       "completed": false,
       "status": "parsed",
-      "samples": []
+      "samples": [],
+      "last_attempt_at": "2026-12-04T15:07:59.474735+00:00",
+      "last_error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://forums.d2jsp.org/topic.php?t=110822912&f=123"
     },
     "https://forums.d2jsp.org/topic.php?t=110822880&f=123": {
       "title": "5 Min Auction! Lo + Ohm + Vex",
@@ -59834,7 +59810,9 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
         }
-      ]
+      ],
+      "last_attempt_at": "2026-12-04T15:07:15.532721+00:00",
+      "last_error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://forums.d2jsp.org/topic.php?t=110822782&f=123"
     },
     "https://forums.d2jsp.org/topic.php?t=110822708&f=123": {
       "title": "Gul Vs 50",
@@ -59870,7 +59848,9 @@
       "last_checked_at": "2026-12-04T04:24:25.261799+00:00",
       "completed": false,
       "status": "parsed",
-      "samples": []
+      "samples": [],
+      "last_attempt_at": "2026-12-04T15:07:14.695059+00:00",
+      "last_error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://forums.d2jsp.org/topic.php?t=110822681&f=123"
     },
     "https://forums.d2jsp.org/topic.php?t=110822576&f=123": {
       "title": "Lo Rune Vs 300fg",
@@ -60125,7 +60105,9 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
         }
-      ]
+      ],
+      "last_attempt_at": "2026-12-04T15:07:39.713575+00:00",
+      "last_error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://forums.d2jsp.org/topic.php?t=110822366&f=123"
     },
     "https://forums.d2jsp.org/topic.php?t=110822365&f=123": {
       "title": "Um Mal Gul Ohm",
@@ -60152,7 +60134,9 @@
       "last_checked_at": "2026-12-04T04:25:17.198007+00:00",
       "completed": false,
       "status": "parsed",
-      "samples": []
+      "samples": [],
+      "last_attempt_at": "2026-12-04T15:09:06.419354+00:00",
+      "last_error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://forums.d2jsp.org/topic.php?t=110822342&f=123"
     },
     "https://forums.d2jsp.org/topic.php?t=110822295&f=123": {
       "title": "= Mal Ohm =",
@@ -60415,7 +60399,9 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
         }
-      ]
+      ],
+      "last_attempt_at": "2026-12-04T15:08:43.911487+00:00",
+      "last_error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://forums.d2jsp.org/topic.php?t=110819388&f=123"
     },
     "https://forums.d2jsp.org/topic.php?t=110819372&f=123": {
       "title": "Jah By Tombow",
@@ -60775,7 +60761,9 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
         }
-      ]
+      ],
+      "last_attempt_at": "2026-12-04T15:08:21.521019+00:00",
+      "last_error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://forums.d2jsp.org/topic.php?t=110819098&f=123"
     },
     "https://forums.d2jsp.org/topic.php?t=110819091&f=123": {
       "title": "Iso Vex",
@@ -60990,5 +60978,5 @@
       "samples": []
     }
   },
-  "updated_at": "2026-12-04T04:30:55.823390+00:00"
+  "updated_at": "2026-12-04T15:09:06.420596+00:00"
 }

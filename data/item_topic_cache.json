@@ -5715,11 +5715,11 @@
       "title": "Need Lem Offer 10fg",
       "url": "https://forums.d2jsp.org/topic.php?t=110772889&f=123",
       "first_seen_at": "2026-11-27T01:58:27.033767+00:00",
-      "last_checked_at": "2026-11-28T17:37:44.241497+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-06T07:42:48.195652+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": [],
-      "topic_date": "2026-11-26"
+      "topic_date": null
     },
     "https://forums.d2jsp.org/topic.php?t=110764306&f=123": {
       "title": "Nice Draculs Here",
@@ -9122,92 +9122,56 @@
       "title": "Keys Ft",
       "url": "https://forums.d2jsp.org/topic.php?f=123&t=110372497&v=1",
       "first_seen_at": "2026-12-03T02:30:38.815015+00:00",
-      "last_checked_at": "2026-12-06T00:21:00.379297+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-06T07:42:41.893850+00:00",
+      "completed": true,
       "status": "parsed",
-      "samples": [
-        {
-          "kind": "item",
-          "id": "keyset-3x3",
-          "label": "3×3 鑰匙組 (3x3 Keyset)",
-          "category": "鑰匙",
-          "side": "ft",
-          "price_fg": 140.0,
-          "title": "Keys Ft",
-          "url": "https://forums.d2jsp.org/topic.php?f=123&t=110372497&v=1",
-          "observed_at": "2026-12-06T00:21:00.379297+00:00",
-          "topic_date": "2026-09-25",
-          "item_parser_v2": true
-        },
-        {
-          "kind": "item",
-          "id": "key-terror",
-          "label": "恐懼之鑰 (Key of Terror / TKey)",
-          "category": "鑰匙",
-          "side": "ft",
-          "price_fg": 15.0,
-          "title": "Keys Ft",
-          "url": "https://forums.d2jsp.org/topic.php?f=123&t=110372497&v=1",
-          "observed_at": "2026-12-06T00:21:00.379297+00:00",
-          "topic_date": "2026-09-25",
-          "item_parser_v2": true
-        },
-        {
-          "kind": "item",
-          "id": "key-hate",
-          "label": "憎恨之鑰 (Key of Hate / HKey)",
-          "category": "鑰匙",
-          "side": "ft",
-          "price_fg": 15.0,
-          "title": "Keys Ft",
-          "url": "https://forums.d2jsp.org/topic.php?f=123&t=110372497&v=1",
-          "observed_at": "2026-12-06T00:21:00.379297+00:00",
-          "topic_date": "2026-09-25",
-          "item_parser_v2": true
-        },
-        {
-          "kind": "item",
-          "id": "key-destruction",
-          "label": "毀滅之鑰 (Key of Destruction / DKey)",
-          "category": "鑰匙",
-          "side": "ft",
-          "price_fg": 20.0,
-          "title": "Keys Ft",
-          "url": "https://forums.d2jsp.org/topic.php?f=123&t=110372497&v=1",
-          "observed_at": "2026-12-06T00:21:00.379297+00:00",
-          "topic_date": "2026-09-25",
-          "item_parser_v2": true
-        }
-      ],
-      "topic_date": "2026-09-25",
+      "samples": [],
+      "topic_date": null,
       "last_attempt_at": "2026-12-04T15:09:52.195375+00:00"
     },
     "https://forums.d2jsp.org/topic.php?t=110835019&f=123": {
       "title": "Phoenix High Roll",
       "url": "https://forums.d2jsp.org/topic.php?t=110835019&f=123",
       "first_seen_at": "2026-12-06T00:20:55.253757+00:00",
-      "last_checked_at": null,
+      "last_checked_at": "2026-12-06T07:42:03.829309+00:00",
       "completed": false,
-      "status": "pending",
-      "samples": []
+      "status": "parsed",
+      "samples": [],
+      "topic_date": "2026-12-05"
     },
     "https://forums.d2jsp.org/topic.php?t=110835046&f=123": {
       "title": "Iso Gheed's Wager 15+ Fcr",
       "url": "https://forums.d2jsp.org/topic.php?t=110835046&f=123",
       "first_seen_at": "2026-12-06T00:20:55.253757+00:00",
-      "last_checked_at": null,
+      "last_checked_at": "2026-12-06T07:42:25.542326+00:00",
       "completed": false,
-      "status": "pending",
-      "samples": []
+      "status": "parsed",
+      "samples": [],
+      "topic_date": "2026-12-05"
     },
     "https://forums.d2jsp.org/topic.php?t=110835034&f=123": {
       "title": "Iso Easy Items",
       "url": "https://forums.d2jsp.org/topic.php?t=110835034&f=123",
       "first_seen_at": "2026-12-06T00:20:55.253757+00:00",
-      "last_checked_at": null,
+      "last_checked_at": "2026-12-06T07:42:31.762240+00:00",
       "completed": false,
-      "status": "pending",
-      "samples": []
+      "status": "parsed",
+      "samples": [
+        {
+          "kind": "item",
+          "id": "base-cs-5os",
+          "label": "5洞水晶劍 (5os Crystal Sword / CTA Base)",
+          "category": "熱門符文之語鑲底",
+          "side": "iso",
+          "price_fg": 15.0,
+          "title": "Iso Easy Items",
+          "url": "https://forums.d2jsp.org/topic.php?t=110835034&f=123",
+          "observed_at": "2026-12-06T07:42:31.762240+00:00",
+          "topic_date": "2026-12-05",
+          "item_parser_v2": true
+        }
+      ],
+      "topic_date": "2026-12-05"
     },
     "https://forums.d2jsp.org/topic.php?t=110700852&f=123": {
       "title": "182% Ed Buriza Ft",
@@ -9231,10 +9195,11 @@
       "title": "Uber Jewels You Need",
       "url": "https://forums.d2jsp.org/topic.php?t=110792315&f=123",
       "first_seen_at": "2026-12-06T00:20:55.253757+00:00",
-      "last_checked_at": null,
-      "completed": false,
-      "status": "pending",
-      "samples": []
+      "last_checked_at": "2026-12-06T07:41:52.104404+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": [],
+      "topic_date": null
     },
     "https://forums.d2jsp.org/topic.php?t=110792315&f=123&o=30": {
       "title": "4",
@@ -9267,28 +9232,31 @@
       "title": "Need Veil Of Steel 20+ Dr",
       "url": "https://forums.d2jsp.org/topic.php?t=110827937&f=123",
       "first_seen_at": "2026-12-06T00:20:55.253757+00:00",
-      "last_checked_at": null,
+      "last_checked_at": "2026-12-06T07:42:17.751691+00:00",
       "completed": false,
-      "status": "pending",
-      "samples": []
+      "status": "parsed",
+      "samples": [],
+      "topic_date": "2026-12-04"
     },
     "https://forums.d2jsp.org/topic.php?t=110832097&f=123": {
       "title": "Cham",
       "url": "https://forums.d2jsp.org/topic.php?t=110832097&f=123",
       "first_seen_at": "2026-12-06T00:20:55.253757+00:00",
-      "last_checked_at": null,
-      "completed": false,
-      "status": "pending",
-      "samples": []
+      "last_checked_at": "2026-12-06T07:42:37.713292+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": [],
+      "topic_date": null
     },
     "https://forums.d2jsp.org/topic.php?t=110709498&f=123": {
       "title": "O Pefrect Coa 15dr 30allres 2os",
       "url": "https://forums.d2jsp.org/topic.php?t=110709498&f=123",
       "first_seen_at": "2026-12-06T00:20:55.253757+00:00",
-      "last_checked_at": null,
+      "last_checked_at": "2026-12-06T07:42:57.292905+00:00",
       "completed": false,
-      "status": "pending",
-      "samples": []
+      "status": "parsed",
+      "samples": [],
+      "topic_date": "2026-11-20"
     },
     "https://forums.d2jsp.org/topic.php?t=110709498&f=123&o=10": {
       "title": "2",
@@ -9303,10 +9271,11 @@
       "title": "Paladin Amy 2 Skill 6% Fcr, High Lr And Fr",
       "url": "https://forums.d2jsp.org/topic.php?t=110801821&f=123",
       "first_seen_at": "2026-12-06T00:20:55.253757+00:00",
-      "last_checked_at": null,
+      "last_checked_at": "2026-12-06T07:42:12.333364+00:00",
       "completed": false,
-      "status": "pending",
-      "samples": []
+      "status": "parsed",
+      "samples": [],
+      "topic_date": "2026-11-30"
     },
     "https://forums.d2jsp.org/topic.php?t=110677910&f=123&o=20": {
       "title": "3",
@@ -9330,10 +9299,11 @@
       "title": "Gg Wc Skiller",
       "url": "https://forums.d2jsp.org/topic.php?t=110831724&f=123",
       "first_seen_at": "2026-12-06T00:20:55.253757+00:00",
-      "last_checked_at": null,
+      "last_checked_at": "2026-12-06T07:42:32.828486+00:00",
       "completed": false,
-      "status": "pending",
-      "samples": []
+      "status": "parsed",
+      "samples": [],
+      "topic_date": "2026-12-05"
     },
     "https://forums.d2jsp.org/topic.php?t=110743391&f=123": {
       "title": "Anni 20 20 5 N Fg",
@@ -9366,37 +9336,41 @@
       "title": "Ft Shards",
       "url": "https://forums.d2jsp.org/topic.php?t=110833155&f=123",
       "first_seen_at": "2026-12-06T00:20:55.253757+00:00",
-      "last_checked_at": null,
+      "last_checked_at": "2026-12-06T07:42:37.306227+00:00",
       "completed": false,
-      "status": "pending",
-      "samples": []
+      "status": "parsed",
+      "samples": [],
+      "topic_date": "2026-12-05"
     },
     "https://forums.d2jsp.org/topic.php?t=110821484&f=123": {
       "title": "Maximoffs Trade List",
       "url": "https://forums.d2jsp.org/topic.php?t=110821484&f=123",
       "first_seen_at": "2026-12-06T00:20:55.253757+00:00",
-      "last_checked_at": null,
+      "last_checked_at": "2026-12-06T07:42:18.734705+00:00",
       "completed": false,
-      "status": "pending",
-      "samples": []
+      "status": "parsed",
+      "samples": [],
+      "topic_date": "2026-12-04"
     },
     "https://forums.d2jsp.org/topic.php?t=110830798&f=123": {
       "title": "Wtb 2x Gul",
       "url": "https://forums.d2jsp.org/topic.php?t=110830798&f=123",
       "first_seen_at": "2026-12-06T00:20:55.253757+00:00",
-      "last_checked_at": null,
-      "completed": false,
-      "status": "pending",
-      "samples": []
+      "last_checked_at": "2026-12-06T07:41:43.548634+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": [],
+      "topic_date": null
     },
     "https://forums.d2jsp.org/topic.php?t=110820737&f=123": {
       "title": "X5 Trap Skiller + Torch",
       "url": "https://forums.d2jsp.org/topic.php?t=110820737&f=123",
       "first_seen_at": "2026-12-06T00:20:55.253757+00:00",
-      "last_checked_at": null,
+      "last_checked_at": "2026-12-06T07:41:47.759480+00:00",
       "completed": false,
-      "status": "pending",
-      "samples": []
+      "status": "parsed",
+      "samples": [],
+      "topic_date": "2026-12-03"
     },
     "https://forums.d2jsp.org/topic.php?t=110820737&f=123&o=10": {
       "title": "2",
@@ -9411,10 +9385,11 @@
       "title": "Latent Flame Rift",
       "url": "https://forums.d2jsp.org/topic.php?t=110811231&f=123",
       "first_seen_at": "2026-12-06T00:20:55.253757+00:00",
-      "last_checked_at": null,
-      "completed": false,
-      "status": "pending",
-      "samples": []
+      "last_checked_at": "2026-12-06T07:42:24.339353+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": [],
+      "topic_date": "2026-12-01"
     },
     "https://forums.d2jsp.org/topic.php?t=110834995&f=123": {
       "title": "2 X Elemental Gc Plain",
@@ -9429,10 +9404,38 @@
       "title": "Small Store",
       "url": "https://forums.d2jsp.org/topic.php?t=110819426&f=123",
       "first_seen_at": "2026-12-06T00:20:55.253757+00:00",
-      "last_checked_at": null,
-      "completed": false,
-      "status": "pending",
-      "samples": []
+      "last_checked_at": "2026-12-06T07:42:06.912316+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": [
+        {
+          "kind": "item",
+          "id": "shako",
+          "label": "軍帽 (Harlequin Crest / Shako)",
+          "category": "頭盔",
+          "side": "unknown",
+          "price_fg": 50.0,
+          "title": "Small Store",
+          "url": "https://forums.d2jsp.org/topic.php?t=110819426&f=123",
+          "observed_at": "2026-12-06T07:42:06.912316+00:00",
+          "topic_date": "2026-12-03",
+          "item_parser_v2": true
+        },
+        {
+          "kind": "item",
+          "id": "shako",
+          "label": "軍帽 (Harlequin Crest / Shako)",
+          "category": "頭盔",
+          "side": "trade",
+          "price_fg": 50.0,
+          "title": "Small Store · T4T/sold signal",
+          "url": "https://forums.d2jsp.org/topic.php?t=110819426&f=123",
+          "observed_at": "2026-12-06T07:42:06.912316+00:00",
+          "topic_date": "2026-12-03",
+          "item_parser_v2": true
+        }
+      ],
+      "topic_date": "2026-12-03"
     },
     "https://forums.d2jsp.org/topic.php?t=110819426&f=123&o=10": {
       "title": "2",
@@ -9447,19 +9450,21 @@
       "title": "Unid Meph Book Occult Tome Ft",
       "url": "https://forums.d2jsp.org/topic.php?t=110828277&f=123",
       "first_seen_at": "2026-12-06T00:20:55.253757+00:00",
-      "last_checked_at": null,
-      "completed": false,
-      "status": "pending",
-      "samples": []
+      "last_checked_at": "2026-12-06T07:41:55.055063+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": [],
+      "topic_date": "2026-12-04"
     },
     "https://forums.d2jsp.org/topic.php?t=110788611&f=123": {
       "title": "Trap Sks Life",
       "url": "https://forums.d2jsp.org/topic.php?t=110788611&f=123",
       "first_seen_at": "2026-12-06T00:20:55.253757+00:00",
-      "last_checked_at": null,
+      "last_checked_at": "2026-12-06T07:41:58.517371+00:00",
       "completed": false,
-      "status": "pending",
-      "samples": []
+      "status": "parsed",
+      "samples": [],
+      "topic_date": "2026-11-28"
     },
     "https://forums.d2jsp.org/topic.php?t=110788611&f=123&o=10": {
       "title": "2",
@@ -9474,29 +9479,32 @@
       "title": "Iso Ele Gc With Life",
       "url": "https://forums.d2jsp.org/topic.php?t=110832742&f=123",
       "first_seen_at": "2026-12-06T00:20:55.253757+00:00",
-      "last_checked_at": null,
+      "last_checked_at": "2026-12-06T07:42:26.683964+00:00",
       "completed": false,
-      "status": "pending",
-      "samples": []
+      "status": "parsed",
+      "samples": [],
+      "topic_date": "2026-12-05"
     },
     "https://forums.d2jsp.org/topic.php?t=110832718&f=123": {
       "title": "Perfect Sorc Torch / Storch",
       "url": "https://forums.d2jsp.org/topic.php?t=110832718&f=123",
       "first_seen_at": "2026-12-06T00:20:55.253757+00:00",
-      "last_checked_at": null,
+      "last_checked_at": "2026-12-06T07:42:08.364627+00:00",
       "completed": false,
-      "status": "pending",
-      "samples": []
+      "status": "parsed",
+      "samples": [],
+      "topic_date": "2026-12-05"
     },
     "https://forums.d2jsp.org/topic.php?t=110823499&f=123": {
       "title": "Sale Sale",
       "url": "https://forums.d2jsp.org/topic.php?t=110823499&f=123",
       "first_seen_at": "2026-12-06T00:20:55.253757+00:00",
-      "last_checked_at": null,
-      "completed": false,
-      "status": "pending",
-      "samples": []
+      "last_checked_at": "2026-12-06T07:41:59.040387+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": [],
+      "topic_date": null
     }
   },
-  "updated_at": "2026-12-06T00:21:00.458132+00:00"
+  "updated_at": "2026-12-06T07:42:57.444910+00:00"
 }

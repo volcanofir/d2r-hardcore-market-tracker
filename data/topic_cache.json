@@ -57263,12 +57263,25 @@
       "title": "Iso Items",
       "url": "https://forums.d2jsp.org/topic.php?t=110835254&f=123",
       "first_seen_at": "2026-12-06T00:09:44.254468+00:00",
-      "last_checked_at": null,
+      "last_checked_at": "2026-12-06T07:40:47.458725+00:00",
       "completed": false,
-      "status": "pending",
-      "samples": [],
-      "last_attempt_at": "2026-12-06T00:17:07.810390+00:00",
-      "last_error": "429 Too Many Requests (5/5)"
+      "status": "parsed",
+      "samples": [
+        {
+          "kind": "rune",
+          "id": "Pul",
+          "label": "Pul",
+          "side": "iso",
+          "price_fg": 15.0,
+          "title": "Iso Items",
+          "url": "https://forums.d2jsp.org/topic.php?t=110835254&f=123",
+          "observed_at": "2026-12-06T07:40:47.458725+00:00",
+          "topic_date": "2026-12-05",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
+        }
+      ],
+      "last_attempt_at": "2026-12-06T00:17:07.810390+00:00"
     },
     "https://forums.d2jsp.org/topic.php?t=110835251&f=123": {
       "title": "Iso Ber",
@@ -57292,8 +57305,8 @@
       "title": "Zod Rune",
       "url": "https://forums.d2jsp.org/topic.php?t=110835234&f=123",
       "first_seen_at": "2026-12-06T00:09:44.254468+00:00",
-      "last_checked_at": "2026-12-06T00:10:07.448634+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-06T07:40:41.348134+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -57418,8 +57431,8 @@
       "title": "Vex",
       "url": "https://forums.d2jsp.org/topic.php?t=110834244&f=123",
       "first_seen_at": "2026-12-06T00:09:44.254468+00:00",
-      "last_checked_at": "2026-12-06T00:10:49.654479+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-06T07:41:13.372510+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -57655,8 +57668,8 @@
       "title": "Vex Ft",
       "url": "https://forums.d2jsp.org/topic.php?t=110834069&f=123",
       "first_seen_at": "2026-12-06T00:09:44.254468+00:00",
-      "last_checked_at": "2026-12-06T00:10:37.378077+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-06T07:41:08.884300+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -58343,37 +58356,10 @@
       "title": "Vex Ohm Lo",
       "url": "https://forums.d2jsp.org/topic.php?t=110832821&f=123",
       "first_seen_at": "2026-12-06T00:09:44.254468+00:00",
-      "last_checked_at": "2026-12-06T00:10:39.539648+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-06T07:41:13.625508+00:00",
+      "completed": true,
       "status": "parsed",
-      "samples": [
-        {
-          "kind": "rune",
-          "id": "Vex",
-          "label": "Vex",
-          "side": "unknown",
-          "price_fg": 114.0,
-          "title": "Vex Ohm Lo",
-          "url": "https://forums.d2jsp.org/topic.php?t=110832821&f=123",
-          "observed_at": "2026-12-06T00:10:39.539648+00:00",
-          "topic_date": "2026-12-05",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        },
-        {
-          "kind": "rune",
-          "id": "Vex",
-          "label": "Vex",
-          "side": "unknown",
-          "price_fg": 115.0,
-          "title": "Vex Ohm Lo",
-          "url": "https://forums.d2jsp.org/topic.php?t=110832821&f=123",
-          "observed_at": "2026-12-06T00:10:39.539648+00:00",
-          "topic_date": "2026-12-05",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        }
-      ]
+      "samples": []
     },
     "https://forums.d2jsp.org/topic.php?t=110832805&f=123": {
       "title": "Jah Ft",
@@ -58538,8 +58524,8 @@
       "title": "X4 Ber",
       "url": "https://forums.d2jsp.org/topic.php?t=110832461&f=123",
       "first_seen_at": "2026-12-06T00:09:44.254468+00:00",
-      "last_checked_at": "2026-12-06T00:10:08.651754+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-06T07:40:49.776203+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -58687,8 +58673,8 @@
       "title": "X2 Um Rune",
       "url": "https://forums.d2jsp.org/topic.php?t=110832187&f=123",
       "first_seen_at": "2026-12-06T00:09:44.254468+00:00",
-      "last_checked_at": "2026-12-06T00:10:09.268085+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-06T07:40:57.664051+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -58836,19 +58822,18 @@
       "title": "Lo Vs 350",
       "url": "https://forums.d2jsp.org/topic.php?t=110831943&f=123",
       "first_seen_at": "2026-12-06T00:09:44.254468+00:00",
-      "last_checked_at": null,
+      "last_checked_at": "2026-12-06T07:40:40.787923+00:00",
       "completed": false,
-      "status": "pending",
+      "status": "parsed",
       "samples": [],
-      "last_attempt_at": "2026-12-06T00:15:01.178910+00:00",
-      "last_error": "429 Too Many Requests (5/5)"
+      "last_attempt_at": "2026-12-06T00:15:01.178910+00:00"
     },
     "https://forums.d2jsp.org/topic.php?t=110831936&f=123": {
       "title": "Vex Rune Ft",
       "url": "https://forums.d2jsp.org/topic.php?t=110831936&f=123",
       "first_seen_at": "2026-12-06T00:09:44.254468+00:00",
-      "last_checked_at": "2026-12-06T00:10:31.152894+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-06T07:41:01.827838+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -58901,8 +58886,8 @@
       "title": "Vex",
       "url": "https://forums.d2jsp.org/topic.php?t=110831825&f=123",
       "first_seen_at": "2026-12-06T00:09:44.254468+00:00",
-      "last_checked_at": "2026-12-06T00:10:44.472863+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-06T07:41:17.108030+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -59169,24 +59154,10 @@
       "title": "Wtb 2x Gul",
       "url": "https://forums.d2jsp.org/topic.php?t=110830798&f=123",
       "first_seen_at": "2026-12-06T00:09:44.254468+00:00",
-      "last_checked_at": "2026-12-06T00:10:25.429267+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-06T07:41:05.140539+00:00",
+      "completed": true,
       "status": "parsed",
-      "samples": [
-        {
-          "kind": "rune",
-          "id": "Gul",
-          "label": "Gul",
-          "side": "iso",
-          "price_fg": 100.0,
-          "title": "Wtb 2x Gul",
-          "url": "https://forums.d2jsp.org/topic.php?t=110830798&f=123",
-          "observed_at": "2026-12-06T00:10:25.429267+00:00",
-          "topic_date": "2026-12-05",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        }
-      ]
+      "samples": []
     },
     "https://forums.d2jsp.org/topic.php?t=110830777&f=123": {
       "title": "Iso List",
@@ -59353,60 +59324,19 @@
       "title": "Wtb 5x Vex Runes 100fg Ea",
       "url": "https://forums.d2jsp.org/topic.php?t=110830577&f=123",
       "first_seen_at": "2026-12-06T00:09:44.254468+00:00",
-      "last_checked_at": "2026-12-06T00:10:24.337438+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-06T07:40:54.233093+00:00",
+      "completed": true,
       "status": "parsed",
-      "samples": [
-        {
-          "kind": "rune",
-          "id": "Vex",
-          "label": "Vex",
-          "side": "iso",
-          "price_fg": 100.0,
-          "title": "Wtb 5x Vex Runes 100fg Ea",
-          "url": "https://forums.d2jsp.org/topic.php?t=110830577&f=123",
-          "observed_at": "2026-12-06T00:10:24.337438+00:00",
-          "topic_date": "2026-12-05",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        },
-        {
-          "kind": "rune",
-          "id": "Vex",
-          "label": "Vex",
-          "side": "iso",
-          "price_fg": 120.0,
-          "title": "Wtb 5x Vex Runes 100fg Ea",
-          "url": "https://forums.d2jsp.org/topic.php?t=110830577&f=123",
-          "observed_at": "2026-12-06T00:10:24.337438+00:00",
-          "topic_date": "2026-12-05",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        }
-      ]
+      "samples": []
     },
     "https://forums.d2jsp.org/topic.php?t=110830573&f=123": {
       "title": "Zod - 800 Fg",
       "url": "https://forums.d2jsp.org/topic.php?t=110830573&f=123",
       "first_seen_at": "2026-12-06T00:09:44.254468+00:00",
-      "last_checked_at": "2026-12-06T00:10:07.438211+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-06T07:40:45.990565+00:00",
+      "completed": true,
       "status": "parsed",
-      "samples": [
-        {
-          "kind": "rune",
-          "id": "Zod",
-          "label": "Zod",
-          "side": "ft",
-          "price_fg": 800.0,
-          "title": "Zod - 800 Fg",
-          "url": "https://forums.d2jsp.org/topic.php?t=110830573&f=123",
-          "observed_at": "2026-12-06T00:10:07.438211+00:00",
-          "topic_date": "2026-12-05",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        }
-      ]
+      "samples": []
     },
     "https://forums.d2jsp.org/topic.php?t=110830004&f=123": {
       "title": "Wtb Cham Ber X2 Sur X2 Lo Ohm",
@@ -60000,8 +59930,8 @@
       "title": "Vex Rune",
       "url": "https://forums.d2jsp.org/topic.php?t=110828686&f=123",
       "first_seen_at": "2026-12-06T00:09:44.254468+00:00",
-      "last_checked_at": "2026-12-06T00:10:36.315067+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-06T07:41:02.079633+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -60314,5 +60244,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-06T00:20:33.134555+00:00"
+  "updated_at": "2026-12-06T07:41:17.109723+00:00"
 }

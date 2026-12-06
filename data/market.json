@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-06T07:42:57.451953+00:00",
+  "updated_at": "2026-12-06T17:57:31.966943+00:00",
   "forum": "https://forums.d2jsp.org/forum.php?f=123&c=2",
   "topic_count": 0,
-  "cached_topics": 4396,
-  "parsed_topics": 4396,
-  "completed_topics": 3189,
-  "parsed_this_run": 14,
-  "sample_count": 1001,
+  "cached_topics": 4391,
+  "parsed_topics": 4391,
+  "completed_topics": 3196,
+  "parsed_this_run": 12,
+  "sample_count": 996,
   "legacy_sample_count": 0,
   "market": [
     {
@@ -1067,7 +1067,7 @@
       "iso_fg": 35.0,
       "ft_fg": 42.5,
       "trade_fg": 19.5,
-      "samples": 92,
+      "samples": 91,
       "confidence": "high",
       "last_seen_at": "2026-12-06T00:16:03.862433+00:00",
       "sources": [
@@ -1154,20 +1154,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/12/5 14:10"
-        },
-        {
-          "kind": "rune",
-          "id": "Mal",
-          "label": "Mal",
-          "side": "iso",
-          "price_fg": 25.0,
-          "title": "Some Stuff Iso",
-          "url": "https://forums.d2jsp.org/topic.php?t=110835345&f=123",
-          "observed_at": "2026-12-06T00:11:15.033642+00:00",
-          "topic_date": "2026-12-05",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/5 17:45"
         },
         {
           "kind": "rune",
@@ -1406,6 +1392,20 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/26 12:19"
+        },
+        {
+          "kind": "rune",
+          "id": "Mal",
+          "label": "Mal",
+          "side": "iso",
+          "price_fg": 45.0,
+          "title": "Easy Iso",
+          "url": "https://forums.d2jsp.org/topic.php?t=110770276&f=123",
+          "observed_at": "2026-11-27T01:55:36.121526+00:00",
+          "topic_date": "2026-11-26",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/26 12:19"
         }
       ]
     },
@@ -1568,10 +1568,10 @@
       "id": "Vex",
       "label": "Vex",
       "fair_fg": 50.0,
-      "iso_fg": 105.0,
+      "iso_fg": 100.0,
       "ft_fg": 60.0,
       "trade_fg": 50.0,
-      "samples": 63,
+      "samples": 61,
       "confidence": "high",
       "last_seen_at": "2026-12-06T00:14:54.028609+00:00",
       "sources": [
@@ -1630,34 +1630,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/12/5 14:10"
-        },
-        {
-          "kind": "rune",
-          "id": "Vex",
-          "label": "Vex",
-          "side": "iso",
-          "price_fg": 110.0,
-          "title": "Some Stuff Iso",
-          "url": "https://forums.d2jsp.org/topic.php?t=110835345&f=123",
-          "observed_at": "2026-12-06T00:11:15.033642+00:00",
-          "topic_date": "2026-12-05",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/5 17:45"
-        },
-        {
-          "kind": "rune",
-          "id": "Vex",
-          "label": "Vex",
-          "side": "unknown",
-          "price_fg": 115.0,
-          "title": "Vex",
-          "url": "https://forums.d2jsp.org/topic.php?t=110828450&f=123",
-          "observed_at": "2026-12-06T00:10:57.299646+00:00",
-          "topic_date": "2026-12-04",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/4 17:33"
         },
         {
           "kind": "rune",
@@ -1910,6 +1882,34 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/25 19:56"
+        },
+        {
+          "kind": "rune",
+          "id": "Vex",
+          "label": "Vex",
+          "side": "iso",
+          "price_fg": 120.0,
+          "title": "Iso Ohm+vex",
+          "url": "https://forums.d2jsp.org/topic.php?t=110768594&f=123",
+          "observed_at": "2026-11-26T16:59:45.137590+00:00",
+          "topic_date": "2026-11-26",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/26 07:52"
+        },
+        {
+          "kind": "rune",
+          "id": "Vex",
+          "label": "Vex",
+          "side": "iso",
+          "price_fg": 650.0,
+          "title": "Iso Phoenix Runes",
+          "url": "https://forums.d2jsp.org/topic.php?t=110768542&f=123",
+          "observed_at": "2026-11-26T16:59:40.007017+00:00",
+          "topic_date": "2026-11-26",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/26 07:43"
         }
       ]
     },
@@ -1921,7 +1921,7 @@
       "iso_fg": 20.0,
       "ft_fg": 20.0,
       "trade_fg": 15.0,
-      "samples": 86,
+      "samples": 85,
       "confidence": "high",
       "last_seen_at": "2026-12-06T00:19:54.527373+00:00",
       "sources": [
@@ -2064,20 +2064,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/12/5 14:10"
-        },
-        {
-          "kind": "rune",
-          "id": "Um",
-          "label": "Um",
-          "side": "unknown",
-          "price_fg": 75.0,
-          "title": "Soj Arach Shako Druid Torch Mal Ist Ohm",
-          "url": "https://forums.d2jsp.org/topic.php?t=110832145&f=123",
-          "observed_at": "2026-12-06T00:11:16.041235+00:00",
-          "topic_date": "2026-12-05",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/5 08:27"
         },
         {
           "kind": "rune",
@@ -2254,6 +2240,20 @@
           "side": "iso",
           "price_fg": 35.0,
           "title": "=iso Items, Paying Fg=",
+          "url": "https://forums.d2jsp.org/topic.php?t=110769467&f=123",
+          "observed_at": "2026-11-27T01:56:35.865800+00:00",
+          "topic_date": "2026-11-26",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/26 10:14"
+        },
+        {
+          "kind": "rune",
+          "id": "Um",
+          "label": "Um",
+          "side": "trade",
+          "price_fg": 35.0,
+          "title": "=iso Items, Paying Fg= · T4T/sold signal",
           "url": "https://forums.d2jsp.org/topic.php?t=110769467&f=123",
           "observed_at": "2026-11-27T01:56:35.865800+00:00",
           "topic_date": "2026-11-26",
@@ -2621,7 +2621,7 @@
       "iso_fg": 200.0,
       "ft_fg": 450.0,
       "trade_fg": 200.0,
-      "samples": 60,
+      "samples": 59,
       "confidence": "high",
       "last_seen_at": "2026-12-06T00:19:10.365557+00:00",
       "sources": [
@@ -2666,20 +2666,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/12/4 18:43"
-        },
-        {
-          "kind": "rune",
-          "id": "Sur",
-          "label": "Sur",
-          "side": "unknown",
-          "price_fg": 500.0,
-          "title": "Sur",
-          "url": "https://forums.d2jsp.org/topic.php?t=110828347&f=123",
-          "observed_at": "2026-12-06T00:11:10.316720+00:00",
-          "topic_date": "2026-12-04",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/4 17:15"
         },
         {
           "kind": "rune",
@@ -2954,6 +2940,20 @@
           "side": "unknown",
           "price_fg": 700.0,
           "title": "Fresh Sur And Arachnids Mesh",
+          "url": "https://forums.d2jsp.org/topic.php?t=110765998&f=123",
+          "observed_at": "2026-11-26T03:39:17.512074+00:00",
+          "topic_date": "2026-11-25",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/25 21:22"
+        },
+        {
+          "kind": "rune",
+          "id": "Sur",
+          "label": "Sur",
+          "side": "trade",
+          "price_fg": 700.0,
+          "title": "Fresh Sur And Arachnids Mesh · T4T/sold signal",
           "url": "https://forums.d2jsp.org/topic.php?t=110765998&f=123",
           "observed_at": "2026-11-26T03:39:17.512074+00:00",
           "topic_date": "2026-11-25",

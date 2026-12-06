@@ -6,51 +6,6 @@
   "rune_source_policy": "runes-c2-full-backfill-v5-eth-disambiguation",
   "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
   "topics": {
-    "https://forums.d2jsp.org/topic.php?t=110434251&f=123": {
-      "title": "Wtb Jah",
-      "url": "https://forums.d2jsp.org/topic.php?t=110434251&f=123",
-      "first_seen_at": "2026-10-07T13:29:36.458424+00:00",
-      "last_checked_at": "2026-10-07T13:29:54.606131+00:00",
-      "completed": true,
-      "status": "parsed",
-      "samples": []
-    },
-    "https://forums.d2jsp.org/topic.php?t=110434241&f=123": {
-      "title": "Iso Ber Ber Ist Mal",
-      "url": "https://forums.d2jsp.org/topic.php?t=110434241&f=123",
-      "first_seen_at": "2026-10-07T13:29:36.458424+00:00",
-      "last_checked_at": "2026-10-07T20:40:13.329213+00:00",
-      "completed": true,
-      "status": "parsed",
-      "samples": []
-    },
-    "https://forums.d2jsp.org/topic.php?t=110434228&f=123": {
-      "title": "Vex - 50 Fg",
-      "url": "https://forums.d2jsp.org/topic.php?t=110434228&f=123",
-      "first_seen_at": "2026-10-07T13:29:36.458424+00:00",
-      "last_checked_at": "2026-10-07T20:39:29.351648+00:00",
-      "completed": true,
-      "status": "parsed",
-      "samples": []
-    },
-    "https://forums.d2jsp.org/topic.php?t=110434222&f=123": {
-      "title": "Fresh Runes",
-      "url": "https://forums.d2jsp.org/topic.php?t=110434222&f=123",
-      "first_seen_at": "2026-10-07T13:29:36.458424+00:00",
-      "last_checked_at": "2026-10-07T20:39:33.538957+00:00",
-      "completed": true,
-      "status": "parsed",
-      "samples": []
-    },
-    "https://forums.d2jsp.org/topic.php?t=110434194&f=123": {
-      "title": "Iso Ohm Ist 2xmal For 100fg",
-      "url": "https://forums.d2jsp.org/topic.php?t=110434194&f=123",
-      "first_seen_at": "2026-10-07T13:29:36.458424+00:00",
-      "last_checked_at": "2026-10-07T20:39:25.487945+00:00",
-      "completed": true,
-      "status": "parsed",
-      "samples": []
-    },
     "https://forums.d2jsp.org/topic.php?t=110441043&f=123&o=10": {
       "title": "2",
       "url": "https://forums.d2jsp.org/topic.php?t=110441043&f=123&o=10",
@@ -57150,37 +57105,10 @@
       "title": "Some Stuff Iso",
       "url": "https://forums.d2jsp.org/topic.php?t=110835345&f=123",
       "first_seen_at": "2026-12-06T00:09:44.254468+00:00",
-      "last_checked_at": "2026-12-06T00:11:15.033642+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-06T17:56:52.421121+00:00",
+      "completed": true,
       "status": "parsed",
-      "samples": [
-        {
-          "kind": "rune",
-          "id": "Vex",
-          "label": "Vex",
-          "side": "iso",
-          "price_fg": 110.0,
-          "title": "Some Stuff Iso",
-          "url": "https://forums.d2jsp.org/topic.php?t=110835345&f=123",
-          "observed_at": "2026-12-06T00:11:15.033642+00:00",
-          "topic_date": "2026-12-05",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        },
-        {
-          "kind": "rune",
-          "id": "Mal",
-          "label": "Mal",
-          "side": "iso",
-          "price_fg": 25.0,
-          "title": "Some Stuff Iso",
-          "url": "https://forums.d2jsp.org/topic.php?t=110835345&f=123",
-          "observed_at": "2026-12-06T00:11:15.033642+00:00",
-          "topic_date": "2026-12-05",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        }
-      ]
+      "samples": []
     },
     "https://forums.d2jsp.org/topic.php?t=110835329&f=123": {
       "title": "N Fast Runes",
@@ -58374,8 +58302,8 @@
       "title": "Sur Pala T20 16 Sorc 12 17",
       "url": "https://forums.d2jsp.org/topic.php?t=110832784&f=123",
       "first_seen_at": "2026-12-06T00:09:44.254468+00:00",
-      "last_checked_at": "2026-12-06T00:11:03.142713+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-06T17:56:48.402145+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -58419,8 +58347,8 @@
       "title": "Selling Lo,ohm",
       "url": "https://forums.d2jsp.org/topic.php?t=110832702&f=123",
       "first_seen_at": "2026-12-06T00:09:44.254468+00:00",
-      "last_checked_at": "2026-12-06T00:11:25.997318+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-06T17:57:00.475449+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -58632,8 +58560,8 @@
       "title": "Sur Rune",
       "url": "https://forums.d2jsp.org/topic.php?t=110832281&f=123",
       "first_seen_at": "2026-12-06T00:09:44.254468+00:00",
-      "last_checked_at": "2026-12-06T00:11:21.908650+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-06T17:56:37.052377+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -58682,24 +58610,10 @@
       "title": "Soj Arach Shako Druid Torch Mal Ist Ohm",
       "url": "https://forums.d2jsp.org/topic.php?t=110832145&f=123",
       "first_seen_at": "2026-12-06T00:09:44.254468+00:00",
-      "last_checked_at": "2026-12-06T00:11:16.041235+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-06T17:56:52.759662+00:00",
+      "completed": true,
       "status": "parsed",
-      "samples": [
-        {
-          "kind": "rune",
-          "id": "Um",
-          "label": "Um",
-          "side": "unknown",
-          "price_fg": 75.0,
-          "title": "Soj Arach Shako Druid Torch Mal Ist Ohm",
-          "url": "https://forums.d2jsp.org/topic.php?t=110832145&f=123",
-          "observed_at": "2026-12-06T00:11:16.041235+00:00",
-          "topic_date": "2026-12-05",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        }
-      ]
+      "samples": []
     },
     "https://forums.d2jsp.org/topic.php?t=110832118&f=123": {
       "title": "O Sur",
@@ -59145,8 +59059,8 @@
       "title": "Unmade Cta",
       "url": "https://forums.d2jsp.org/topic.php?t=110830802&f=123",
       "first_seen_at": "2026-12-06T00:09:44.254468+00:00",
-      "last_checked_at": "2026-12-06T00:10:56.542944+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-06T17:56:40.236774+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -59495,8 +59409,8 @@
       "title": "Selling Zod",
       "url": "https://forums.d2jsp.org/topic.php?t=110829712&f=123",
       "first_seen_at": "2026-12-06T00:09:44.254468+00:00",
-      "last_checked_at": "2026-12-06T00:11:21.324991+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-06T17:57:03.281831+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -59658,8 +59572,8 @@
       "title": "Sur Ft",
       "url": "https://forums.d2jsp.org/topic.php?t=110829596&f=123",
       "first_seen_at": "2026-12-06T00:09:44.254468+00:00",
-      "last_checked_at": "2026-12-06T00:11:09.250403+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-06T17:56:45.041642+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -59853,8 +59767,8 @@
       "title": "Vex",
       "url": "https://forums.d2jsp.org/topic.php?t=110828776&f=123",
       "first_seen_at": "2026-12-06T00:09:44.254468+00:00",
-      "last_checked_at": "2026-12-06T00:10:45.644522+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-06T17:56:29.359202+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -60003,8 +59917,8 @@
       "title": "Sur Ohm Vex +",
       "url": "https://forums.d2jsp.org/topic.php?t=110828584&f=123",
       "first_seen_at": "2026-12-06T00:09:44.254468+00:00",
-      "last_checked_at": "2026-12-06T00:11:04.279299+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-06T17:56:40.637245+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -60142,24 +60056,10 @@
       "title": "Vex",
       "url": "https://forums.d2jsp.org/topic.php?t=110828450&f=123",
       "first_seen_at": "2026-12-06T00:09:44.254468+00:00",
-      "last_checked_at": "2026-12-06T00:10:57.299646+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-06T17:56:32.810294+00:00",
+      "completed": true,
       "status": "parsed",
-      "samples": [
-        {
-          "kind": "rune",
-          "id": "Vex",
-          "label": "Vex",
-          "side": "unknown",
-          "price_fg": 115.0,
-          "title": "Vex",
-          "url": "https://forums.d2jsp.org/topic.php?t=110828450&f=123",
-          "observed_at": "2026-12-06T00:10:57.299646+00:00",
-          "topic_date": "2026-12-04",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        }
-      ]
+      "samples": []
     },
     "https://forums.d2jsp.org/topic.php?t=110828375&f=123": {
       "title": "Selling Hrs",
@@ -60201,24 +60101,10 @@
       "title": "Sur",
       "url": "https://forums.d2jsp.org/topic.php?t=110828347&f=123",
       "first_seen_at": "2026-12-06T00:09:44.254468+00:00",
-      "last_checked_at": "2026-12-06T00:11:10.316720+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-06T17:56:55.976341+00:00",
+      "completed": true,
       "status": "parsed",
-      "samples": [
-        {
-          "kind": "rune",
-          "id": "Sur",
-          "label": "Sur",
-          "side": "unknown",
-          "price_fg": 500.0,
-          "title": "Sur",
-          "url": "https://forums.d2jsp.org/topic.php?t=110828347&f=123",
-          "observed_at": "2026-12-06T00:11:10.316720+00:00",
-          "topic_date": "2026-12-04",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        }
-      ]
+      "samples": []
     },
     "https://forums.d2jsp.org/topic.php?t=110828318&f=123": {
       "title": "Pul - 10fg",
@@ -60244,5 +60130,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-06T07:41:17.109723+00:00"
+  "updated_at": "2026-12-06T17:57:03.284118+00:00"
 }

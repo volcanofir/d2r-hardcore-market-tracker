@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-07T00:19:18.968182+00:00",
+  "updated_at": "2026-12-07T13:38:07.142533+00:00",
   "forum": "https://forums.d2jsp.org/forum.php?f=123&c=2",
   "topic_count": 0,
   "cached_topics": 4391,
   "parsed_topics": 4391,
-  "completed_topics": 3207,
+  "completed_topics": 3219,
   "parsed_this_run": 12,
-  "sample_count": 986,
+  "sample_count": 981,
   "legacy_sample_count": 0,
   "market": [
     {
@@ -713,42 +713,14 @@
       "kind": "rune",
       "id": "Ist",
       "label": "Ist",
-      "fair_fg": 31.66,
+      "fair_fg": 30.0,
       "iso_fg": 30.0,
       "ft_fg": 72.5,
       "trade_fg": 25.0,
-      "samples": 90,
+      "samples": 88,
       "confidence": "high",
-      "last_seen_at": "2026-12-07T00:18:50.747669+00:00",
+      "last_seen_at": "2026-12-05T07:57:28.966076+00:00",
       "sources": [
-        {
-          "kind": "rune",
-          "id": "Ist",
-          "label": "Ist",
-          "side": "ft",
-          "price_fg": 230.0,
-          "title": "Ohm Ist For 230fg",
-          "url": "https://forums.d2jsp.org/topic.php?t=110829659&f=123",
-          "observed_at": "2026-12-07T00:18:50.747669+00:00",
-          "topic_date": "2026-12-04",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/4 21:49"
-        },
-        {
-          "kind": "rune",
-          "id": "Ist",
-          "label": "Ist",
-          "side": "ft",
-          "price_fg": 50.0,
-          "title": "O Ist Vs 50fg",
-          "url": "https://forums.d2jsp.org/topic.php?t=110832588&f=123",
-          "observed_at": "2026-12-06T00:12:31.943192+00:00",
-          "topic_date": "2026-12-05",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/5 09:39"
-        },
         {
           "kind": "rune",
           "id": "Ist",
@@ -1056,6 +1028,34 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/25 20:47"
+        },
+        {
+          "kind": "rune",
+          "id": "Ist",
+          "label": "Ist",
+          "side": "trade",
+          "price_fg": 100.0,
+          "title": "Runes · T4T/sold signal",
+          "url": "https://forums.d2jsp.org/topic.php?t=110765789&f=123",
+          "observed_at": "2026-11-26T03:37:05.220100+00:00",
+          "topic_date": "2026-11-25",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/25 20:47"
+        },
+        {
+          "kind": "rune",
+          "id": "Ist",
+          "label": "Ist",
+          "side": "iso",
+          "price_fg": 80.0,
+          "title": "Wtb Ist5 80fg Each",
+          "url": "https://forums.d2jsp.org/topic.php?t=110758109&f=123",
+          "observed_at": "2026-11-26T03:36:42.424398+00:00",
+          "topic_date": "2026-11-24",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/24 21:22"
         }
       ]
     },
@@ -1571,7 +1571,7 @@
       "iso_fg": 100.0,
       "ft_fg": 60.0,
       "trade_fg": 50.0,
-      "samples": 60,
+      "samples": 59,
       "confidence": "high",
       "last_seen_at": "2026-12-06T00:14:54.028609+00:00",
       "sources": [
@@ -1602,20 +1602,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/12/4 21:55"
-        },
-        {
-          "kind": "rune",
-          "id": "Vex",
-          "label": "Vex",
-          "side": "unknown",
-          "price_fg": 100.0,
-          "title": "Nice Trade List Here",
-          "url": "https://forums.d2jsp.org/topic.php?t=110833688&f=123",
-          "observed_at": "2026-12-06T00:12:38.046532+00:00",
-          "topic_date": "2026-12-05",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/5 13:57"
         },
         {
           "kind": "rune",
@@ -1904,6 +1890,20 @@
           "side": "iso",
           "price_fg": 640.0,
           "title": "Iso Phoenix Runes",
+          "url": "https://forums.d2jsp.org/topic.php?t=110768542&f=123",
+          "observed_at": "2026-11-26T16:59:40.007017+00:00",
+          "topic_date": "2026-11-26",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/26 07:43"
+        },
+        {
+          "kind": "rune",
+          "id": "Vex",
+          "label": "Vex",
+          "side": "trade",
+          "price_fg": 645.0,
+          "title": "Iso Phoenix Runes · T4T/sold signal",
           "url": "https://forums.d2jsp.org/topic.php?t=110768542&f=123",
           "observed_at": "2026-11-26T16:59:40.007017+00:00",
           "topic_date": "2026-11-26",
@@ -3321,7 +3321,7 @@
       "iso_fg": 165.0,
       "ft_fg": 225.0,
       "trade_fg": 100.0,
-      "samples": 62,
+      "samples": 61,
       "confidence": "high",
       "last_seen_at": "2026-12-06T00:17:59.597580+00:00",
       "sources": [
@@ -3394,20 +3394,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/12/4 21:25"
-        },
-        {
-          "kind": "rune",
-          "id": "Ohm",
-          "label": "Ohm",
-          "side": "unknown",
-          "price_fg": 200.0,
-          "title": "Nice Trade List Here",
-          "url": "https://forums.d2jsp.org/topic.php?t=110833688&f=123",
-          "observed_at": "2026-12-06T00:12:38.046532+00:00",
-          "topic_date": "2026-12-05",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/5 13:57"
         },
         {
           "kind": "rune",
@@ -3660,6 +3646,20 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/26 03:35"
+        },
+        {
+          "kind": "rune",
+          "id": "Ohm",
+          "label": "Ohm",
+          "side": "unknown",
+          "price_fg": 250.0,
+          "title": "Ohm Rune",
+          "url": "https://forums.d2jsp.org/topic.php?t=110771415&f=123",
+          "observed_at": "2026-11-27T01:48:21.573575+00:00",
+          "topic_date": "2026-11-26",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/26 15:01"
         }
       ]
     },
@@ -5475,9 +5475,9 @@
       "label": "Gul",
       "fair_fg": 45.0,
       "iso_fg": 62.5,
-      "ft_fg": 55.0,
+      "ft_fg": 57.5,
       "trade_fg": 30.0,
-      "samples": 65,
+      "samples": 64,
       "confidence": "high",
       "last_seen_at": "2026-12-06T00:18:20.896550+00:00",
       "sources": [
@@ -5550,20 +5550,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/12/5 07:09"
-        },
-        {
-          "kind": "rune",
-          "id": "Gul",
-          "label": "Gul",
-          "side": "ft",
-          "price_fg": 50.0,
-          "title": "O Gul Vs 50fg",
-          "url": "https://forums.d2jsp.org/topic.php?t=110832573&f=123",
-          "observed_at": "2026-12-06T00:12:36.792193+00:00",
-          "topic_date": "2026-12-05",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/5 09:37"
         },
         {
           "kind": "rune",
@@ -5816,6 +5802,20 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/26 13:20"
+        },
+        {
+          "kind": "rune",
+          "id": "Gul",
+          "label": "Gul",
+          "side": "unknown",
+          "price_fg": 70.0,
+          "title": "Sur Lo Gul",
+          "url": "https://forums.d2jsp.org/topic.php?t=110767309&f=123",
+          "observed_at": "2026-11-27T01:46:58.070719+00:00",
+          "topic_date": "2026-11-26",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/26 03:08"
         }
       ]
     },

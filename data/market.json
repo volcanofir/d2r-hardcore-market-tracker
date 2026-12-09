@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-08T18:36:52.457212+00:00",
+  "updated_at": "2026-12-09T05:52:16.955092+00:00",
   "forum": "https://forums.d2jsp.org/forum.php?f=123&c=2",
   "topic_count": 0,
   "cached_topics": 4389,
   "parsed_topics": 4389,
-  "completed_topics": 3209,
+  "completed_topics": 3221,
   "parsed_this_run": 12,
-  "sample_count": 990,
+  "sample_count": 984,
   "legacy_sample_count": 0,
   "market": [
     {
@@ -1915,11 +1915,11 @@
       "kind": "rune",
       "id": "Pul",
       "label": "Pul",
-      "fair_fg": 15.0,
+      "fair_fg": 12.5,
       "iso_fg": 20.0,
       "ft_fg": 10.0,
       "trade_fg": 10.0,
-      "samples": 51,
+      "samples": 50,
       "confidence": "high",
       "last_seen_at": "2026-12-08T04:28:45.653372+00:00",
       "sources": [
@@ -1950,19 +1950,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/12/6 14:02"
-        },
-        {
-          "kind": "rune",
-          "id": "Pul",
-          "label": "Pul",
-          "side": "ft",
-          "price_fg": 35.0,
-          "title": "Mal Um Pul Vs 35 Fg",
-          "url": "https://forums.d2jsp.org/topic.php?t=110843637&f=123",
-          "observed_at": "2026-12-08T04:27:20.603751+00:00",
-          "topic_date": "2026-12-07",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
         },
         {
           "kind": "rune",
@@ -2257,6 +2244,20 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/27 06:30"
+        },
+        {
+          "kind": "rune",
+          "id": "Pul",
+          "label": "Pul",
+          "side": "ft",
+          "price_fg": 10.0,
+          "title": "Offerlist W Bin",
+          "url": "https://forums.d2jsp.org/topic.php?t=110772034&f=123",
+          "observed_at": "2026-11-27T12:31:35.216082+00:00",
+          "topic_date": "2026-11-26",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/26 19:08"
         }
       ]
     },
@@ -3738,24 +3739,10 @@
       "iso_fg": 425.0,
       "ft_fg": 1005.0,
       "trade_fg": 400.0,
-      "samples": 76,
+      "samples": 75,
       "confidence": "high",
-      "last_seen_at": "2026-12-08T04:27:15.411099+00:00",
+      "last_seen_at": "2026-12-06T00:19:46.053666+00:00",
       "sources": [
-        {
-          "kind": "rune",
-          "id": "Ber",
-          "label": "Ber",
-          "side": "unknown",
-          "price_fg": 950.0,
-          "title": "My Offerlist",
-          "url": "https://forums.d2jsp.org/topic.php?t=110843784&f=123",
-          "observed_at": "2026-12-08T04:27:15.411099+00:00",
-          "topic_date": "2026-12-07",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/7 02:38"
-        },
         {
           "kind": "rune",
           "id": "Ber",
@@ -4071,6 +4058,20 @@
           "side": "iso",
           "price_fg": 1300.0,
           "title": "Iso Enigma And Zod Rune",
+          "url": "https://forums.d2jsp.org/topic.php?t=110776973&f=123",
+          "observed_at": "2026-11-28T07:56:36.791540+00:00",
+          "topic_date": "2026-11-27",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/27 09:53"
+        },
+        {
+          "kind": "rune",
+          "id": "Ber",
+          "label": "Ber",
+          "side": "trade",
+          "price_fg": 1300.0,
+          "title": "Iso Enigma And Zod Rune · T4T/sold signal",
           "url": "https://forums.d2jsp.org/topic.php?t=110776973&f=123",
           "observed_at": "2026-11-28T07:56:36.791540+00:00",
           "topic_date": "2026-11-27",
@@ -4434,28 +4435,14 @@
       "kind": "rune",
       "id": "Lo",
       "label": "Lo",
-      "fair_fg": 275.0,
-      "iso_fg": 170.0,
-      "ft_fg": 410.0,
+      "fair_fg": 170.0,
+      "iso_fg": 165.0,
+      "ft_fg": 420.0,
       "trade_fg": 145.0,
-      "samples": 90,
+      "samples": 87,
       "confidence": "high",
-      "last_seen_at": "2026-12-08T04:27:57.745635+00:00",
+      "last_seen_at": "2026-12-08T04:27:52.600885+00:00",
       "sources": [
-        {
-          "kind": "rune",
-          "id": "Lo",
-          "label": "Lo",
-          "side": "iso",
-          "price_fg": 340.0,
-          "title": "Iso List",
-          "url": "https://forums.d2jsp.org/topic.php?t=110841076&f=123",
-          "observed_at": "2026-12-08T04:27:57.745635+00:00",
-          "topic_date": "2026-12-06",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/6 15:02"
-        },
         {
           "kind": "rune",
           "id": "Lo",
@@ -4483,34 +4470,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/12/7 01:25"
-        },
-        {
-          "kind": "rune",
-          "id": "Lo",
-          "label": "Lo",
-          "side": "unknown",
-          "price_fg": 300.0,
-          "title": "Lo",
-          "url": "https://forums.d2jsp.org/topic.php?t=110840864&f=123",
-          "observed_at": "2026-12-08T04:27:35.622043+00:00",
-          "topic_date": "2026-12-06",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/6 14:28"
-        },
-        {
-          "kind": "rune",
-          "id": "Lo",
-          "label": "Lo",
-          "side": "ft",
-          "price_fg": 250.0,
-          "title": "Lo X2 Vs 500fg",
-          "url": "https://forums.d2jsp.org/topic.php?t=110843911&f=123",
-          "observed_at": "2026-12-08T04:27:27.034806+00:00",
-          "topic_date": "2026-12-07",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/7 03:26"
         },
         {
           "kind": "rune",
@@ -4777,6 +4736,48 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/27 16:48"
+        },
+        {
+          "kind": "rune",
+          "id": "Lo",
+          "label": "Lo",
+          "side": "trade",
+          "price_fg": 400.0,
+          "title": "Fresh Lo 400fg · T4T/sold signal",
+          "url": "https://forums.d2jsp.org/topic.php?t=110780050&f=123",
+          "observed_at": "2026-11-28T07:57:13.169419+00:00",
+          "topic_date": "2026-11-27",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/27 16:48"
+        },
+        {
+          "kind": "rune",
+          "id": "Lo",
+          "label": "Lo",
+          "side": "unknown",
+          "price_fg": 425.0,
+          "title": "Hcl Runes And Packs",
+          "url": "https://forums.d2jsp.org/topic.php?t=110779473&f=123",
+          "observed_at": "2026-11-28T07:56:53.978943+00:00",
+          "topic_date": "2026-11-27",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/27 15:34"
+        },
+        {
+          "kind": "rune",
+          "id": "Lo",
+          "label": "Lo",
+          "side": "unknown",
+          "price_fg": 485.0,
+          "title": "4sok Eth Thrunder Maul",
+          "url": "https://forums.d2jsp.org/topic.php?t=110774112&f=123",
+          "observed_at": "2026-11-27T23:31:11.107658+00:00",
+          "topic_date": "2026-11-26",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/26 23:07"
         }
       ]
     },
@@ -5124,7 +5125,7 @@
       "iso_fg": 10.0,
       "ft_fg": 10.0,
       "trade_fg": 5.0,
-      "samples": 41,
+      "samples": 40,
       "confidence": "high",
       "last_seen_at": "2026-12-08T04:27:52.600885+00:00",
       "sources": [
@@ -5155,20 +5156,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/12/7 01:25"
-        },
-        {
-          "kind": "rune",
-          "id": "Lem",
-          "label": "Lem",
-          "side": "unknown",
-          "price_fg": 80.0,
-          "title": "My Offerlist",
-          "url": "https://forums.d2jsp.org/topic.php?t=110843784&f=123",
-          "observed_at": "2026-12-08T04:27:15.411099+00:00",
-          "topic_date": "2026-12-07",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/7 02:38"
         },
         {
           "kind": "rune",
@@ -5457,6 +5444,20 @@
           "side": "ft",
           "price_fg": 16.0,
           "title": "O 16 Fg For Lem Ko",
+          "url": "https://forums.d2jsp.org/topic.php?t=110765885&f=123",
+          "observed_at": "2026-11-26T03:37:20.576512+00:00",
+          "topic_date": "2026-11-25",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/25 21:02"
+        },
+        {
+          "kind": "rune",
+          "id": "Lem",
+          "label": "Lem",
+          "side": "trade",
+          "price_fg": 16.0,
+          "title": "O 16 Fg For Lem Ko · T4T/sold signal",
           "url": "https://forums.d2jsp.org/topic.php?t=110765885&f=123",
           "observed_at": "2026-11-26T03:37:20.576512+00:00",
           "topic_date": "2026-11-25",
@@ -8576,8 +8577,8 @@
   "price_parser": "season15-runes-c2-full-v5",
   "item_source_policy": "season15-items-static-catalog-v7-uber-keys",
   "item_catalog_count": 589,
-  "item_topic_count": 1,
-  "item_cached_topics": 1001,
+  "item_topic_count": 263,
+  "item_cached_topics": 1243,
   "item_parsed_topics": 159,
   "item_sample_count": 23
 }

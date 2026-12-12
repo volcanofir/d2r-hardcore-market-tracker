@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-11T23:45:31.251208+00:00",
+  "updated_at": "2026-12-12T14:53:06.869666+00:00",
   "forum": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-  "topic_count": 209,
-  "cached_topics": 4576,
-  "parsed_topics": 4574,
-  "completed_topics": 3454,
-  "parsed_this_run": 144,
-  "sample_count": 953,
+  "topic_count": 0,
+  "cached_topics": 4566,
+  "parsed_topics": 4566,
+  "completed_topics": 3458,
+  "parsed_this_run": 14,
+  "sample_count": 945,
   "legacy_sample_count": 0,
   "market": [
     {
@@ -17,7 +17,7 @@
       "iso_fg": 462.5,
       "ft_fg": 420.0,
       "trade_fg": 425.0,
-      "samples": 36,
+      "samples": 35,
       "confidence": "high",
       "last_seen_at": "2026-12-06T00:17:59.597580+00:00",
       "sources": [
@@ -48,20 +48,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/12/4 18:26"
-        },
-        {
-          "kind": "rune",
-          "id": "Cham",
-          "label": "Cham",
-          "side": "unknown",
-          "price_fg": 550.0,
-          "title": "Get Your Cham Here!",
-          "url": "https://forums.d2jsp.org/topic.php?t=110835287&f=123",
-          "observed_at": "2026-12-06T00:17:01.696451+00:00",
-          "topic_date": "2026-12-05",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/5 17:35"
         },
         {
           "kind": "rune",
@@ -356,6 +342,20 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/10 11:11"
+        },
+        {
+          "kind": "rune",
+          "id": "Cham",
+          "label": "Cham",
+          "side": "trade",
+          "price_fg": 300.0,
+          "title": "Cham - 300 Fg · T4T/sold signal",
+          "url": "https://forums.d2jsp.org/topic.php?t=110579762&f=123",
+          "observed_at": "2026-11-12T00:49:15.521301+00:00",
+          "topic_date": "2026-11-10",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/10 11:11"
         }
       ]
     },
@@ -365,9 +365,9 @@
       "label": "Ohm",
       "fair_fg": 200.0,
       "iso_fg": 165.0,
-      "ft_fg": 225.0,
+      "ft_fg": 230.0,
       "trade_fg": 100.0,
-      "samples": 61,
+      "samples": 60,
       "confidence": "high",
       "last_seen_at": "2026-12-06T00:17:59.597580+00:00",
       "sources": [
@@ -426,20 +426,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/12/5 04:35"
-        },
-        {
-          "kind": "rune",
-          "id": "Ohm",
-          "label": "Ohm",
-          "side": "ft",
-          "price_fg": 210.0,
-          "title": "Ft Sur 450 & Ohm 210 Fg.",
-          "url": "https://forums.d2jsp.org/topic.php?t=110829547&f=123",
-          "observed_at": "2026-12-06T00:17:12.230396+00:00",
-          "topic_date": "2026-12-04",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/4 21:25"
         },
         {
           "kind": "rune",
@@ -706,6 +692,20 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/26 15:01"
+        },
+        {
+          "kind": "rune",
+          "id": "Ohm",
+          "label": "Ohm",
+          "side": "ft",
+          "price_fg": 250.0,
+          "title": "Ohm Vs 250 Fg",
+          "url": "https://forums.d2jsp.org/topic.php?t=110771893&f=123",
+          "observed_at": "2026-11-27T01:48:15.283343+00:00",
+          "topic_date": "2026-11-26",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/26 16:11"
         }
       ]
     },
@@ -1135,9 +1135,9 @@
       "label": "Sur",
       "fair_fg": 200.0,
       "iso_fg": 200.0,
-      "ft_fg": 475.0,
+      "ft_fg": 500.0,
       "trade_fg": 200.0,
-      "samples": 58,
+      "samples": 57,
       "confidence": "high",
       "last_seen_at": "2026-12-06T00:19:10.365557+00:00",
       "sources": [
@@ -1168,20 +1168,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/12/5 04:18"
-        },
-        {
-          "kind": "rune",
-          "id": "Sur",
-          "label": "Sur",
-          "side": "ft",
-          "price_fg": 450.0,
-          "title": "Ft Sur 450 Fg",
-          "url": "https://forums.d2jsp.org/topic.php?t=110828783&f=123",
-          "observed_at": "2026-12-06T00:17:07.503999+00:00",
-          "topic_date": "2026-12-04",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/4 18:43"
         },
         {
           "kind": "rune",
@@ -1476,6 +1462,20 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/25 21:22"
+        },
+        {
+          "kind": "rune",
+          "id": "Sur",
+          "label": "Sur",
+          "side": "iso",
+          "price_fg": 725.0,
+          "title": "Buying Cham Lo And Sur",
+          "url": "https://forums.d2jsp.org/topic.php?t=110758290&f=123",
+          "observed_at": "2026-11-25T08:43:19.430042+00:00",
+          "topic_date": "2026-11-24",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/24 22:02"
         }
       ]
     },
@@ -4617,11 +4617,11 @@
       "kind": "rune",
       "id": "Gul",
       "label": "Gul",
-      "fair_fg": 45.0,
+      "fair_fg": 40.0,
       "iso_fg": 62.5,
-      "ft_fg": 57.5,
+      "ft_fg": 65.0,
       "trade_fg": 30.0,
-      "samples": 65,
+      "samples": 61,
       "confidence": "high",
       "last_seen_at": "2026-12-08T04:28:13.849223+00:00",
       "sources": [
@@ -4666,62 +4666,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/12/5 02:38"
-        },
-        {
-          "kind": "rune",
-          "id": "Gul",
-          "label": "Gul",
-          "side": "ft",
-          "price_fg": 45.0,
-          "title": "Gul 45fg - Pul 10 Fg",
-          "url": "https://forums.d2jsp.org/topic.php?t=110832355&f=123",
-          "observed_at": "2026-12-06T00:17:00.650331+00:00",
-          "topic_date": "2026-12-05",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/5 09:01"
-        },
-        {
-          "kind": "rune",
-          "id": "Gul",
-          "label": "Gul",
-          "side": "ft",
-          "price_fg": 45.0,
-          "title": "Gul Rune - 45fg",
-          "url": "https://forums.d2jsp.org/topic.php?t=110831716&f=123",
-          "observed_at": "2026-12-06T00:16:49.148648+00:00",
-          "topic_date": "2026-12-05",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/5 07:04"
-        },
-        {
-          "kind": "rune",
-          "id": "Gul",
-          "label": "Gul",
-          "side": "ft",
-          "price_fg": 50.0,
-          "title": "Gul Rune Vs 50 Fg",
-          "url": "https://forums.d2jsp.org/topic.php?t=110833058&f=123",
-          "observed_at": "2026-12-06T00:16:43.221447+00:00",
-          "topic_date": "2026-12-05",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/5 11:04"
-        },
-        {
-          "kind": "rune",
-          "id": "Gul",
-          "label": "Gul",
-          "side": "unknown",
-          "price_fg": 45.0,
-          "title": "Gul1",
-          "url": "https://forums.d2jsp.org/topic.php?t=110831743&f=123",
-          "observed_at": "2026-12-06T00:16:41.591313+00:00",
-          "topic_date": "2026-12-05",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/5 07:09"
         },
         {
           "kind": "rune",
@@ -4960,6 +4904,62 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/26 13:20"
+        },
+        {
+          "kind": "rune",
+          "id": "Gul",
+          "label": "Gul",
+          "side": "iso",
+          "price_fg": 60.0,
+          "title": "Iso Gul - 65fg",
+          "url": "https://forums.d2jsp.org/topic.php?t=110770683&f=123",
+          "observed_at": "2026-11-27T01:53:03.115171+00:00",
+          "topic_date": "2026-11-26",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/26 13:20"
+        },
+        {
+          "kind": "rune",
+          "id": "Gul",
+          "label": "Gul",
+          "side": "unknown",
+          "price_fg": 70.0,
+          "title": "Sur Lo Gul",
+          "url": "https://forums.d2jsp.org/topic.php?t=110767309&f=123",
+          "observed_at": "2026-11-27T01:46:58.070719+00:00",
+          "topic_date": "2026-11-26",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/26 03:08"
+        },
+        {
+          "kind": "rune",
+          "id": "Gul",
+          "label": "Gul",
+          "side": "iso",
+          "price_fg": 60.0,
+          "title": "Iso Ohm+vex",
+          "url": "https://forums.d2jsp.org/topic.php?t=110768594&f=123",
+          "observed_at": "2026-11-26T16:59:45.137590+00:00",
+          "topic_date": "2026-11-26",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/26 07:52"
+        },
+        {
+          "kind": "rune",
+          "id": "Gul",
+          "label": "Gul",
+          "side": "unknown",
+          "price_fg": 100.0,
+          "title": "Cham Gul Black Latent Black Cleft",
+          "url": "https://forums.d2jsp.org/topic.php?t=110716117&f=123",
+          "observed_at": "2026-11-21T11:15:00.260475+00:00",
+          "topic_date": "2026-11-20",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/20 20:40"
         }
       ]
     },
@@ -5429,11 +5429,11 @@
       "kind": "rune",
       "id": "Pul",
       "label": "Pul",
-      "fair_fg": 10.0,
+      "fair_fg": 12.5,
       "iso_fg": 20.0,
       "ft_fg": 10.0,
       "trade_fg": 10.0,
-      "samples": 47,
+      "samples": 46,
       "confidence": "high",
       "last_seen_at": "2026-12-08T04:28:45.653372+00:00",
       "sources": [
@@ -5492,20 +5492,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/12/4 18:12"
-        },
-        {
-          "kind": "rune",
-          "id": "Pul",
-          "label": "Pul",
-          "side": "ft",
-          "price_fg": 10.0,
-          "title": "Gul 45fg - Pul 10 Fg",
-          "url": "https://forums.d2jsp.org/topic.php?t=110832355&f=123",
-          "observed_at": "2026-12-06T00:17:00.650331+00:00",
-          "topic_date": "2026-12-05",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/5 09:01"
         },
         {
           "kind": "rune",
@@ -5772,6 +5758,20 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/26 04:57"
+        },
+        {
+          "kind": "rune",
+          "id": "Pul",
+          "label": "Pul",
+          "side": "unknown",
+          "price_fg": 30.0,
+          "title": "Shop Hc Ladder Pc",
+          "url": "https://forums.d2jsp.org/topic.php?t=110767418&f=123",
+          "observed_at": "2026-11-27T01:47:20.294054+00:00",
+          "topic_date": "2026-11-26",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/26 10:20"
         }
       ]
     },
@@ -8550,7 +8550,7 @@
   "item_source_policy": "season15-items-static-catalog-v7-uber-keys",
   "item_catalog_count": 589,
   "item_topic_count": 1,
-  "item_cached_topics": 1270,
+  "item_cached_topics": 1213,
   "item_parsed_topics": 159,
   "item_sample_count": 23
 }

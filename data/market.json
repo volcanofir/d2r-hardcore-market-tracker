@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-14T14:17:37.101151+00:00",
+  "updated_at": "2026-12-15T12:09:30.606240+00:00",
   "forum": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-  "topic_count": 0,
-  "cached_topics": 4401,
-  "parsed_topics": 4401,
-  "completed_topics": 3359,
-  "parsed_this_run": 15,
-  "sample_count": 860,
+  "topic_count": 128,
+  "cached_topics": 4526,
+  "parsed_topics": 4524,
+  "completed_topics": 3494,
+  "parsed_this_run": 138,
+  "sample_count": 858,
   "legacy_sample_count": 0,
   "market": [
     {
@@ -1061,11 +1061,11 @@
       "kind": "rune",
       "id": "Lo",
       "label": "Lo",
-      "fair_fg": 235.0,
+      "fair_fg": 170.0,
       "iso_fg": 150.0,
       "ft_fg": 420.0,
       "trade_fg": 141.0,
-      "samples": 76,
+      "samples": 75,
       "confidence": "high",
       "last_seen_at": "2026-12-08T04:27:52.600885+00:00",
       "sources": [
@@ -1096,20 +1096,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/12/7 01:25"
-        },
-        {
-          "kind": "rune",
-          "id": "Lo",
-          "label": "Lo",
-          "side": "unknown",
-          "price_fg": 350.0,
-          "title": "Ars Dul'mephisto",
-          "url": "https://forums.d2jsp.org/topic.php?t=110833034&f=123",
-          "observed_at": "2026-12-06T00:19:03.250068+00:00",
-          "topic_date": "2026-12-05",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/5 11:00"
         },
         {
           "kind": "rune",
@@ -1404,6 +1390,20 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/26 16:51"
+        },
+        {
+          "kind": "rune",
+          "id": "Lo",
+          "label": "Lo",
+          "side": "iso",
+          "price_fg": 450.0,
+          "title": "Wtb Hc Rune Lo1 450fg",
+          "url": "https://forums.d2jsp.org/topic.php?t=110773278&f=123",
+          "observed_at": "2026-11-27T12:30:59.095916+00:00",
+          "topic_date": "2026-11-26",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/26 20:20"
         }
       ]
     },
@@ -2115,24 +2115,10 @@
       "iso_fg": 200.0,
       "ft_fg": 500.0,
       "trade_fg": 200.0,
-      "samples": 52,
+      "samples": 51,
       "confidence": "high",
-      "last_seen_at": "2026-12-06T00:19:10.365557+00:00",
+      "last_seen_at": "2026-12-05T07:59:16.510954+00:00",
       "sources": [
-        {
-          "kind": "rune",
-          "id": "Sur",
-          "label": "Sur",
-          "side": "ft",
-          "price_fg": 550.0,
-          "title": "550fg Sur Rune",
-          "url": "https://forums.d2jsp.org/topic.php?t=110833929&f=123",
-          "observed_at": "2026-12-06T00:19:10.365557+00:00",
-          "topic_date": "2026-12-05",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/5 13:44"
-        },
         {
           "kind": "rune",
           "id": "Sur",
@@ -2454,6 +2440,20 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/19 09:49"
+        },
+        {
+          "kind": "rune",
+          "id": "Sur",
+          "label": "Sur",
+          "side": "unknown",
+          "price_fg": 1400.0,
+          "title": "Fresh Rune Sur",
+          "url": "https://forums.d2jsp.org/topic.php?t=110684577&f=123",
+          "observed_at": "2026-11-19T02:38:17.684931+00:00",
+          "topic_date": "2026-11-18",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/18 11:26"
         }
       ]
     },

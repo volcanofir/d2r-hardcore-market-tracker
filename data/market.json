@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-16T06:00:07.703727+00:00",
+  "updated_at": "2026-12-16T17:19:31.113230+00:00",
   "forum": "https://forums.d2jsp.org/forum.php?f=123&c=2",
   "topic_count": 0,
   "cached_topics": 4470,
   "parsed_topics": 4470,
-  "completed_topics": 3452,
-  "parsed_this_run": 14,
-  "sample_count": 847,
+  "completed_topics": 3464,
+  "parsed_this_run": 12,
+  "sample_count": 840,
   "legacy_sample_count": 0,
   "market": [
     {
@@ -283,7 +283,7 @@
       "iso_fg": 40.0,
       "ft_fg": 42.5,
       "trade_fg": 20.0,
-      "samples": 77,
+      "samples": 76,
       "confidence": "high",
       "last_seen_at": "2026-12-08T04:27:52.600885+00:00",
       "sources": [
@@ -396,20 +396,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/12/4 23:12"
-        },
-        {
-          "kind": "rune",
-          "id": "Mal",
-          "label": "Mal",
-          "side": "unknown",
-          "price_fg": 30.0,
-          "title": "Micro Market",
-          "url": "https://forums.d2jsp.org/topic.php?t=110825245&f=123",
-          "observed_at": "2026-12-05T07:56:16.995832+00:00",
-          "topic_date": "2026-12-04",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/4 06:38"
         },
         {
           "kind": "rune",
@@ -614,6 +600,20 @@
           "side": "iso",
           "price_fg": 45.0,
           "title": "Easy Iso",
+          "url": "https://forums.d2jsp.org/topic.php?t=110770276&f=123",
+          "observed_at": "2026-11-27T01:55:36.121526+00:00",
+          "topic_date": "2026-11-26",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/26 12:19"
+        },
+        {
+          "kind": "rune",
+          "id": "Mal",
+          "label": "Mal",
+          "side": "trade",
+          "price_fg": 40.0,
+          "title": "Easy Iso · T4T/sold signal",
           "url": "https://forums.d2jsp.org/topic.php?t=110770276&f=123",
           "observed_at": "2026-11-27T01:55:36.121526+00:00",
           "topic_date": "2026-11-26",
@@ -1065,7 +1065,7 @@
       "iso_fg": 200.0,
       "ft_fg": 500.0,
       "trade_fg": 200.0,
-      "samples": 51,
+      "samples": 50,
       "confidence": "high",
       "last_seen_at": "2026-12-05T07:59:16.510954+00:00",
       "sources": [
@@ -1096,20 +1096,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/12/4 13:55"
-        },
-        {
-          "kind": "rune",
-          "id": "Sur",
-          "label": "Sur",
-          "side": "unknown",
-          "price_fg": 500.0,
-          "title": "Micro Market",
-          "url": "https://forums.d2jsp.org/topic.php?t=110825245&f=123",
-          "observed_at": "2026-12-05T07:56:16.995832+00:00",
-          "topic_date": "2026-12-04",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/4 06:38"
         },
         {
           "kind": "rune",
@@ -1404,6 +1390,20 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/18 11:26"
+        },
+        {
+          "kind": "rune",
+          "id": "Sur",
+          "label": "Sur",
+          "side": "ft",
+          "price_fg": 1350.0,
+          "title": "Sur Rune 1350 Fg",
+          "url": "https://forums.d2jsp.org/topic.php?t=110690014&f=123",
+          "observed_at": "2026-11-19T02:36:53.968972+00:00",
+          "topic_date": "2026-11-18",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/18 17:51"
         }
       ]
     },
@@ -2112,10 +2112,10 @@
       "id": "Vex",
       "label": "Vex",
       "fair_fg": 50.0,
-      "iso_fg": 97.5,
+      "iso_fg": 80.0,
       "ft_fg": 90.0,
       "trade_fg": 50.0,
-      "samples": 51,
+      "samples": 50,
       "confidence": "high",
       "last_seen_at": "2026-12-05T07:59:28.614839+00:00",
       "sources": [
@@ -2160,20 +2160,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/12/4 01:10"
-        },
-        {
-          "kind": "rune",
-          "id": "Vex",
-          "label": "Vex",
-          "side": "iso",
-          "price_fg": 115.0,
-          "title": "Iso Vex Ist",
-          "url": "https://forums.d2jsp.org/topic.php?t=110827078&f=123",
-          "observed_at": "2026-12-05T07:56:47.353894+00:00",
-          "topic_date": "2026-12-04",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/4 13:13"
         },
         {
           "kind": "rune",
@@ -2448,6 +2434,20 @@
           "side": "iso",
           "price_fg": 250.0,
           "title": "Iso Vex=250fg Silks Of The Victor=80fg",
+          "url": "https://forums.d2jsp.org/topic.php?t=110717295&f=123",
+          "observed_at": "2026-11-21T11:13:14.496599+00:00",
+          "topic_date": "2026-11-20",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/20 23:35"
+        },
+        {
+          "kind": "rune",
+          "id": "Vex",
+          "label": "Vex",
+          "side": "trade",
+          "price_fg": 250.0,
+          "title": "Iso Vex=250fg Silks Of The Victor=80fg · T4T/sold signal",
           "url": "https://forums.d2jsp.org/topic.php?t=110717295&f=123",
           "observed_at": "2026-11-21T11:13:14.496599+00:00",
           "topic_date": "2026-11-20",
@@ -3483,11 +3483,11 @@
       "kind": "rune",
       "id": "Pul",
       "label": "Pul",
-      "fair_fg": 10.0,
+      "fair_fg": 12.5,
       "iso_fg": 20.0,
       "ft_fg": 16.5,
       "trade_fg": 10.0,
-      "samples": 43,
+      "samples": 42,
       "confidence": "high",
       "last_seen_at": "2026-12-08T04:28:45.653372+00:00",
       "sources": [
@@ -3664,20 +3664,6 @@
           "id": "Pul",
           "label": "Pul",
           "side": "unknown",
-          "price_fg": 10.0,
-          "title": "Micro Market",
-          "url": "https://forums.d2jsp.org/topic.php?t=110825245&f=123",
-          "observed_at": "2026-12-05T07:56:16.995832+00:00",
-          "topic_date": "2026-12-04",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/4 06:38"
-        },
-        {
-          "kind": "rune",
-          "id": "Pul",
-          "label": "Pul",
-          "side": "unknown",
           "price_fg": 15.0,
           "title": "Pul And Mal",
           "url": "https://forums.d2jsp.org/topic.php?t=110824786&f=123",
@@ -3826,6 +3812,20 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/24 21:24"
+        },
+        {
+          "kind": "rune",
+          "id": "Pul",
+          "label": "Pul",
+          "side": "iso",
+          "price_fg": 45.0,
+          "title": "Iso List Items",
+          "url": "https://forums.d2jsp.org/topic.php?t=110757977&f=123",
+          "observed_at": "2026-11-26T03:38:55.437813+00:00",
+          "topic_date": "2026-11-24",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/24 20:58"
         }
       ]
     },
@@ -3977,7 +3977,7 @@
       "iso_fg": 10.0,
       "ft_fg": 13.0,
       "trade_fg": 10.0,
-      "samples": 35,
+      "samples": 34,
       "confidence": "high",
       "last_seen_at": "2026-12-08T04:27:52.600885+00:00",
       "sources": [
@@ -4008,20 +4008,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/12/7 01:25"
-        },
-        {
-          "kind": "rune",
-          "id": "Lem",
-          "label": "Lem",
-          "side": "unknown",
-          "price_fg": 8.0,
-          "title": "Micro Market",
-          "url": "https://forums.d2jsp.org/topic.php?t=110825245&f=123",
-          "observed_at": "2026-12-05T07:56:16.995832+00:00",
-          "topic_date": "2026-12-04",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/4 06:38"
         },
         {
           "kind": "rune",
@@ -4316,6 +4302,20 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/25 20:47"
+        },
+        {
+          "kind": "rune",
+          "id": "Lem",
+          "label": "Lem",
+          "side": "iso",
+          "price_fg": 40.0,
+          "title": "Iso Lem Pul Vipermagi,spirit St 35res 35fcr",
+          "url": "https://forums.d2jsp.org/topic.php?t=110748287&f=123",
+          "observed_at": "2026-11-24T13:50:09.859393+00:00",
+          "topic_date": "2026-11-23",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/23 17:31"
         }
       ]
     },
@@ -5373,11 +5373,11 @@
       "kind": "rune",
       "id": "Gul",
       "label": "Gul",
-      "fair_fg": 55.0,
+      "fair_fg": 47.5,
       "iso_fg": 62.5,
       "ft_fg": 70.0,
       "trade_fg": 27.5,
-      "samples": 57,
+      "samples": 56,
       "confidence": "high",
       "last_seen_at": "2026-12-08T04:28:13.849223+00:00",
       "sources": [
@@ -5422,20 +5422,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/12/4 23:12"
-        },
-        {
-          "kind": "rune",
-          "id": "Gul",
-          "label": "Gul",
-          "side": "unknown",
-          "price_fg": 60.0,
-          "title": "Micro Market",
-          "url": "https://forums.d2jsp.org/topic.php?t=110825245&f=123",
-          "observed_at": "2026-12-05T07:56:16.995832+00:00",
-          "topic_date": "2026-12-04",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/4 06:38"
         },
         {
           "kind": "rune",
@@ -5710,6 +5696,20 @@
           "side": "iso",
           "price_fg": 120.0,
           "title": "Iso Gul",
+          "url": "https://forums.d2jsp.org/topic.php?t=110705116&f=123",
+          "observed_at": "2026-11-20T11:48:19.113842+00:00",
+          "topic_date": "2026-11-19",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/19 20:54"
+        },
+        {
+          "kind": "rune",
+          "id": "Gul",
+          "label": "Gul",
+          "side": "trade",
+          "price_fg": 120.0,
+          "title": "Iso Gul · T4T/sold signal",
           "url": "https://forums.d2jsp.org/topic.php?t=110705116&f=123",
           "observed_at": "2026-11-20T11:48:19.113842+00:00",
           "topic_date": "2026-11-19",
@@ -7135,28 +7135,14 @@
       "kind": "rune",
       "id": "Io",
       "label": "Io",
-      "fair_fg": 4.0,
-      "iso_fg": 4.0,
+      "fair_fg": 3.0,
+      "iso_fg": 3.0,
       "ft_fg": null,
       "trade_fg": 2.5,
-      "samples": 4,
-      "confidence": "medium",
-      "last_seen_at": "2026-12-05T07:56:15.833549+00:00",
+      "samples": 3,
+      "confidence": "low",
+      "last_seen_at": "2026-11-27T01:46:46.193459+00:00",
       "sources": [
-        {
-          "kind": "rune",
-          "id": "Io",
-          "label": "Io",
-          "side": "iso",
-          "price_fg": 5.0,
-          "title": "My Iso",
-          "url": "https://forums.d2jsp.org/topic.php?t=110826951&f=123",
-          "observed_at": "2026-12-05T07:56:15.833549+00:00",
-          "topic_date": "2026-12-04",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/4 12:51"
-        },
         {
           "kind": "rune",
           "id": "Io",
@@ -8124,7 +8110,7 @@
   "price_parser": "season15-runes-c2-full-v5",
   "item_source_policy": "season15-items-static-catalog-v7-uber-keys",
   "item_catalog_count": 589,
-  "item_topic_count": 229,
+  "item_topic_count": 1,
   "item_cached_topics": 1256,
   "item_parsed_topics": 99,
   "item_sample_count": 17

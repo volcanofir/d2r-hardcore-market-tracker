@@ -6,185 +6,6 @@
   "rune_source_policy": "runes-c2-full-backfill-v5-eth-disambiguation",
   "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
   "topics": {
-    "https://forums.d2jsp.org/topic.php?t=110488226&f=123": {
-      "title": "Items Ft",
-      "url": "https://forums.d2jsp.org/topic.php?t=110488226&f=123",
-      "first_seen_at": "2026-10-18T15:54:21.489774+00:00",
-      "last_checked_at": "2026-10-18T23:17:19.243566+00:00",
-      "completed": true,
-      "status": "parsed",
-      "samples": []
-    },
-    "https://forums.d2jsp.org/topic.php?t=110488201&f=123": {
-      "title": "7x Ist + 7x Gul Package",
-      "url": "https://forums.d2jsp.org/topic.php?t=110488201&f=123",
-      "first_seen_at": "2026-10-18T15:54:21.489774+00:00",
-      "last_checked_at": "2026-10-18T23:17:23.480317+00:00",
-      "completed": true,
-      "status": "parsed",
-      "samples": []
-    },
-    "https://forums.d2jsp.org/topic.php?t=110488184&f=123": {
-      "title": "Sur Rune",
-      "url": "https://forums.d2jsp.org/topic.php?t=110488184&f=123",
-      "first_seen_at": "2026-10-18T15:54:21.489774+00:00",
-      "last_checked_at": "2026-10-18T23:17:07.955496+00:00",
-      "completed": true,
-      "status": "parsed",
-      "samples": []
-    },
-    "https://forums.d2jsp.org/topic.php?t=110488115&f=123": {
-      "title": "Shop",
-      "url": "https://forums.d2jsp.org/topic.php?t=110488115&f=123",
-      "first_seen_at": "2026-10-18T15:54:21.489774+00:00",
-      "last_checked_at": "2026-10-18T23:17:11.468427+00:00",
-      "completed": true,
-      "status": "parsed",
-      "samples": []
-    },
-    "https://forums.d2jsp.org/topic.php?t=110488115&f=123&o=10": {
-      "title": "2",
-      "url": "https://forums.d2jsp.org/topic.php?t=110488115&f=123&o=10",
-      "first_seen_at": "2026-10-18T15:54:21.489774+00:00",
-      "last_checked_at": "2026-10-18T15:55:14.688119+00:00",
-      "completed": true,
-      "status": "parsed",
-      "samples": [
-        {
-          "kind": "rune",
-          "id": "Vex",
-          "label": "Vex",
-          "side": "unknown",
-          "price_fg": 50.0,
-          "title": "2",
-          "url": "https://forums.d2jsp.org/topic.php?t=110488115&f=123&o=10",
-          "observed_at": "2026-10-18T15:55:14.688119+00:00",
-          "topic_date": "2026-10-17",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        },
-        {
-          "kind": "rune",
-          "id": "Vex",
-          "label": "Vex",
-          "side": "trade",
-          "price_fg": 50.0,
-          "title": "2 · T4T/sold signal",
-          "url": "https://forums.d2jsp.org/topic.php?t=110488115&f=123&o=10",
-          "observed_at": "2026-10-18T15:55:14.688119+00:00",
-          "topic_date": "2026-10-17",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        }
-      ]
-    },
-    "https://forums.d2jsp.org/topic.php?t=110488115&f=123&o=20": {
-      "title": "3",
-      "url": "https://forums.d2jsp.org/topic.php?t=110488115&f=123&o=20",
-      "first_seen_at": "2026-10-18T15:54:21.489774+00:00",
-      "last_checked_at": "2026-10-18T23:17:47.870106+00:00",
-      "completed": true,
-      "status": "parsed",
-      "samples": []
-    },
-    "https://forums.d2jsp.org/topic.php?t=110488068&f=123": {
-      "title": "Um Ber Lo",
-      "url": "https://forums.d2jsp.org/topic.php?t=110488068&f=123",
-      "first_seen_at": "2026-10-18T15:54:21.489774+00:00",
-      "last_checked_at": "2026-10-18T15:54:59.660481+00:00",
-      "completed": true,
-      "status": "parsed",
-      "samples": [
-        {
-          "kind": "rune",
-          "id": "Ber",
-          "label": "Ber",
-          "side": "unknown",
-          "price_fg": 420.0,
-          "title": "Um Ber Lo",
-          "url": "https://forums.d2jsp.org/topic.php?t=110488068&f=123",
-          "observed_at": "2026-10-18T15:54:59.660481+00:00",
-          "topic_date": "2026-10-16",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        },
-        {
-          "kind": "rune",
-          "id": "Um",
-          "label": "Um",
-          "side": "unknown",
-          "price_fg": 12.5,
-          "title": "Um Ber Lo",
-          "url": "https://forums.d2jsp.org/topic.php?t=110488068&f=123",
-          "observed_at": "2026-10-18T15:54:59.660481+00:00",
-          "topic_date": "2026-10-16",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        },
-        {
-          "kind": "rune",
-          "id": "Ber",
-          "label": "Ber",
-          "side": "trade",
-          "price_fg": 420.0,
-          "title": "Um Ber Lo · T4T/sold signal",
-          "url": "https://forums.d2jsp.org/topic.php?t=110488068&f=123",
-          "observed_at": "2026-10-18T15:54:59.660481+00:00",
-          "topic_date": "2026-10-16",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        },
-        {
-          "kind": "rune",
-          "id": "Um",
-          "label": "Um",
-          "side": "trade",
-          "price_fg": 12.5,
-          "title": "Um Ber Lo · T4T/sold signal",
-          "url": "https://forums.d2jsp.org/topic.php?t=110488068&f=123",
-          "observed_at": "2026-10-18T15:54:59.660481+00:00",
-          "topic_date": "2026-10-16",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        }
-      ]
-    },
-    "https://forums.d2jsp.org/topic.php?t=110488050&f=123": {
-      "title": "Gul",
-      "url": "https://forums.d2jsp.org/topic.php?t=110488050&f=123",
-      "first_seen_at": "2026-10-18T15:54:21.489774+00:00",
-      "last_checked_at": "2026-10-18T23:17:23.138019+00:00",
-      "completed": true,
-      "status": "parsed",
-      "samples": []
-    },
-    "https://forums.d2jsp.org/topic.php?t=110488048&f=123": {
-      "title": "Ist",
-      "url": "https://forums.d2jsp.org/topic.php?t=110488048&f=123",
-      "first_seen_at": "2026-10-18T15:54:21.489774+00:00",
-      "last_checked_at": "2026-10-18T23:17:15.442799+00:00",
-      "completed": true,
-      "status": "parsed",
-      "samples": []
-    },
-    "https://forums.d2jsp.org/topic.php?t=110488019&f=123": {
-      "title": "Iso Vex Rune",
-      "url": "https://forums.d2jsp.org/topic.php?t=110488019&f=123",
-      "first_seen_at": "2026-10-18T15:54:21.489774+00:00",
-      "last_checked_at": "2026-10-18T23:17:26.208077+00:00",
-      "completed": true,
-      "status": "parsed",
-      "samples": []
-    },
-    "https://forums.d2jsp.org/topic.php?t=110487427&f=123&o=10": {
-      "title": "2",
-      "url": "https://forums.d2jsp.org/topic.php?t=110487427&f=123&o=10",
-      "first_seen_at": "2026-10-18T15:54:21.489774+00:00",
-      "last_checked_at": "2026-10-18T23:17:30.243285+00:00",
-      "completed": true,
-      "status": "parsed",
-      "samples": []
-    },
     "https://forums.d2jsp.org/topic.php?t=110497174&f=123": {
       "title": "Selling Entire Warlock Abyss Kit",
       "url": "https://forums.d2jsp.org/topic.php?t=110497174&f=123",
@@ -45499,8 +45320,8 @@
       "title": "O Lo - Need Fg",
       "url": "https://forums.d2jsp.org/topic.php?t=110823447&f=123",
       "first_seen_at": "2026-12-04T04:23:54.523466+00:00",
-      "last_checked_at": "2026-12-04T04:26:15.486384+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-17T19:46:44.045923+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -45712,8 +45533,8 @@
       "title": "Runes Ft Here",
       "url": "https://forums.d2jsp.org/topic.php?t=110823256&f=123",
       "first_seen_at": "2026-12-04T04:23:54.523466+00:00",
-      "last_checked_at": "2026-12-04T04:25:46.592457+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-17T19:46:25.194168+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -46032,8 +45853,8 @@
       "title": "Rune Pack Ist Mal Um Pul",
       "url": "https://forums.d2jsp.org/topic.php?t=110822519&f=123",
       "first_seen_at": "2026-12-04T04:23:54.523466+00:00",
-      "last_checked_at": "2026-12-04T04:25:56.997153+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-17T19:46:33.298797+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -46410,8 +46231,8 @@
       "title": "O Lo + Jah Quick",
       "url": "https://forums.d2jsp.org/topic.php?t=110819353&f=123",
       "first_seen_at": "2026-12-04T04:23:54.523466+00:00",
-      "last_checked_at": "2026-12-04T04:26:21.752409+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-17T19:46:55.218518+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -46662,8 +46483,8 @@
       "title": "O Sur Rune",
       "url": "https://forums.d2jsp.org/topic.php?t=110819125&f=123",
       "first_seen_at": "2026-12-04T04:23:54.523466+00:00",
-      "last_checked_at": "2026-12-04T04:26:08.829253+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-17T19:46:34.922250+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -46717,8 +46538,8 @@
       "title": "O Lo Rune",
       "url": "https://forums.d2jsp.org/topic.php?t=110819025&f=123",
       "first_seen_at": "2026-12-04T04:23:54.523466+00:00",
-      "last_checked_at": "2026-12-04T04:26:14.260582+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-17T19:46:39.225063+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -46771,8 +46592,8 @@
       "title": "Runes",
       "url": "https://forums.d2jsp.org/topic.php?t=110815912&f=123",
       "first_seen_at": "2026-12-04T04:23:54.523466+00:00",
-      "last_checked_at": "2026-12-04T04:25:51.913539+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-17T19:46:31.621758+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -46839,8 +46660,8 @@
       "title": "O Freash Jah Rune",
       "url": "https://forums.d2jsp.org/topic.php?t=110815848&f=123",
       "first_seen_at": "2026-12-04T04:23:54.523466+00:00",
-      "last_checked_at": "2026-12-04T04:26:41.080094+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-17T19:46:47.223073+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -46848,8 +46669,8 @@
       "title": "O Rune Pack",
       "url": "https://forums.d2jsp.org/topic.php?t=110815823&f=123",
       "first_seen_at": "2026-12-04T04:23:54.523466+00:00",
-      "last_checked_at": "2026-12-04T04:26:16.857877+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-17T19:46:40.369453+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -47478,24 +47299,10 @@
       "title": "10 Fg Or Um For Socket Punch",
       "url": "https://forums.d2jsp.org/topic.php?t=110827589&f=123",
       "first_seen_at": "2026-12-05T07:54:15.194690+00:00",
-      "last_checked_at": "2026-12-05T07:59:33.462104+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-17T19:46:22.646780+00:00",
+      "completed": true,
       "status": "parsed",
-      "samples": [
-        {
-          "kind": "rune",
-          "id": "Um",
-          "label": "Um",
-          "side": "ft",
-          "price_fg": 10.0,
-          "title": "10 Fg Or Um For Socket Punch",
-          "url": "https://forums.d2jsp.org/topic.php?t=110827589&f=123",
-          "observed_at": "2026-12-05T07:59:33.462104+00:00",
-          "topic_date": "2026-12-04",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        }
-      ]
+      "samples": []
     },
     "https://forums.d2jsp.org/topic.php?t=110827511&f=123": {
       "title": "0.5 Fg Shop",
@@ -47546,8 +47353,8 @@
       "title": "- Some Items Ft -",
       "url": "https://forums.d2jsp.org/topic.php?t=110827276&f=123",
       "first_seen_at": "2026-12-05T07:54:15.194690+00:00",
-      "last_checked_at": "2026-12-05T07:59:39.208460+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-17T19:46:24.075500+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -47960,37 +47767,10 @@
       "title": "2",
       "url": "https://forums.d2jsp.org/topic.php?t=110824964&f=123&o=10",
       "first_seen_at": "2026-12-05T07:54:15.194690+00:00",
-      "last_checked_at": "2026-12-05T07:59:27.652924+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-17T19:46:20.974278+00:00",
+      "completed": true,
       "status": "parsed",
-      "samples": [
-        {
-          "kind": "rune",
-          "id": "Cham",
-          "label": "Cham",
-          "side": "unknown",
-          "price_fg": 395.0,
-          "title": "2",
-          "url": "https://forums.d2jsp.org/topic.php?t=110824964&f=123&o=10",
-          "observed_at": "2026-12-05T07:59:27.652924+00:00",
-          "topic_date": "2026-12-04",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        },
-        {
-          "kind": "rune",
-          "id": "Lo",
-          "label": "Lo",
-          "side": "unknown",
-          "price_fg": 320.0,
-          "title": "2",
-          "url": "https://forums.d2jsp.org/topic.php?t=110824964&f=123&o=10",
-          "observed_at": "2026-12-05T07:59:27.652924+00:00",
-          "topic_date": "2026-12-04",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        }
-      ]
+      "samples": []
     },
     "https://forums.d2jsp.org/topic.php?t=110824913&f=123": {
       "title": "Paying 4 Fgs For 1 Ko Rune",
@@ -56991,5 +56771,5 @@
       "samples": []
     }
   },
-  "updated_at": "2026-12-17T13:15:18.544677+00:00"
+  "updated_at": "2026-12-17T19:46:55.222120+00:00"
 }

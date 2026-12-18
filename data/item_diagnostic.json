@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T09:50:01.013837+00:00",
+  "updated_at": "2026-12-18T17:46:37.428923+00:00",
   "source_policy": "season15-items-static-catalog-v7-uber-keys",
   "catalog_items": 589,
   "forum_pages": [
@@ -15,11 +15,11 @@
     {
       "url": "https://forums.d2jsp.org/forum.php?f=123&o=25",
       "offset": 25,
-      "topics": 0,
-      "reader_bytes": 530,
+      "topics": 33,
+      "reader_bytes": 11183,
       "direct_bytes": 0,
       "reader_error": null,
-      "direct_error": "403 Client Error: Forbidden for url: https://forums.d2jsp.org/forum.php?f=123&o=25"
+      "direct_error": null
     },
     {
       "url": "https://forums.d2jsp.org/forum.php?f=123&o=50",
@@ -76,8 +76,8 @@
       "direct_error": "403 Client Error: Forbidden for url: https://forums.d2jsp.org/forum.php?f=123&o=175"
     }
   ],
-  "discovered_topics": 1,
-  "cached_topics": 1285,
+  "discovered_topics": 34,
+  "cached_topics": 1316,
   "selected_topics": 1,
   "parsed_this_run": 1,
   "combined_samples": 18,

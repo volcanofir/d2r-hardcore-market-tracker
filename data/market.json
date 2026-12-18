@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-18T00:43:13.348160+00:00",
+  "updated_at": "2026-12-18T09:50:01.009872+00:00",
   "forum": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-  "topic_count": 54,
-  "cached_topics": 4461,
-  "parsed_topics": 4461,
-  "completed_topics": 3515,
-  "parsed_this_run": 66,
-  "sample_count": 810,
+  "topic_count": 130,
+  "cached_topics": 4565,
+  "parsed_topics": 4564,
+  "completed_topics": 3630,
+  "parsed_this_run": 141,
+  "sample_count": 806,
   "legacy_sample_count": 0,
   "market": [
     {
       "kind": "rune",
       "id": "Ist",
       "label": "Ist",
-      "fair_fg": 50.0,
-      "iso_fg": 35.0,
+      "fair_fg": 42.5,
+      "iso_fg": 32.5,
       "ft_fg": 80.0,
       "trade_fg": 25.0,
-      "samples": 79,
+      "samples": 78,
       "confidence": "high",
       "last_seen_at": "2026-12-08T04:26:19.291687+00:00",
       "sources": [
@@ -1033,11 +1033,11 @@
       "kind": "rune",
       "id": "Ber",
       "label": "Ber",
-      "fair_fg": 425.0,
+      "fair_fg": 412.5,
       "iso_fg": 400.0,
       "ft_fg": 1075.0,
       "trade_fg": 400.0,
-      "samples": 61,
+      "samples": 60,
       "confidence": "high",
       "last_seen_at": "2026-12-06T00:12:57.124312+00:00",
       "sources": [
@@ -1227,20 +1227,6 @@
           "kind": "rune",
           "id": "Ber",
           "label": "Ber",
-          "side": "iso",
-          "price_fg": 1000.0,
-          "title": "Iso Jah Ber",
-          "url": "https://forums.d2jsp.org/topic.php?t=110822452&f=123",
-          "observed_at": "2026-12-04T04:27:59.836198+00:00",
-          "topic_date": "2026-12-03",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/3 16:43"
-        },
-        {
-          "kind": "rune",
-          "id": "Ber",
-          "label": "Ber",
           "side": "ft",
           "price_fg": 950.0,
           "title": "Offering 950fg For Ber Rune",
@@ -1376,6 +1362,20 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/26 09:06"
+        },
+        {
+          "kind": "rune",
+          "id": "Ber",
+          "label": "Ber",
+          "side": "unknown",
+          "price_fg": 1000.0,
+          "title": "Isoo Enigma Or",
+          "url": "https://forums.d2jsp.org/topic.php?t=110771042&f=123",
+          "observed_at": "2026-11-27T01:51:32.917499+00:00",
+          "topic_date": "2026-11-26",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/26 14:11"
         }
       ]
     },
@@ -3277,7 +3277,7 @@
       "iso_fg": 700.0,
       "ft_fg": 700.0,
       "trade_fg": 700.0,
-      "samples": 36,
+      "samples": 35,
       "confidence": "high",
       "last_seen_at": "2026-12-06T00:10:34.313107+00:00",
       "sources": [
@@ -3378,20 +3378,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/12/3 21:43"
-        },
-        {
-          "kind": "rune",
-          "id": "Jah",
-          "label": "Jah",
-          "side": "iso",
-          "price_fg": 2850.0,
-          "title": "Iso Jah Ber",
-          "url": "https://forums.d2jsp.org/topic.php?t=110822452&f=123",
-          "observed_at": "2026-12-04T04:27:59.836198+00:00",
-          "topic_date": "2026-12-03",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/3 16:43"
         },
         {
           "kind": "rune",
@@ -3616,6 +3602,20 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/3 20:46"
+        },
+        {
+          "kind": "rune",
+          "id": "Jah",
+          "label": "Jah",
+          "side": "unknown",
+          "price_fg": 600.0,
+          "title": "4",
+          "url": "https://forums.d2jsp.org/topic.php?t=110553087&f=123&o=30",
+          "observed_at": "2026-11-04T06:33:31.076424+00:00",
+          "topic_date": "2026-11-02",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/2 08:23"
         }
       ]
     },
@@ -3624,10 +3624,10 @@
       "id": "Sur",
       "label": "Sur",
       "fair_fg": 200.0,
-      "iso_fg": 210.0,
+      "iso_fg": 200.0,
       "ft_fg": 500.0,
       "trade_fg": 200.0,
-      "samples": 45,
+      "samples": 44,
       "confidence": "high",
       "last_seen_at": "2026-12-04T04:28:59.811727+00:00",
       "sources": [
@@ -3658,20 +3658,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/12/3 20:26"
-        },
-        {
-          "kind": "rune",
-          "id": "Sur",
-          "label": "Sur",
-          "side": "iso",
-          "price_fg": 450.0,
-          "title": "Iso Sur Vs 450 Fg",
-          "url": "https://forums.d2jsp.org/topic.php?t=110815869&f=123",
-          "observed_at": "2026-12-04T04:27:47.597204+00:00",
-          "topic_date": "2026-12-02",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/12/2 14:58"
         },
         {
           "kind": "rune",
@@ -3966,6 +3952,20 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/17 17:40"
+        },
+        {
+          "kind": "rune",
+          "id": "Sur",
+          "label": "Sur",
+          "side": "iso",
+          "price_fg": 190.0,
+          "title": "Iso Sur Rune War Travs Trang Gloves",
+          "url": "https://forums.d2jsp.org/topic.php?t=110567079&f=123",
+          "observed_at": "2026-11-12T11:22:26.808090+00:00",
+          "topic_date": "2026-11-05",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/5 21:17"
         }
       ]
     },
@@ -8040,7 +8040,7 @@
   "price_parser": "season15-runes-c2-full-v5",
   "item_source_policy": "season15-items-static-catalog-v7-uber-keys",
   "item_catalog_count": 589,
-  "item_topic_count": 33,
+  "item_topic_count": 1,
   "item_cached_topics": 1285,
   "item_parsed_topics": 99,
   "item_sample_count": 17

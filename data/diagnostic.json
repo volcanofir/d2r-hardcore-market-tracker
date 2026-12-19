@@ -1,57 +1,42 @@
 {
-  "updated_at": "2026-12-19T05:25:32.329054+00:00",
+  "updated_at": "2026-12-19T12:26:39.104189+00:00",
   "forum_pages": [
     {
       "url": "https://forums.d2jsp.org/forum.php?f=123&c=2",
       "offset": 0,
-      "topics": 0,
-      "bytes": 0,
+      "topics": 25,
+      "bytes": 10199,
       "attempts": [
         {
           "url": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topics": 0,
-          "bytes": 280
-        },
-        {
-          "url": "https://forums.d2jsp.org/forum.php?c=2&f=123",
-          "topics": 0,
-          "bytes": 280
+          "topics": 25,
+          "bytes": 10199
         }
       ]
     },
     {
       "url": "https://forums.d2jsp.org/forum.php?f=123&c=2&o=25",
       "offset": 25,
-      "topics": 0,
-      "bytes": 0,
+      "topics": 24,
+      "bytes": 10400,
       "attempts": [
         {
           "url": "https://forums.d2jsp.org/forum.php?f=123&c=2&o=25",
-          "topics": 0,
-          "bytes": 285
-        },
-        {
-          "url": "https://forums.d2jsp.org/forum.php?c=2&f=123&o=25",
-          "topics": 0,
-          "bytes": 285
+          "topics": 24,
+          "bytes": 10400
         }
       ]
     },
     {
       "url": "https://forums.d2jsp.org/forum.php?f=123&c=2&o=50",
       "offset": 50,
-      "topics": 0,
-      "bytes": 0,
+      "topics": 27,
+      "bytes": 10680,
       "attempts": [
         {
           "url": "https://forums.d2jsp.org/forum.php?f=123&c=2&o=50",
-          "topics": 0,
-          "bytes": 285
-        },
-        {
-          "url": "https://forums.d2jsp.org/forum.php?c=2&f=123&o=50",
-          "topics": 0,
-          "bytes": 285
+          "topics": 27,
+          "bytes": 10680
         }
       ]
     },
@@ -59,154 +44,129 @@
       "url": "https://forums.d2jsp.org/forum.php?f=123&c=2&o=75",
       "offset": 75,
       "topics": 25,
-      "bytes": 10134,
+      "bytes": 10631,
       "attempts": [
         {
           "url": "https://forums.d2jsp.org/forum.php?f=123&c=2&o=75",
           "topics": 25,
-          "bytes": 10134
+          "bytes": 10631
         }
       ]
     },
     {
-      "url": "https://forums.d2jsp.org/forum.php?c=2&f=123&o=100",
+      "url": "https://forums.d2jsp.org/forum.php?f=123&c=2&o=100",
       "offset": 100,
       "topics": 25,
-      "bytes": 10188,
+      "bytes": 10384,
       "attempts": [
         {
           "url": "https://forums.d2jsp.org/forum.php?f=123&c=2&o=100",
-          "topics": 0,
-          "bytes": 286
-        },
-        {
-          "url": "https://forums.d2jsp.org/forum.php?c=2&f=123&o=100",
           "topics": 25,
-          "bytes": 10188
+          "bytes": 10384
         }
       ]
     },
     {
       "url": "https://forums.d2jsp.org/forum.php?f=123&c=2&o=125",
       "offset": 125,
-      "topics": 0,
-      "bytes": 0,
+      "topics": 25,
+      "bytes": 10274,
       "attempts": [
         {
           "url": "https://forums.d2jsp.org/forum.php?f=123&c=2&o=125",
-          "topics": 0,
-          "bytes": 286
-        },
-        {
-          "url": "https://forums.d2jsp.org/forum.php?c=2&f=123&o=125",
-          "topics": 0,
-          "bytes": 286
+          "topics": 25,
+          "bytes": 10274
         }
       ]
     },
     {
       "url": "https://forums.d2jsp.org/forum.php?f=123&c=2&o=150",
       "offset": 150,
-      "topics": 27,
-      "bytes": 10755,
+      "topics": 25,
+      "bytes": 10238,
       "attempts": [
         {
           "url": "https://forums.d2jsp.org/forum.php?f=123&c=2&o=150",
-          "topics": 27,
-          "bytes": 10755
+          "topics": 25,
+          "bytes": 10238
         }
       ]
     },
     {
-      "url": "https://forums.d2jsp.org/forum.php?c=2&f=123&o=175",
+      "url": "https://forums.d2jsp.org/forum.php?f=123&c=2&o=175",
       "offset": 175,
       "topics": 26,
-      "bytes": 10900,
+      "bytes": 10251,
       "attempts": [
         {
           "url": "https://forums.d2jsp.org/forum.php?f=123&c=2&o=175",
-          "topics": 0,
-          "bytes": 286
-        },
-        {
-          "url": "https://forums.d2jsp.org/forum.php?c=2&f=123&o=175",
           "topics": 26,
-          "bytes": 10900
+          "bytes": 10251
         }
       ]
     },
     {
       "url": "https://forums.d2jsp.org/forum.php?f=123&c=2&o=200",
       "offset": 200,
-      "topics": 0,
-      "bytes": 0,
+      "topics": 27,
+      "bytes": 10836,
       "attempts": [
         {
           "url": "https://forums.d2jsp.org/forum.php?f=123&c=2&o=200",
-          "topics": 0,
-          "bytes": 286
-        },
-        {
-          "url": "https://forums.d2jsp.org/forum.php?c=2&f=123&o=200",
-          "topics": 0,
-          "bytes": 286
+          "topics": 27,
+          "bytes": 10836
         }
       ]
     },
     {
       "url": "https://forums.d2jsp.org/forum.php?f=123&c=2&o=225",
       "offset": 225,
-      "topics": 0,
-      "bytes": 0,
+      "topics": 26,
+      "bytes": 10840,
       "attempts": [
         {
           "url": "https://forums.d2jsp.org/forum.php?f=123&c=2&o=225",
-          "topics": 0,
-          "bytes": 286
-        },
-        {
-          "url": "https://forums.d2jsp.org/forum.php?c=2&f=123&o=225",
-          "topics": 0,
-          "bytes": 286
+          "topics": 26,
+          "bytes": 10840
         }
       ]
     },
     {
       "url": "https://forums.d2jsp.org/forum.php?f=123&c=2&o=250",
       "offset": 250,
-      "topics": 27,
-      "bytes": 10632,
+      "topics": 26,
+      "bytes": 10634,
       "attempts": [
         {
           "url": "https://forums.d2jsp.org/forum.php?f=123&c=2&o=250",
-          "topics": 27,
-          "bytes": 10632
+          "topics": 26,
+          "bytes": 10634
         }
       ]
     },
     {
       "url": "https://forums.d2jsp.org/forum.php?f=123&c=2&o=275",
       "offset": 275,
-      "topics": 25,
-      "bytes": 10470,
+      "topics": 27,
+      "bytes": 10620,
       "attempts": [
         {
           "url": "https://forums.d2jsp.org/forum.php?f=123&c=2&o=275",
-          "topics": 25,
-          "bytes": 10470
+          "topics": 27,
+          "bytes": 10620
         }
       ]
     },
     {
       "url": "https://forums.d2jsp.org/forum.php?f=123&c=2&o=300",
       "offset": 300,
-      "topics": 28,
-      "bytes": 10617,
+      "topics": 25,
+      "bytes": 10548,
       "attempts": [
         {
           "url": "https://forums.d2jsp.org/forum.php?f=123&c=2&o=300",
-          "topics": 28,
-          "bytes": 10617
+          "topics": 25,
+          "bytes": 10548
         }
       ]
     },
@@ -214,39 +174,27 @@
       "url": "https://forums.d2jsp.org/forum.php?f=123&c=2&o=325",
       "offset": 325,
       "topics": 27,
-      "bytes": 10520,
+      "bytes": 10666,
       "attempts": [
         {
           "url": "https://forums.d2jsp.org/forum.php?f=123&c=2&o=325",
           "topics": 27,
-          "bytes": 10520
+          "bytes": 10666
         }
       ]
     }
   ],
-  "discovered_topics": 210,
-  "cached_topics": 4642,
-  "selected_topics": 116,
-  "parsed_this_run": 113,
-  "completed_this_run": 113,
+  "discovered_topics": 360,
+  "cached_topics": 4774,
+  "selected_topics": 167,
+  "parsed_this_run": 166,
+  "completed_this_run": 166,
   "legacy_samples": 0,
-  "combined_samples": 1229,
+  "combined_samples": 1211,
   "topic_errors": [
     {
-      "url": "https://forums.d2jsp.org/topic.php?t=110901505&f=123",
-      "title": "Sell Lo Rune X1",
-      "reason": "new",
-      "error": "429 Too Many Requests (5/5)"
-    },
-    {
-      "url": "https://forums.d2jsp.org/topic.php?t=110896139&f=123",
-      "title": "Eth Infinity",
-      "reason": "new",
-      "error": "429 Too Many Requests (5/5)"
-    },
-    {
-      "url": "https://forums.d2jsp.org/topic.php?t=110896593&f=123",
-      "title": "2 Ist Vs 50 Fg Total Pack",
+      "url": "https://forums.d2jsp.org/topic.php?t=110905918&f=123",
+      "title": "Iso Um O 15fg",
       "reason": "new",
       "error": "429 Too Many Requests (5/5)"
     }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T19:23:13.613009+00:00",
+  "updated_at": "2026-12-21T00:26:31.548991+00:00",
   "forum_pages": [
     {
       "url": "https://forums.d2jsp.org/forum.php?f=123&c=2",
@@ -40,13 +40,18 @@
     {
       "url": "https://forums.d2jsp.org/forum.php?f=123&c=2&o=50",
       "offset": 50,
-      "topics": 25,
-      "bytes": 10302,
+      "topics": 0,
+      "bytes": 0,
       "attempts": [
         {
           "url": "https://forums.d2jsp.org/forum.php?f=123&c=2&o=50",
-          "topics": 25,
-          "bytes": 10302
+          "topics": 0,
+          "bytes": 285
+        },
+        {
+          "url": "https://forums.d2jsp.org/forum.php?c=2&f=123&o=50",
+          "topics": 0,
+          "bytes": 285
         }
       ]
     },
@@ -249,13 +254,13 @@
       ]
     }
   ],
-  "discovered_topics": 25,
-  "cached_topics": 4592,
-  "selected_topics": 13,
-  "parsed_this_run": 13,
-  "completed_this_run": 13,
+  "discovered_topics": 0,
+  "cached_topics": 4591,
+  "selected_topics": 12,
+  "parsed_this_run": 12,
+  "completed_this_run": 12,
   "legacy_samples": 0,
-  "combined_samples": 1087,
+  "combined_samples": 1071,
   "topic_errors": [],
   "season": 15,
   "season_label": "第 15 季天梯",

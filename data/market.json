@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-21T00:26:58.375469+00:00",
+  "updated_at": "2026-12-21T10:53:34.124069+00:00",
   "forum": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-  "topic_count": 0,
-  "cached_topics": 4591,
-  "parsed_topics": 4591,
-  "completed_topics": 3874,
-  "parsed_this_run": 12,
-  "sample_count": 657,
+  "topic_count": 313,
+  "cached_topics": 4792,
+  "parsed_topics": 4790,
+  "completed_topics": 4085,
+  "parsed_this_run": 211,
+  "sample_count": 653,
   "legacy_sample_count": 0,
   "market": [
     {
@@ -336,10 +336,10 @@
       "id": "Ohm",
       "label": "Ohm",
       "fair_fg": 230.0,
-      "iso_fg": 285.0,
+      "iso_fg": 320.0,
       "ft_fg": 230.0,
       "trade_fg": 100.0,
-      "samples": 43,
+      "samples": 42,
       "confidence": "high",
       "last_seen_at": "2026-12-06T00:17:30.840495+00:00",
       "sources": [
@@ -515,20 +515,6 @@
           "kind": "rune",
           "id": "Ohm",
           "label": "Ohm",
-          "side": "iso",
-          "price_fg": 250.0,
-          "title": "Iso Ohm, Mal, Ist",
-          "url": "https://forums.d2jsp.org/topic.php?t=110775592&f=123",
-          "observed_at": "2026-11-27T12:32:32.054218+00:00",
-          "topic_date": "2026-11-27",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/11/27 05:35"
-        },
-        {
-          "kind": "rune",
-          "id": "Ohm",
-          "label": "Ohm",
           "side": "unknown",
           "price_fg": 240.0,
           "title": "Small List",
@@ -678,6 +664,20 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/20 22:26"
+        },
+        {
+          "kind": "rune",
+          "id": "Ohm",
+          "label": "Ohm",
+          "side": "unknown",
+          "price_fg": 550.0,
+          "title": "Offer Ohm Rune",
+          "url": "https://forums.d2jsp.org/topic.php?t=110710335&f=123",
+          "observed_at": "2026-11-21T02:21:59.004618+00:00",
+          "topic_date": "2026-11-20",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/20 10:46"
         }
       ]
     },
@@ -2083,11 +2083,11 @@
       "kind": "rune",
       "id": "Ist",
       "label": "Ist",
-      "fair_fg": 57.5,
-      "iso_fg": 70.0,
+      "fair_fg": 52.5,
+      "iso_fg": 65.0,
       "ft_fg": 80.0,
       "trade_fg": 25.0,
-      "samples": 60,
+      "samples": 58,
       "confidence": "high",
       "last_seen_at": "2026-12-08T04:26:19.291687+00:00",
       "sources": [
@@ -2230,34 +2230,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/27 04:46"
-        },
-        {
-          "kind": "rune",
-          "id": "Ist",
-          "label": "Ist",
-          "side": "iso",
-          "price_fg": 100.0,
-          "title": "Iso Ohm, Mal, Ist",
-          "url": "https://forums.d2jsp.org/topic.php?t=110775592&f=123",
-          "observed_at": "2026-11-27T12:32:32.054218+00:00",
-          "topic_date": "2026-11-27",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/11/27 05:35"
-        },
-        {
-          "kind": "rune",
-          "id": "Ist",
-          "label": "Ist",
-          "side": "ft",
-          "price_fg": 60.0,
-          "title": "Ist 60fg",
-          "url": "https://forums.d2jsp.org/topic.php?t=110773741&f=123",
-          "observed_at": "2026-11-27T12:32:26.016753+00:00",
-          "topic_date": "2026-11-26",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/11/26 21:46"
         },
         {
           "kind": "rune",
@@ -2426,6 +2398,34 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/22 04:58"
+        },
+        {
+          "kind": "rune",
+          "id": "Ist",
+          "label": "Ist",
+          "side": "trade",
+          "price_fg": 75.0,
+          "title": "Shako, Raven, Dwarf · T4T/sold signal",
+          "url": "https://forums.d2jsp.org/topic.php?t=110731423&f=123",
+          "observed_at": "2026-11-22T19:45:36.135510+00:00",
+          "topic_date": "2026-11-22",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/22 04:58"
+        },
+        {
+          "kind": "rune",
+          "id": "Ist",
+          "label": "Ist",
+          "side": "iso",
+          "price_fg": 100.0,
+          "title": "Iso 3 X Ist",
+          "url": "https://forums.d2jsp.org/topic.php?t=110710928&f=123",
+          "observed_at": "2026-11-21T02:23:08.288775+00:00",
+          "topic_date": "2026-11-20",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/20 11:45"
         }
       ]
     },
@@ -4425,7 +4425,7 @@
       "iso_fg": 200.0,
       "ft_fg": 575.0,
       "trade_fg": 200.0,
-      "samples": 39,
+      "samples": 38,
       "confidence": "high",
       "last_seen_at": "2026-12-04T04:28:59.811727+00:00",
       "sources": [
@@ -4484,20 +4484,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/12/3 17:02"
-        },
-        {
-          "kind": "rune",
-          "id": "Sur",
-          "label": "Sur",
-          "side": "iso",
-          "price_fg": 625.0,
-          "title": "Iso Sur Rune = 625fg",
-          "url": "https://forums.d2jsp.org/topic.php?t=110772339&f=123",
-          "observed_at": "2026-11-27T12:32:36.974068+00:00",
-          "topic_date": "2026-11-26",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/11/26 17:24"
         },
         {
           "kind": "rune",
@@ -4758,6 +4744,20 @@
           "side": "iso",
           "price_fg": 180.0,
           "title": "Iso: El / Eld / Lo / Sur / Ber / Jah",
+          "url": "https://forums.d2jsp.org/topic.php?t=110578579&f=123",
+          "observed_at": "2026-11-12T00:48:21.100793+00:00",
+          "topic_date": "2026-11-09",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/9 21:18"
+        },
+        {
+          "kind": "rune",
+          "id": "Sur",
+          "label": "Sur",
+          "side": "trade",
+          "price_fg": 180.0,
+          "title": "Iso: El / Eld / Lo / Sur / Ber / Jah · T4T/sold signal",
           "url": "https://forums.d2jsp.org/topic.php?t=110578579&f=123",
           "observed_at": "2026-11-12T00:48:21.100793+00:00",
           "topic_date": "2026-11-09",
@@ -7690,8 +7690,8 @@
   "price_parser": "season15-runes-c2-full-v5",
   "item_source_policy": "season15-items-static-catalog-v7-uber-keys",
   "item_catalog_count": 589,
-  "item_topic_count": 1,
-  "item_cached_topics": 1596,
+  "item_topic_count": 177,
+  "item_cached_topics": 1742,
   "item_parsed_topics": 99,
   "item_sample_count": 17
 }

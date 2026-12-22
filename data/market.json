@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-21T21:09:03.341088+00:00",
+  "updated_at": "2026-12-22T02:47:23.152351+00:00",
   "forum": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-  "topic_count": 158,
-  "cached_topics": 4651,
-  "parsed_topics": 4651,
-  "completed_topics": 3958,
-  "parsed_this_run": 42,
-  "sample_count": 638,
+  "topic_count": 370,
+  "cached_topics": 4746,
+  "parsed_topics": 4746,
+  "completed_topics": 4065,
+  "parsed_this_run": 107,
+  "sample_count": 634,
   "legacy_sample_count": 0,
   "market": [
     {
@@ -363,11 +363,11 @@
       "kind": "rune",
       "id": "Ist",
       "label": "Ist",
-      "fair_fg": 52.5,
+      "fair_fg": 50.0,
       "iso_fg": 65.0,
       "ft_fg": 80.0,
       "trade_fg": 25.0,
-      "samples": 56,
+      "samples": 55,
       "confidence": "high",
       "last_seen_at": "2026-12-08T04:26:19.291687+00:00",
       "sources": [
@@ -482,20 +482,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/12/2 16:04"
-        },
-        {
-          "kind": "rune",
-          "id": "Ist",
-          "label": "Ist",
-          "side": "ft",
-          "price_fg": 80.0,
-          "title": "Ft Rune Mara 27r",
-          "url": "https://forums.d2jsp.org/topic.php?t=110773506&f=123",
-          "observed_at": "2026-11-27T12:33:27.981511+00:00",
-          "topic_date": "2026-11-26",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/11/26 21:05"
         },
         {
           "kind": "rune",
@@ -706,6 +692,20 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/19 21:26"
+        },
+        {
+          "kind": "rune",
+          "id": "Ist",
+          "label": "Ist",
+          "side": "trade",
+          "price_fg": 90.0,
+          "title": "Ist For 90fg · T4T/sold signal",
+          "url": "https://forums.d2jsp.org/topic.php?t=110705352&f=123",
+          "observed_at": "2026-11-20T11:47:42.330095+00:00",
+          "topic_date": "2026-11-19",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/19 21:26"
         }
       ]
     },
@@ -717,7 +717,7 @@
       "iso_fg": 45.0,
       "ft_fg": 42.5,
       "trade_fg": 22.5,
-      "samples": 57,
+      "samples": 56,
       "confidence": "high",
       "last_seen_at": "2026-12-08T04:27:52.600885+00:00",
       "sources": [
@@ -844,20 +844,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/27 05:03"
-        },
-        {
-          "kind": "rune",
-          "id": "Mal",
-          "label": "Mal",
-          "side": "unknown",
-          "price_fg": 35.0,
-          "title": "Hc Shop",
-          "url": "https://forums.d2jsp.org/topic.php?t=110775608&f=123",
-          "observed_at": "2026-11-27T12:33:23.151538+00:00",
-          "topic_date": "2026-11-27",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/11/27 05:42"
         },
         {
           "kind": "rune",
@@ -1048,6 +1034,20 @@
           "side": "unknown",
           "price_fg": 45.0,
           "title": "2",
+          "url": "https://forums.d2jsp.org/topic.php?t=110758087&f=123&o=10",
+          "observed_at": "2026-11-26T03:40:15.333120+00:00",
+          "topic_date": "2026-11-24",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/24 21:19"
+        },
+        {
+          "kind": "rune",
+          "id": "Mal",
+          "label": "Mal",
+          "side": "trade",
+          "price_fg": 45.0,
+          "title": "2 · T4T/sold signal",
           "url": "https://forums.d2jsp.org/topic.php?t=110758087&f=123&o=10",
           "observed_at": "2026-11-26T03:40:15.333120+00:00",
           "topic_date": "2026-11-24",
@@ -2111,11 +2111,11 @@
       "kind": "rune",
       "id": "Gul",
       "label": "Gul",
-      "fair_fg": 40.0,
+      "fair_fg": 35.0,
       "iso_fg": 62.5,
-      "ft_fg": 82.5,
+      "ft_fg": 75.0,
       "trade_fg": 27.5,
-      "samples": 43,
+      "samples": 42,
       "confidence": "high",
       "last_seen_at": "2026-12-08T04:28:13.849223+00:00",
       "sources": [
@@ -2174,20 +2174,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/12/3 20:26"
-        },
-        {
-          "kind": "rune",
-          "id": "Gul",
-          "label": "Gul",
-          "side": "ft",
-          "price_fg": 90.0,
-          "title": "Ft Rune Mara 27r",
-          "url": "https://forums.d2jsp.org/topic.php?t=110773506&f=123",
-          "observed_at": "2026-11-27T12:33:27.981511+00:00",
-          "topic_date": "2026-11-26",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/11/26 21:05"
         },
         {
           "kind": "rune",
@@ -2454,6 +2440,20 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/19 14:23"
+        },
+        {
+          "kind": "rune",
+          "id": "Gul",
+          "label": "Gul",
+          "side": "iso",
+          "price_fg": 120.0,
+          "title": "N Gul Offer 120 Fg",
+          "url": "https://forums.d2jsp.org/topic.php?t=110699799&f=123",
+          "observed_at": "2026-11-20T02:26:04.340196+00:00",
+          "topic_date": "2026-11-19",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/19 12:16"
         }
       ]
     },
@@ -5749,11 +5749,11 @@
       "kind": "rune",
       "id": "Cham",
       "label": "Cham",
-      "fair_fg": 425.0,
+      "fair_fg": 422.5,
       "iso_fg": 425.0,
       "ft_fg": 420.0,
       "trade_fg": 400.0,
-      "samples": 23,
+      "samples": 22,
       "confidence": "high",
       "last_seen_at": "2026-12-06T00:10:19.109571+00:00",
       "sources": [
@@ -5840,20 +5840,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/12/3 20:26"
-        },
-        {
-          "kind": "rune",
-          "id": "Cham",
-          "label": "Cham",
-          "side": "unknown",
-          "price_fg": 500.0,
-          "title": "Cham And Demon Crossbow",
-          "url": "https://forums.d2jsp.org/topic.php?t=110772239&f=123",
-          "observed_at": "2026-11-27T12:33:45.239706+00:00",
-          "topic_date": "2026-11-26",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/11/26 17:03"
         },
         {
           "kind": "rune",
@@ -6086,6 +6072,20 @@
           "side": "unknown",
           "price_fg": 500.0,
           "title": "I Overpay For Runes",
+          "url": "https://forums.d2jsp.org/topic.php?t=110561973&f=123",
+          "observed_at": "2026-11-04T17:20:10.122258+00:00",
+          "topic_date": "2026-11-04",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/4 01:04"
+        },
+        {
+          "kind": "rune",
+          "id": "Cham",
+          "label": "Cham",
+          "side": "trade",
+          "price_fg": 500.0,
+          "title": "I Overpay For Runes · T4T/sold signal",
           "url": "https://forums.d2jsp.org/topic.php?t=110561973&f=123",
           "observed_at": "2026-11-04T17:20:10.122258+00:00",
           "topic_date": "2026-11-04",
@@ -7606,8 +7606,8 @@
   "price_parser": "season15-runes-c2-full-v5",
   "item_source_policy": "season15-items-static-catalog-v7-uber-keys",
   "item_catalog_count": 589,
-  "item_topic_count": 99,
-  "item_cached_topics": 1828,
+  "item_topic_count": 260,
+  "item_cached_topics": 2027,
   "item_parsed_topics": 99,
   "item_sample_count": 17
 }

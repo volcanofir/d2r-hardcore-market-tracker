@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-22T02:47:23.152351+00:00",
+  "updated_at": "2026-12-22T10:23:56.297027+00:00",
   "forum": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-  "topic_count": 370,
-  "cached_topics": 4746,
-  "parsed_topics": 4746,
-  "completed_topics": 4065,
-  "parsed_this_run": 107,
-  "sample_count": 634,
+  "topic_count": 369,
+  "cached_topics": 4788,
+  "parsed_topics": 4788,
+  "completed_topics": 4119,
+  "parsed_this_run": 54,
+  "sample_count": 632,
   "legacy_sample_count": 0,
   "market": [
     {
@@ -715,9 +715,9 @@
       "label": "Mal",
       "fair_fg": 40.0,
       "iso_fg": 45.0,
-      "ft_fg": 42.5,
+      "ft_fg": 45.0,
       "trade_fg": 22.5,
-      "samples": 56,
+      "samples": 55,
       "confidence": "high",
       "last_seen_at": "2026-12-08T04:27:52.600885+00:00",
       "sources": [
@@ -830,20 +830,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/12/3 16:13"
-        },
-        {
-          "kind": "rune",
-          "id": "Mal",
-          "label": "Mal",
-          "side": "ft",
-          "price_fg": 33.33,
-          "title": "3x Mal - 100fg",
-          "url": "https://forums.d2jsp.org/topic.php?t=110775466&f=123",
-          "observed_at": "2026-11-27T12:34:15.531911+00:00",
-          "topic_date": "2026-11-27",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/11/27 05:03"
         },
         {
           "kind": "rune",
@@ -1054,6 +1040,20 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/24 21:19"
+        },
+        {
+          "kind": "rune",
+          "id": "Mal",
+          "label": "Mal",
+          "side": "ft",
+          "price_fg": 370.0,
+          "title": "370 Fg For Mal Ist Ohm Obo",
+          "url": "https://forums.d2jsp.org/topic.php?t=110757816&f=123",
+          "observed_at": "2026-11-26T03:40:09.328895+00:00",
+          "topic_date": "2026-11-24",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/24 20:29"
         }
       ]
     },
@@ -1065,7 +1065,7 @@
       "iso_fg": 700.0,
       "ft_fg": 675.0,
       "trade_fg": 700.0,
-      "samples": 27,
+      "samples": 26,
       "confidence": "high",
       "last_seen_at": "2026-12-06T00:10:34.313107+00:00",
       "sources": [
@@ -1152,20 +1152,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/12/5 08:54"
-        },
-        {
-          "kind": "rune",
-          "id": "Jah",
-          "label": "Jah",
-          "side": "iso",
-          "price_fg": 2000.0,
-          "title": "Wtb Hc Rune Jah1,lo1",
-          "url": "https://forums.d2jsp.org/topic.php?t=110770097&f=123",
-          "observed_at": "2026-11-27T12:34:55.097221+00:00",
-          "topic_date": "2026-11-26",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/11/26 11:50"
         },
         {
           "kind": "rune",
@@ -1398,6 +1384,20 @@
           "side": "unknown",
           "price_fg": 700.0,
           "title": "2",
+          "url": "https://forums.d2jsp.org/topic.php?t=110549496&f=123&o=10",
+          "observed_at": "2026-11-04T06:33:29.825540+00:00",
+          "topic_date": "2026-11-01",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/1 14:44"
+        },
+        {
+          "kind": "rune",
+          "id": "Jah",
+          "label": "Jah",
+          "side": "trade",
+          "price_fg": 700.0,
+          "title": "2 · T4T/sold signal",
           "url": "https://forums.d2jsp.org/topic.php?t=110549496&f=123&o=10",
           "observed_at": "2026-11-04T06:33:29.825540+00:00",
           "topic_date": "2026-11-01",
@@ -7606,8 +7606,8 @@
   "price_parser": "season15-runes-c2-full-v5",
   "item_source_policy": "season15-items-static-catalog-v7-uber-keys",
   "item_catalog_count": 589,
-  "item_topic_count": 260,
-  "item_cached_topics": 2027,
+  "item_topic_count": 252,
+  "item_cached_topics": 2179,
   "item_parsed_topics": 99,
   "item_sample_count": 17
 }

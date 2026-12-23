@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-23T10:14:16.540399+00:00",
+  "updated_at": "2026-12-23T19:04:13.470837+00:00",
   "forum": "https://forums.d2jsp.org/forum.php?f=123&c=2",
   "topic_count": 0,
   "cached_topics": 4783,
   "parsed_topics": 4783,
-  "completed_topics": 4150,
+  "completed_topics": 4162,
   "parsed_this_run": 12,
-  "sample_count": 612,
+  "sample_count": 611,
   "legacy_sample_count": 0,
   "market": [
     {
@@ -2463,9 +2463,9 @@
       "label": "Ber",
       "fair_fg": 400.0,
       "iso_fg": 400.0,
-      "ft_fg": 950.0,
+      "ft_fg": 675.0,
       "trade_fg": 400.0,
-      "samples": 46,
+      "samples": 45,
       "confidence": "high",
       "last_seen_at": "2026-12-06T00:12:57.124312+00:00",
       "sources": [
@@ -2725,20 +2725,6 @@
           "kind": "rune",
           "id": "Ber",
           "label": "Ber",
-          "side": "ft",
-          "price_fg": 1400.0,
-          "title": "O Ber",
-          "url": "https://forums.d2jsp.org/topic.php?t=110769460&f=123",
-          "observed_at": "2026-11-27T01:49:06.534504+00:00",
-          "topic_date": "2026-11-26",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/11/26 10:13"
-        },
-        {
-          "kind": "rune",
-          "id": "Ber",
-          "label": "Ber",
           "side": "iso",
           "price_fg": 1300.0,
           "title": "Wtb Rune Hc Ber1 1300fg",
@@ -2804,6 +2790,20 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/25 21:06"
+        },
+        {
+          "kind": "rune",
+          "id": "Ber",
+          "label": "Ber",
+          "side": "unknown",
+          "price_fg": 1550.0,
+          "title": "Fresh Ber",
+          "url": "https://forums.d2jsp.org/topic.php?t=110764191&f=123",
+          "observed_at": "2026-11-26T03:39:35.369118+00:00",
+          "topic_date": "2026-11-25",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/25 16:26"
         }
       ]
     },
@@ -7522,7 +7522,7 @@
   "price_parser": "season15-runes-c2-full-v5",
   "item_source_policy": "season15-items-static-catalog-v7-uber-keys",
   "item_catalog_count": 589,
-  "item_topic_count": 37,
+  "item_topic_count": 1,
   "item_cached_topics": 2199,
   "item_parsed_topics": 99,
   "item_sample_count": 17

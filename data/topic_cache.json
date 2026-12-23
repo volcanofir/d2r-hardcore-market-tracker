@@ -6,51 +6,6 @@
   "rune_source_policy": "runes-c2-full-backfill-v5-eth-disambiguation",
   "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
   "topics": {
-    "https://forums.d2jsp.org/topic.php?t=110513490&f=123&o=10": {
-      "title": "2",
-      "url": "https://forums.d2jsp.org/topic.php?t=110513490&f=123&o=10",
-      "first_seen_at": "2026-10-23T21:27:08.980488+00:00",
-      "last_checked_at": "2026-10-24T04:42:10.418308+00:00",
-      "completed": true,
-      "status": "parsed",
-      "samples": []
-    },
-    "https://forums.d2jsp.org/topic.php?t=110510739&f=123&o=10": {
-      "title": "2",
-      "url": "https://forums.d2jsp.org/topic.php?t=110510739&f=123&o=10",
-      "first_seen_at": "2026-10-23T21:27:08.980488+00:00",
-      "last_checked_at": "2026-10-24T04:42:11.078749+00:00",
-      "completed": true,
-      "status": "parsed",
-      "samples": []
-    },
-    "https://forums.d2jsp.org/topic.php?t=110509813&f=123&o=10": {
-      "title": "2",
-      "url": "https://forums.d2jsp.org/topic.php?t=110509813&f=123&o=10",
-      "first_seen_at": "2026-10-23T21:27:08.980488+00:00",
-      "last_checked_at": "2026-10-24T04:42:14.366574+00:00",
-      "completed": true,
-      "status": "parsed",
-      "samples": []
-    },
-    "https://forums.d2jsp.org/topic.php?t=110509783&f=123&o=10": {
-      "title": "2",
-      "url": "https://forums.d2jsp.org/topic.php?t=110509783&f=123&o=10",
-      "first_seen_at": "2026-10-23T21:27:08.980488+00:00",
-      "last_checked_at": "2026-10-24T04:42:34.577419+00:00",
-      "completed": true,
-      "status": "parsed",
-      "samples": []
-    },
-    "https://forums.d2jsp.org/topic.php?t=110509726&f=123&o=10": {
-      "title": "2",
-      "url": "https://forums.d2jsp.org/topic.php?t=110509726&f=123&o=10",
-      "first_seen_at": "2026-10-23T21:27:08.980488+00:00",
-      "last_checked_at": "2026-10-23T21:27:50.739778+00:00",
-      "completed": true,
-      "status": "parsed",
-      "samples": []
-    },
     "https://forums.d2jsp.org/topic.php?t=110517389&f=123": {
       "title": "Bring My Items , Paying Fg",
       "url": "https://forums.d2jsp.org/topic.php?t=110517389&f=123",
@@ -31141,37 +31096,10 @@
       "title": "Selling Ber And Lo",
       "url": "https://forums.d2jsp.org/topic.php?t=110771847&f=123",
       "first_seen_at": "2026-11-27T01:45:40.231689+00:00",
-      "last_checked_at": "2026-11-27T01:47:33.726870+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-23T01:27:18.541876+00:00",
+      "completed": true,
       "status": "parsed",
-      "samples": [
-        {
-          "kind": "rune",
-          "id": "Ber",
-          "label": "Ber",
-          "side": "ft",
-          "price_fg": 1350.0,
-          "title": "Selling Ber And Lo",
-          "url": "https://forums.d2jsp.org/topic.php?t=110771847&f=123",
-          "observed_at": "2026-11-27T01:47:33.726870+00:00",
-          "topic_date": "2026-11-26",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        },
-        {
-          "kind": "rune",
-          "id": "Lo",
-          "label": "Lo",
-          "side": "ft",
-          "price_fg": 450.0,
-          "title": "Selling Ber And Lo",
-          "url": "https://forums.d2jsp.org/topic.php?t=110771847&f=123",
-          "observed_at": "2026-11-27T01:47:33.726870+00:00",
-          "topic_date": "2026-11-26",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        }
-      ]
+      "samples": []
     },
     "https://forums.d2jsp.org/topic.php?t=110771831&f=123": {
       "title": "Wtb Hc Rune Jah1",
@@ -31254,8 +31182,8 @@
       "title": "Selling Jah Rune",
       "url": "https://forums.d2jsp.org/topic.php?t=110771711&f=123",
       "first_seen_at": "2026-11-27T01:45:40.231689+00:00",
-      "last_checked_at": "2026-11-27T01:47:27.245592+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-23T01:27:07.264407+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -31295,8 +31223,8 @@
       "title": "Selling Ber And Lo Runes",
       "url": "https://forums.d2jsp.org/topic.php?t=110771572&f=123",
       "first_seen_at": "2026-11-27T01:45:40.231689+00:00",
-      "last_checked_at": "2026-11-27T01:47:32.177168+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-23T01:27:07.706370+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -31435,8 +31363,8 @@
       "title": "Selling Zaod And Lo",
       "url": "https://forums.d2jsp.org/topic.php?t=110771155&f=123",
       "first_seen_at": "2026-11-27T01:45:40.231689+00:00",
-      "last_checked_at": "2026-11-27T01:47:25.941004+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-23T01:27:03.012361+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -31815,8 +31743,8 @@
       "title": "Shape Need Item",
       "url": "https://forums.d2jsp.org/topic.php?t=110770330&f=123",
       "first_seen_at": "2026-11-27T01:45:40.231689+00:00",
-      "last_checked_at": "2026-11-27T01:47:21.545190+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-23T01:26:59.249573+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -32131,8 +32059,8 @@
       "title": "Slip Service Here",
       "url": "https://forums.d2jsp.org/topic.php?t=110769586&f=123",
       "first_seen_at": "2026-11-27T01:45:40.231689+00:00",
-      "last_checked_at": "2026-11-27T01:47:14.927160+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-23T01:26:54.688527+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -32270,8 +32198,8 @@
       "title": "Small Runes Shop",
       "url": "https://forums.d2jsp.org/topic.php?t=110769304&f=123",
       "first_seen_at": "2026-11-27T01:45:40.231689+00:00",
-      "last_checked_at": "2026-11-27T01:47:09.150260+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-23T01:27:14.751246+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -32550,8 +32478,8 @@
       "title": "Selling 100 Spirit Sets + Hell Rune",
       "url": "https://forums.d2jsp.org/topic.php?t=110768169&f=123",
       "first_seen_at": "2026-11-27T01:45:40.231689+00:00",
-      "last_checked_at": "2026-11-27T01:47:39.030323+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-23T01:27:15.094275+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -32752,8 +32680,8 @@
       "title": "Ss ''umed''",
       "url": "https://forums.d2jsp.org/topic.php?t=110768009&f=123",
       "first_seen_at": "2026-11-27T01:45:40.231689+00:00",
-      "last_checked_at": "2026-11-27T01:47:07.956497+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-23T01:26:46.107626+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -32921,8 +32849,8 @@
       "title": "Small List Ft",
       "url": "https://forums.d2jsp.org/topic.php?t=110767670&f=123",
       "first_seen_at": "2026-11-27T01:45:40.231689+00:00",
-      "last_checked_at": "2026-11-27T01:47:13.916147+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-23T01:26:50.225680+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -33020,76 +32948,10 @@
       "title": "Shop Hc Ladder Pc",
       "url": "https://forums.d2jsp.org/topic.php?t=110767418&f=123",
       "first_seen_at": "2026-11-27T01:45:40.231689+00:00",
-      "last_checked_at": "2026-11-27T01:47:20.294054+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-23T01:26:54.929685+00:00",
+      "completed": true,
       "status": "parsed",
-      "samples": [
-        {
-          "kind": "rune",
-          "id": "Mal",
-          "label": "Mal",
-          "side": "unknown",
-          "price_fg": 40.0,
-          "title": "Shop Hc Ladder Pc",
-          "url": "https://forums.d2jsp.org/topic.php?t=110767418&f=123",
-          "observed_at": "2026-11-27T01:47:20.294054+00:00",
-          "topic_date": "2026-11-26",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        },
-        {
-          "kind": "rune",
-          "id": "Pul",
-          "label": "Pul",
-          "side": "unknown",
-          "price_fg": 30.0,
-          "title": "Shop Hc Ladder Pc",
-          "url": "https://forums.d2jsp.org/topic.php?t=110767418&f=123",
-          "observed_at": "2026-11-27T01:47:20.294054+00:00",
-          "topic_date": "2026-11-26",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        },
-        {
-          "kind": "rune",
-          "id": "Lem",
-          "label": "Lem",
-          "side": "unknown",
-          "price_fg": 15.0,
-          "title": "Shop Hc Ladder Pc",
-          "url": "https://forums.d2jsp.org/topic.php?t=110767418&f=123",
-          "observed_at": "2026-11-27T01:47:20.294054+00:00",
-          "topic_date": "2026-11-26",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        },
-        {
-          "kind": "rune",
-          "id": "Fal",
-          "label": "Fal",
-          "side": "unknown",
-          "price_fg": 20.0,
-          "title": "Shop Hc Ladder Pc",
-          "url": "https://forums.d2jsp.org/topic.php?t=110767418&f=123",
-          "observed_at": "2026-11-27T01:47:20.294054+00:00",
-          "topic_date": "2026-11-26",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        },
-        {
-          "kind": "rune",
-          "id": "Ko",
-          "label": "Ko",
-          "side": "unknown",
-          "price_fg": 20.0,
-          "title": "Shop Hc Ladder Pc",
-          "url": "https://forums.d2jsp.org/topic.php?t=110767418&f=123",
-          "observed_at": "2026-11-27T01:47:20.294054+00:00",
-          "topic_date": "2026-11-26",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        }
-      ]
+      "samples": []
     },
     "https://forums.d2jsp.org/topic.php?t=110767398&f=123": {
       "title": "Ft Mal",
@@ -33163,24 +33025,10 @@
       "title": "Sur 650fg Bin",
       "url": "https://forums.d2jsp.org/topic.php?t=110767283&f=123",
       "first_seen_at": "2026-11-27T01:45:40.231689+00:00",
-      "last_checked_at": "2026-11-27T01:47:06.827958+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-23T01:26:46.421857+00:00",
+      "completed": true,
       "status": "parsed",
-      "samples": [
-        {
-          "kind": "rune",
-          "id": "Sur",
-          "label": "Sur",
-          "side": "ft",
-          "price_fg": 650.0,
-          "title": "Sur 650fg Bin",
-          "url": "https://forums.d2jsp.org/topic.php?t=110767283&f=123",
-          "observed_at": "2026-11-27T01:47:06.827958+00:00",
-          "topic_date": "2026-11-26",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        }
-      ]
+      "samples": []
     },
     "https://forums.d2jsp.org/topic.php?t=110767256&f=123": {
       "title": "#1.assasine Amulet On Hc Realm",
@@ -56999,5 +56847,5 @@
       "samples": []
     }
   },
-  "updated_at": "2026-12-22T19:24:04.903994+00:00"
+  "updated_at": "2026-12-23T01:27:18.544272+00:00"
 }

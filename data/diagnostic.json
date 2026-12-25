@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T18:50:00.786135+00:00",
+  "updated_at": "2026-12-25T01:24:58.774779+00:00",
   "forum_pages": [
     {
       "url": "https://forums.d2jsp.org/forum.php?f=123&c=2",
@@ -15,7 +15,7 @@
         {
           "url": "https://forums.d2jsp.org/forum.php?c=2&f=123",
           "topics": 0,
-          "bytes": 194
+          "bytes": 1599
         }
       ]
     },
@@ -38,10 +38,10 @@
       ]
     },
     {
-      "url": "https://forums.d2jsp.org/forum.php?f=123&c=2&o=50",
+      "url": "https://forums.d2jsp.org/forum.php?c=2&f=123&o=50",
       "offset": 50,
-      "topics": 0,
-      "bytes": 0,
+      "topics": 25,
+      "bytes": 10293,
       "attempts": [
         {
           "url": "https://forums.d2jsp.org/forum.php?f=123&c=2&o=50",
@@ -50,8 +50,8 @@
         },
         {
           "url": "https://forums.d2jsp.org/forum.php?c=2&f=123&o=50",
-          "topics": 0,
-          "bytes": 199
+          "topics": 25,
+          "bytes": 10293
         }
       ]
     },
@@ -110,10 +110,10 @@
       ]
     },
     {
-      "url": "https://forums.d2jsp.org/forum.php?f=123&c=2&o=150",
+      "url": "https://forums.d2jsp.org/forum.php?c=2&f=123&o=150",
       "offset": 150,
-      "topics": 0,
-      "bytes": 0,
+      "topics": 25,
+      "bytes": 10151,
       "attempts": [
         {
           "url": "https://forums.d2jsp.org/forum.php?f=123&c=2&o=150",
@@ -122,8 +122,8 @@
         },
         {
           "url": "https://forums.d2jsp.org/forum.php?c=2&f=123&o=150",
-          "topics": 0,
-          "bytes": 1617
+          "topics": 25,
+          "bytes": 10151
         }
       ]
     },
@@ -254,14 +254,21 @@
       ]
     }
   ],
-  "discovered_topics": 0,
-  "cached_topics": 4900,
-  "selected_topics": 12,
-  "parsed_this_run": 12,
-  "completed_this_run": 12,
+  "discovered_topics": 50,
+  "cached_topics": 4925,
+  "selected_topics": 37,
+  "parsed_this_run": 36,
+  "completed_this_run": 36,
   "legacy_samples": 0,
-  "combined_samples": 950,
-  "topic_errors": [],
+  "combined_samples": 947,
+  "topic_errors": [
+    {
+      "url": "https://forums.d2jsp.org/topic.php?t=110932016&f=123",
+      "title": "Iso Ber Rune",
+      "reason": "new",
+      "error": "429 Too Many Requests (5/5)"
+    }
+  ],
   "season": 15,
   "season_label": "第 15 季天梯",
   "data_start": "2026-08-22",

@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-26T10:08:33.259382+00:00",
+  "updated_at": "2026-12-26T17:43:36.008748+00:00",
   "forum": "https://forums.d2jsp.org/forum.php?f=123&c=2",
   "topic_count": 0,
   "cached_topics": 4843,
   "parsed_topics": 4843,
-  "completed_topics": 4295,
+  "completed_topics": 4307,
   "parsed_this_run": 12,
-  "sample_count": 548,
+  "sample_count": 545,
   "legacy_sample_count": 0,
   "market": [
     {
@@ -2365,9 +2365,9 @@
       "label": "Gul",
       "fair_fg": 30.0,
       "iso_fg": 65.0,
-      "ft_fg": 87.5,
+      "ft_fg": 105.0,
       "trade_fg": 27.5,
-      "samples": 37,
+      "samples": 34,
       "confidence": "high",
       "last_seen_at": "2026-12-08T04:28:13.849223+00:00",
       "sources": [
@@ -2454,48 +2454,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/26 17:25"
-        },
-        {
-          "kind": "rune",
-          "id": "Gul",
-          "label": "Gul",
-          "side": "unknown",
-          "price_fg": 75.0,
-          "title": "Gul Rune",
-          "url": "https://forums.d2jsp.org/topic.php?t=110767807&f=123",
-          "observed_at": "2026-11-27T01:53:57.769955+00:00",
-          "topic_date": "2026-11-26",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/11/26 05:21"
-        },
-        {
-          "kind": "rune",
-          "id": "Gul",
-          "label": "Gul",
-          "side": "ft",
-          "price_fg": 75.0,
-          "title": "Gul Rune - 75fg",
-          "url": "https://forums.d2jsp.org/topic.php?t=110770397&f=123",
-          "observed_at": "2026-11-27T01:53:51.999268+00:00",
-          "topic_date": "2026-11-26",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/11/26 12:39"
-        },
-        {
-          "kind": "rune",
-          "id": "Gul",
-          "label": "Gul",
-          "side": "ft",
-          "price_fg": 55.0,
-          "title": "Gul Rune Here Bin 55fg",
-          "url": "https://forums.d2jsp.org/topic.php?t=110770713&f=123",
-          "observed_at": "2026-11-27T01:53:50.604016+00:00",
-          "topic_date": "2026-11-26",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/11/26 13:25"
         },
         {
           "kind": "rune",
@@ -2706,6 +2664,48 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/18 20:19"
+        },
+        {
+          "kind": "rune",
+          "id": "Gul",
+          "label": "Gul",
+          "side": "unknown",
+          "price_fg": 8.33,
+          "title": "Gul Here",
+          "url": "https://forums.d2jsp.org/topic.php?t=110572559&f=123",
+          "observed_at": "2026-11-13T01:54:48.835343+00:00",
+          "topic_date": "2026-11-07",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/7 20:06"
+        },
+        {
+          "kind": "rune",
+          "id": "Gul",
+          "label": "Gul",
+          "side": "unknown",
+          "price_fg": 15.0,
+          "title": "Mid-high Runes",
+          "url": "https://forums.d2jsp.org/topic.php?t=110568145&f=123",
+          "observed_at": "2026-11-13T01:53:42.255198+00:00",
+          "topic_date": "2026-11-06",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/6 09:44"
+        },
+        {
+          "kind": "rune",
+          "id": "Gul",
+          "label": "Gul",
+          "side": "unknown",
+          "price_fg": 30.0,
+          "title": "Mid-high Runes",
+          "url": "https://forums.d2jsp.org/topic.php?t=110568145&f=123",
+          "observed_at": "2026-11-13T01:53:42.255198+00:00",
+          "topic_date": "2026-11-06",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/6 09:44"
         }
       ]
     },

@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-27T19:51:38.652445+00:00",
+  "updated_at": "2026-12-28T01:16:29.066544+00:00",
   "forum": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-  "topic_count": 0,
-  "cached_topics": 4751,
-  "parsed_topics": 4751,
-  "completed_topics": 4251,
-  "parsed_this_run": 12,
-  "sample_count": 534,
+  "topic_count": 26,
+  "cached_topics": 4777,
+  "parsed_topics": 4777,
+  "completed_topics": 4289,
+  "parsed_this_run": 38,
+  "sample_count": 533,
   "legacy_sample_count": 0,
   "market": [
     {
@@ -1511,7 +1511,7 @@
       "iso_fg": 35.0,
       "ft_fg": 45.0,
       "trade_fg": 19.0,
-      "samples": 42,
+      "samples": 41,
       "confidence": "high",
       "last_seen_at": "2026-12-06T00:15:07.500515+00:00",
       "sources": [
@@ -1640,20 +1640,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/26 15:24"
-        },
-        {
-          "kind": "rune",
-          "id": "Um",
-          "label": "Um",
-          "side": "unknown",
-          "price_fg": 50.0,
-          "title": "2",
-          "url": "https://forums.d2jsp.org/topic.php?t=110768072&f=123&o=10",
-          "observed_at": "2026-11-27T01:57:12.346778+00:00",
-          "topic_date": "2026-11-26",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/11/26 12:27"
         },
         {
           "kind": "rune",
@@ -1850,6 +1836,20 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/19 05:38"
+        },
+        {
+          "kind": "rune",
+          "id": "Um",
+          "label": "Um",
+          "side": "unknown",
+          "price_fg": 55.0,
+          "title": "Runes & Items",
+          "url": "https://forums.d2jsp.org/topic.php?t=110701170&f=123",
+          "observed_at": "2026-11-20T02:23:41.923129+00:00",
+          "topic_date": "2026-11-19",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/19 14:07"
         }
       ]
     },
@@ -6695,8 +6695,8 @@
   "price_parser": "season15-runes-c2-full-v5",
   "item_source_policy": "season15-items-static-catalog-v7-uber-keys",
   "item_catalog_count": 589,
-  "item_topic_count": 1,
-  "item_cached_topics": 1836,
+  "item_topic_count": 27,
+  "item_cached_topics": 1862,
   "item_parsed_topics": 21,
   "item_sample_count": 2
 }

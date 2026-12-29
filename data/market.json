@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-28T22:34:18.071912+00:00",
+  "updated_at": "2026-12-29T07:23:38.948761+00:00",
   "forum": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-  "topic_count": 0,
-  "cached_topics": 4487,
-  "parsed_topics": 4487,
-  "completed_topics": 4088,
-  "parsed_this_run": 12,
-  "sample_count": 429,
+  "topic_count": 130,
+  "cached_topics": 4616,
+  "parsed_topics": 4616,
+  "completed_topics": 4229,
+  "parsed_this_run": 142,
+  "sample_count": 426,
   "legacy_sample_count": 0,
   "market": [
     {
@@ -364,10 +364,10 @@
       "id": "Ohm",
       "label": "Ohm",
       "fair_fg": 230.0,
-      "iso_fg": 335.0,
+      "iso_fg": 350.0,
       "ft_fg": 225.0,
       "trade_fg": 210.0,
-      "samples": 33,
+      "samples": 32,
       "confidence": "high",
       "last_seen_at": "2026-12-06T00:17:30.840495+00:00",
       "sources": [
@@ -544,20 +544,6 @@
           "id": "Ohm",
           "label": "Ohm",
           "side": "iso",
-          "price_fg": 220.0,
-          "title": "Iso Ohm+vex",
-          "url": "https://forums.d2jsp.org/topic.php?t=110768594&f=123",
-          "observed_at": "2026-11-26T16:59:45.137590+00:00",
-          "topic_date": "2026-11-26",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/11/26 07:52"
-        },
-        {
-          "kind": "rune",
-          "id": "Ohm",
-          "label": "Ohm",
-          "side": "iso",
           "price_fg": 350.0,
           "title": "Iso Runes",
           "url": "https://forums.d2jsp.org/topic.php?t=110757829&f=123",
@@ -700,6 +686,20 @@
           "side": "iso",
           "price_fg": 450.0,
           "title": "Iso Ohm 5 Sox Cs Flail",
+          "url": "https://forums.d2jsp.org/topic.php?t=110701970&f=123",
+          "observed_at": "2026-11-20T02:28:28.723987+00:00",
+          "topic_date": "2026-11-19",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/19 15:04"
+        },
+        {
+          "kind": "rune",
+          "id": "Ohm",
+          "label": "Ohm",
+          "side": "trade",
+          "price_fg": 450.0,
+          "title": "Iso Ohm 5 Sox Cs Flail · T4T/sold signal",
           "url": "https://forums.d2jsp.org/topic.php?t=110701970&f=123",
           "observed_at": "2026-11-20T02:28:28.723987+00:00",
           "topic_date": "2026-11-19",
@@ -1762,10 +1762,10 @@
       "id": "Gul",
       "label": "Gul",
       "fair_fg": 60.0,
-      "iso_fg": 95.0,
+      "iso_fg": 120.0,
       "ft_fg": 110.0,
       "trade_fg": 27.5,
-      "samples": 26,
+      "samples": 25,
       "confidence": "high",
       "last_seen_at": "2026-12-08T04:28:13.849223+00:00",
       "sources": [
@@ -1852,20 +1852,6 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/26 17:25"
-        },
-        {
-          "kind": "rune",
-          "id": "Gul",
-          "label": "Gul",
-          "side": "iso",
-          "price_fg": 60.0,
-          "title": "Iso Ohm+vex",
-          "url": "https://forums.d2jsp.org/topic.php?t=110768594&f=123",
-          "observed_at": "2026-11-26T16:59:45.137590+00:00",
-          "topic_date": "2026-11-26",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/11/26 07:52"
         },
         {
           "kind": "rune",
@@ -2104,6 +2090,20 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/6 09:44"
+        },
+        {
+          "kind": "rune",
+          "id": "Gul",
+          "label": "Gul",
+          "side": "trade",
+          "price_fg": 22.5,
+          "title": "Mid-high Runes · T4T/sold signal",
+          "url": "https://forums.d2jsp.org/topic.php?t=110568145&f=123",
+          "observed_at": "2026-11-13T01:53:42.255198+00:00",
+          "topic_date": "2026-11-06",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/6 09:44"
         }
       ]
     },
@@ -2112,10 +2112,10 @@
       "id": "Vex",
       "label": "Vex",
       "fair_fg": 120.0,
-      "iso_fg": 210.0,
+      "iso_fg": 250.0,
       "ft_fg": 150.0,
       "trade_fg": 115.0,
-      "samples": 23,
+      "samples": 22,
       "confidence": "high",
       "last_seen_at": "2026-12-05T07:59:28.614839+00:00",
       "sources": [
@@ -2292,20 +2292,6 @@
           "id": "Vex",
           "label": "Vex",
           "side": "iso",
-          "price_fg": 120.0,
-          "title": "Iso Ohm+vex",
-          "url": "https://forums.d2jsp.org/topic.php?t=110768594&f=123",
-          "observed_at": "2026-11-26T16:59:45.137590+00:00",
-          "topic_date": "2026-11-26",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/11/26 07:52"
-        },
-        {
-          "kind": "rune",
-          "id": "Vex",
-          "label": "Vex",
-          "side": "iso",
           "price_fg": 650.0,
           "title": "Iso Phoenix Runes",
           "url": "https://forums.d2jsp.org/topic.php?t=110768542&f=123",
@@ -2454,6 +2440,20 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/6 09:44"
+        },
+        {
+          "kind": "rune",
+          "id": "Vex",
+          "label": "Vex",
+          "side": "unknown",
+          "price_fg": 30.0,
+          "title": "Ist Gul Vex Ohm",
+          "url": "https://forums.d2jsp.org/topic.php?t=110576894&f=123",
+          "observed_at": "2026-11-10T21:19:46.718877+00:00",
+          "topic_date": "2026-11-09",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/9 09:48"
         }
       ]
     },
@@ -6387,8 +6387,8 @@
   "price_parser": "season15-runes-c2-full-v5",
   "item_source_policy": "season15-items-static-catalog-v7-uber-keys",
   "item_catalog_count": 589,
-  "item_topic_count": 1,
-  "item_cached_topics": 1862,
+  "item_topic_count": 36,
+  "item_cached_topics": 1894,
   "item_parsed_topics": 21,
   "item_sample_count": 2
 }

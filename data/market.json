@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-29T07:23:38.948761+00:00",
+  "updated_at": "2026-12-29T17:31:20.313219+00:00",
   "forum": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-  "topic_count": 130,
-  "cached_topics": 4616,
-  "parsed_topics": 4616,
-  "completed_topics": 4229,
-  "parsed_this_run": 142,
-  "sample_count": 426,
+  "topic_count": 363,
+  "cached_topics": 4849,
+  "parsed_topics": 4847,
+  "completed_topics": 4472,
+  "parsed_this_run": 243,
+  "sample_count": 423,
   "legacy_sample_count": 0,
   "market": [
     {
@@ -367,7 +367,7 @@
       "iso_fg": 350.0,
       "ft_fg": 225.0,
       "trade_fg": 210.0,
-      "samples": 32,
+      "samples": 31,
       "confidence": "high",
       "last_seen_at": "2026-12-06T00:17:30.840495+00:00",
       "sources": [
@@ -572,20 +572,6 @@
           "id": "Ohm",
           "label": "Ohm",
           "side": "unknown",
-          "price_fg": 275.0,
-          "title": "Jah + Ohm",
-          "url": "https://forums.d2jsp.org/topic.php?t=110764669&f=123",
-          "observed_at": "2026-11-26T03:38:02.289688+00:00",
-          "topic_date": "2026-11-25",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/11/25 17:43"
-        },
-        {
-          "kind": "rune",
-          "id": "Ohm",
-          "label": "Ohm",
-          "side": "unknown",
           "price_fg": 500.0,
           "title": "Latent Crack Of Heavens Sunder Charm",
           "url": "https://forums.d2jsp.org/topic.php?t=110716867&f=123",
@@ -706,6 +692,20 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/19 15:04"
+        },
+        {
+          "kind": "rune",
+          "id": "Ohm",
+          "label": "Ohm",
+          "side": "iso",
+          "price_fg": 500.0,
+          "title": "Need Cta Or Base And Runes Amn+ral+mal+ist+ohm",
+          "url": "https://forums.d2jsp.org/topic.php?t=110695743&f=123",
+          "observed_at": "2026-11-20T02:25:36.639717+00:00",
+          "topic_date": "2026-11-19",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/19 05:29"
         }
       ]
     },
@@ -713,11 +713,11 @@
       "kind": "rune",
       "id": "Um",
       "label": "Um",
-      "fair_fg": 37.5,
+      "fair_fg": 40.0,
       "iso_fg": 37.5,
-      "ft_fg": 45.0,
+      "ft_fg": 55.0,
       "trade_fg": 20.0,
-      "samples": 32,
+      "samples": 31,
       "confidence": "high",
       "last_seen_at": "2026-12-06T00:15:07.500515+00:00",
       "sources": [
@@ -893,20 +893,6 @@
           "kind": "rune",
           "id": "Um",
           "label": "Um",
-          "side": "ft",
-          "price_fg": 35.0,
-          "title": "Mal + Um Rune Ft",
-          "url": "https://forums.d2jsp.org/topic.php?t=110758080&f=123",
-          "observed_at": "2026-11-26T03:37:52.528672+00:00",
-          "topic_date": "2026-11-24",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/11/24 21:16"
-        },
-        {
-          "kind": "rune",
-          "id": "Um",
-          "label": "Um",
           "side": "iso",
           "price_fg": 40.0,
           "title": "Iso List",
@@ -1056,6 +1042,20 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/19 14:07"
+        },
+        {
+          "kind": "rune",
+          "id": "Um",
+          "label": "Um",
+          "side": "iso",
+          "price_fg": 100.0,
+          "title": "Sum Nec Need List",
+          "url": "https://forums.d2jsp.org/topic.php?t=110695848&f=123",
+          "observed_at": "2026-11-20T02:23:08.974556+00:00",
+          "topic_date": "2026-11-19",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/19 05:43"
         }
       ]
     },
@@ -1065,9 +1065,9 @@
       "label": "Mal",
       "fair_fg": 45.0,
       "iso_fg": 55.0,
-      "ft_fg": 47.5,
+      "ft_fg": 50.0,
       "trade_fg": 32.5,
-      "samples": 35,
+      "samples": 34,
       "confidence": "high",
       "last_seen_at": "2026-12-08T04:27:52.600885+00:00",
       "sources": [
@@ -1395,15 +1395,15 @@
           "kind": "rune",
           "id": "Mal",
           "label": "Mal",
-          "side": "ft",
-          "price_fg": 45.0,
-          "title": "Mal + Um Rune Ft",
-          "url": "https://forums.d2jsp.org/topic.php?t=110758080&f=123",
-          "observed_at": "2026-11-26T03:37:52.528672+00:00",
-          "topic_date": "2026-11-24",
+          "side": "unknown",
+          "price_fg": 50.0,
+          "title": "Runes",
+          "url": "https://forums.d2jsp.org/topic.php?t=110765789&f=123",
+          "observed_at": "2026-11-26T03:37:05.220100+00:00",
+          "topic_date": "2026-11-25",
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/11/24 21:16"
+          "topic_time": "2026/11/25 20:47"
         }
       ]
     },
@@ -6387,8 +6387,8 @@
   "price_parser": "season15-runes-c2-full-v5",
   "item_source_policy": "season15-items-static-catalog-v7-uber-keys",
   "item_catalog_count": 589,
-  "item_topic_count": 36,
-  "item_cached_topics": 1894,
+  "item_topic_count": 315,
+  "item_cached_topics": 2154,
   "item_parsed_topics": 21,
   "item_sample_count": 2
 }

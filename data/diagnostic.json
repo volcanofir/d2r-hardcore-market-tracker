@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T17:16:22.107248+00:00",
+  "updated_at": "2026-12-30T23:53:25.802565+00:00",
   "forum_pages": [
     {
       "url": "https://forums.d2jsp.org/forum.php?f=123&c=2",
@@ -201,7 +201,7 @@
       "attempts": [
         {
           "url": "https://forums.d2jsp.org/forum.php?f=123&c=2&o=300",
-          "error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://forums.d2jsp.org/forum.php?f=123&c=2&o=300"
+          "error": "503 Server Error: Service Unavailable for url: https://r.jina.ai/https://forums.d2jsp.org/forum.php?f=123&c=2&o=300"
         },
         {
           "url": "https://forums.d2jsp.org/forum.php?c=2&f=123&o=300",
@@ -235,28 +235,28 @@
   "combined_samples": 728,
   "topic_errors": [
     {
-      "url": "https://forums.d2jsp.org/topic.php?t=110763896&f=123",
-      "title": "Iso Cta Runes",
-      "reason": "recheck",
-      "error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://forums.d2jsp.org/topic.php?t=110763896&f=123"
-    },
-    {
       "url": "https://forums.d2jsp.org/topic.php?t=110764243&f=123",
       "title": "Iso 1x Lem For 10fg",
       "reason": "recheck",
       "error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://forums.d2jsp.org/topic.php?t=110764243&f=123"
     },
     {
-      "url": "https://forums.d2jsp.org/topic.php?t=110765666&f=123",
-      "title": "Infinity Thresher (see Exact Listing)",
+      "url": "https://forums.d2jsp.org/topic.php?t=110763896&f=123",
+      "title": "Iso Cta Runes",
       "reason": "recheck",
-      "error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://forums.d2jsp.org/topic.php?t=110765666&f=123"
+      "error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://forums.d2jsp.org/topic.php?t=110763896&f=123"
     },
     {
       "url": "https://forums.d2jsp.org/topic.php?t=110764211&f=123",
       "title": "Fresh Lo",
       "reason": "recheck",
       "error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://forums.d2jsp.org/topic.php?t=110764211&f=123"
+    },
+    {
+      "url": "https://forums.d2jsp.org/topic.php?t=110765666&f=123",
+      "title": "Infinity Thresher (see Exact Listing)",
+      "reason": "recheck",
+      "error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://forums.d2jsp.org/topic.php?t=110765666&f=123"
     },
     {
       "url": "https://forums.d2jsp.org/topic.php?t=110764197&f=123",

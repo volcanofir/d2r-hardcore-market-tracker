@@ -1,86 +1,93 @@
 {
-  "updated_at": "2026-12-30T06:42:10.391110+00:00",
+  "updated_at": "2026-12-30T17:17:07.675888+00:00",
   "source_policy": "season15-items-static-catalog-v7-uber-keys",
   "catalog_items": 589,
   "forum_pages": [
     {
       "url": "https://forums.d2jsp.org/forum.php?f=123",
       "offset": 0,
-      "topics": 33,
-      "reader_bytes": 7937,
+      "topics": 0,
+      "reader_bytes": 0,
       "direct_bytes": 0,
-      "reader_error": null,
-      "direct_error": null
+      "reader_error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://forums.d2jsp.org/forum.php?f=123",
+      "direct_error": "403 Client Error: Forbidden for url: https://forums.d2jsp.org/forum.php?f=123"
     },
     {
       "url": "https://forums.d2jsp.org/forum.php?f=123&o=25",
       "offset": 25,
-      "topics": 35,
-      "reader_bytes": 11282,
+      "topics": 0,
+      "reader_bytes": 0,
       "direct_bytes": 0,
-      "reader_error": null,
-      "direct_error": null
+      "reader_error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://forums.d2jsp.org/forum.php?f=123&o=25",
+      "direct_error": "403 Client Error: Forbidden for url: https://forums.d2jsp.org/forum.php?f=123&o=25"
     },
     {
       "url": "https://forums.d2jsp.org/forum.php?f=123&o=50",
       "offset": 50,
-      "topics": 37,
-      "reader_bytes": 11350,
+      "topics": 0,
+      "reader_bytes": 0,
       "direct_bytes": 0,
-      "reader_error": null,
-      "direct_error": null
+      "reader_error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://forums.d2jsp.org/forum.php?f=123&o=50",
+      "direct_error": "403 Client Error: Forbidden for url: https://forums.d2jsp.org/forum.php?f=123&o=50"
     },
     {
       "url": "https://forums.d2jsp.org/forum.php?f=123&o=75",
       "offset": 75,
-      "topics": 30,
-      "reader_bytes": 10765,
+      "topics": 0,
+      "reader_bytes": 0,
       "direct_bytes": 0,
-      "reader_error": null,
-      "direct_error": null
+      "reader_error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://forums.d2jsp.org/forum.php?f=123&o=75",
+      "direct_error": "403 Client Error: Forbidden for url: https://forums.d2jsp.org/forum.php?f=123&o=75"
     },
     {
       "url": "https://forums.d2jsp.org/forum.php?f=123&o=100",
       "offset": 100,
-      "topics": 36,
-      "reader_bytes": 11364,
+      "topics": 0,
+      "reader_bytes": 0,
       "direct_bytes": 0,
-      "reader_error": null,
-      "direct_error": null
+      "reader_error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://forums.d2jsp.org/forum.php?f=123&o=100",
+      "direct_error": "403 Client Error: Forbidden for url: https://forums.d2jsp.org/forum.php?f=123&o=100"
     },
     {
       "url": "https://forums.d2jsp.org/forum.php?f=123&o=125",
       "offset": 125,
-      "topics": 41,
-      "reader_bytes": 11547,
+      "topics": 0,
+      "reader_bytes": 0,
       "direct_bytes": 0,
-      "reader_error": null,
-      "direct_error": null
+      "reader_error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://forums.d2jsp.org/forum.php?f=123&o=125",
+      "direct_error": "403 Client Error: Forbidden for url: https://forums.d2jsp.org/forum.php?f=123&o=125"
     },
     {
       "url": "https://forums.d2jsp.org/forum.php?f=123&o=150",
       "offset": 150,
-      "topics": 39,
-      "reader_bytes": 11582,
+      "topics": 0,
+      "reader_bytes": 0,
       "direct_bytes": 0,
-      "reader_error": null,
-      "direct_error": null
+      "reader_error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://forums.d2jsp.org/forum.php?f=123&o=150",
+      "direct_error": "403 Client Error: Forbidden for url: https://forums.d2jsp.org/forum.php?f=123&o=150"
     },
     {
       "url": "https://forums.d2jsp.org/forum.php?f=123&o=175",
       "offset": 175,
-      "topics": 28,
-      "reader_bytes": 10984,
+      "topics": 0,
+      "reader_bytes": 0,
       "direct_bytes": 0,
-      "reader_error": null,
-      "direct_error": null
+      "reader_error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://forums.d2jsp.org/forum.php?f=123&o=175",
+      "direct_error": "403 Client Error: Forbidden for url: https://forums.d2jsp.org/forum.php?f=123&o=175"
     }
   ],
-  "discovered_topics": 280,
+  "discovered_topics": 1,
   "cached_topics": 2371,
   "selected_topics": 1,
-  "parsed_this_run": 1,
+  "parsed_this_run": 0,
   "combined_samples": 3,
   "market_items": 2,
-  "topic_errors": []
+  "topic_errors": [
+    {
+      "url": "https://forums.d2jsp.org/topic.php?f=123&t=110372497&v=1",
+      "title": "Keys Ft",
+      "reason": "reparse",
+      "error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://forums.d2jsp.org/topic.php?f=123&t=110372497&v=1"
+    }
+  ]
 }

@@ -19283,8 +19283,8 @@
       "title": "Iso: Ber",
       "url": "https://forums.d2jsp.org/topic.php?t=110758660&f=123",
       "first_seen_at": "2026-11-25T08:41:43.365284+00:00",
-      "last_checked_at": "2026-11-25T08:42:57.567080+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-31T17:25:52.033024+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -19370,8 +19370,8 @@
       "title": "Iso 1x Um",
       "url": "https://forums.d2jsp.org/topic.php?t=110758417&f=123",
       "first_seen_at": "2026-11-25T08:41:43.365284+00:00",
-      "last_checked_at": "2026-11-25T08:43:03.254627+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-31T17:25:57.661414+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -19379,8 +19379,8 @@
       "title": "Iso 2 Sur Runes",
       "url": "https://forums.d2jsp.org/topic.php?t=110758412&f=123",
       "first_seen_at": "2026-11-25T08:41:43.365284+00:00",
-      "last_checked_at": "2026-11-25T08:43:08.912094+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-31T17:25:55.341615+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -19427,8 +19427,8 @@
       "title": "Iso: Lum",
       "url": "https://forums.d2jsp.org/topic.php?t=110758307&f=123",
       "first_seen_at": "2026-11-25T08:41:43.365284+00:00",
-      "last_checked_at": "2026-11-25T08:42:56.382838+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-31T17:25:50.700116+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -19609,24 +19609,10 @@
       "title": "1100fg 4 Ur Ber Rune",
       "url": "https://forums.d2jsp.org/topic.php?t=110765912&f=123",
       "first_seen_at": "2026-11-26T03:36:06.105268+00:00",
-      "last_checked_at": "2026-11-26T03:40:21.716523+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-31T17:25:45.564829+00:00",
+      "completed": true,
       "status": "parsed",
-      "samples": [
-        {
-          "kind": "rune",
-          "id": "Ber",
-          "label": "Ber",
-          "side": "ft",
-          "price_fg": 1100.0,
-          "title": "1100fg 4 Ur Ber Rune",
-          "url": "https://forums.d2jsp.org/topic.php?t=110765912&f=123",
-          "observed_at": "2026-11-26T03:40:21.716523+00:00",
-          "topic_date": "2026-11-25",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        }
-      ]
+      "samples": []
     },
     "https://forums.d2jsp.org/topic.php?t=110765904&f=123": {
       "title": "Unid Hoz Shako Gul Rune",
@@ -19704,31 +19690,17 @@
       "title": "= Buying Zod =",
       "url": "https://forums.d2jsp.org/topic.php?t=110765810&f=123",
       "first_seen_at": "2026-11-26T03:36:06.105268+00:00",
-      "last_checked_at": "2026-11-26T03:40:04.263520+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-31T17:25:30.123662+00:00",
+      "completed": true,
       "status": "parsed",
-      "samples": [
-        {
-          "kind": "rune",
-          "id": "Zod",
-          "label": "Zod",
-          "side": "iso",
-          "price_fg": 950.0,
-          "title": "= Buying Zod =",
-          "url": "https://forums.d2jsp.org/topic.php?t=110765810&f=123",
-          "observed_at": "2026-11-26T03:40:04.263520+00:00",
-          "topic_date": "2026-11-25",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        }
-      ]
+      "samples": []
     },
     "https://forums.d2jsp.org/topic.php?t=110765800&f=123": {
       "title": "Ber Ft",
       "url": "https://forums.d2jsp.org/topic.php?t=110765800&f=123",
       "first_seen_at": "2026-11-26T03:36:06.105268+00:00",
-      "last_checked_at": "2026-11-26T03:39:58.210663+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-31T17:25:29.114858+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -19879,8 +19851,8 @@
       "title": "Ber X 1",
       "url": "https://forums.d2jsp.org/topic.php?t=110765753&f=123",
       "first_seen_at": "2026-11-26T03:36:06.105268+00:00",
-      "last_checked_at": "2026-11-26T03:40:41.514603+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-31T17:25:24.518293+00:00",
+      "completed": true,
       "status": "parsed",
       "samples": []
     },
@@ -19983,24 +19955,10 @@
       "title": "2",
       "url": "https://forums.d2jsp.org/topic.php?t=110765535&f=123&o=10",
       "first_seen_at": "2026-11-26T03:36:06.105268+00:00",
-      "last_checked_at": "2026-11-26T03:40:11.008634+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-31T17:25:35.909964+00:00",
+      "completed": true,
       "status": "parsed",
-      "samples": [
-        {
-          "kind": "rune",
-          "id": "Eld",
-          "label": "Eld",
-          "side": "unknown",
-          "price_fg": 60.0,
-          "title": "2",
-          "url": "https://forums.d2jsp.org/topic.php?t=110765535&f=123&o=10",
-          "observed_at": "2026-11-26T03:40:11.008634+00:00",
-          "topic_date": "2026-11-25",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        }
-      ]
+      "samples": []
     },
     "https://forums.d2jsp.org/topic.php?t=110765478&f=123": {
       "title": "Wtb Ohm",
@@ -20648,24 +20606,10 @@
       "title": "Buy List",
       "url": "https://forums.d2jsp.org/topic.php?t=110758087&f=123",
       "first_seen_at": "2026-11-26T03:36:06.105268+00:00",
-      "last_checked_at": "2026-11-26T03:39:57.279937+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-31T17:25:23.102178+00:00",
+      "completed": true,
       "status": "parsed",
-      "samples": [
-        {
-          "kind": "rune",
-          "id": "Mal",
-          "label": "Mal",
-          "side": "unknown",
-          "price_fg": 40.0,
-          "title": "Buy List",
-          "url": "https://forums.d2jsp.org/topic.php?t=110758087&f=123",
-          "observed_at": "2026-11-26T03:39:57.279937+00:00",
-          "topic_date": "2026-11-24",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        }
-      ]
+      "samples": []
     },
     "https://forums.d2jsp.org/topic.php?t=110758087&f=123&o=10": {
       "title": "2",
@@ -20835,37 +20779,10 @@
       "title": "370 Fg For Mal Ist Ohm Obo",
       "url": "https://forums.d2jsp.org/topic.php?t=110757816&f=123",
       "first_seen_at": "2026-11-26T03:36:06.105268+00:00",
-      "last_checked_at": "2026-11-26T03:40:09.328895+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-31T17:25:34.873346+00:00",
+      "completed": true,
       "status": "parsed",
-      "samples": [
-        {
-          "kind": "rune",
-          "id": "Mal",
-          "label": "Mal",
-          "side": "ft",
-          "price_fg": 370.0,
-          "title": "370 Fg For Mal Ist Ohm Obo",
-          "url": "https://forums.d2jsp.org/topic.php?t=110757816&f=123",
-          "observed_at": "2026-11-26T03:40:09.328895+00:00",
-          "topic_date": "2026-11-24",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        },
-        {
-          "kind": "rune",
-          "id": "Mal",
-          "label": "Mal",
-          "side": "ft",
-          "price_fg": 40.0,
-          "title": "370 Fg For Mal Ist Ohm Obo",
-          "url": "https://forums.d2jsp.org/topic.php?t=110757816&f=123",
-          "observed_at": "2026-11-26T03:40:09.328895+00:00",
-          "topic_date": "2026-11-24",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        }
-      ]
+      "samples": []
     },
     "https://forums.d2jsp.org/topic.php?t=110757729&f=123": {
       "title": "Need 2x Hel Rune",
@@ -20880,24 +20797,10 @@
       "title": "1x Lo",
       "url": "https://forums.d2jsp.org/topic.php?t=110757658&f=123",
       "first_seen_at": "2026-11-26T03:36:06.105268+00:00",
-      "last_checked_at": "2026-11-26T03:40:16.469953+00:00",
-      "completed": false,
+      "last_checked_at": "2026-12-31T17:25:44.390408+00:00",
+      "completed": true,
       "status": "parsed",
-      "samples": [
-        {
-          "kind": "rune",
-          "id": "Lo",
-          "label": "Lo",
-          "side": "unknown",
-          "price_fg": 700.0,
-          "title": "1x Lo",
-          "url": "https://forums.d2jsp.org/topic.php?t=110757658&f=123",
-          "observed_at": "2026-11-26T03:40:16.469953+00:00",
-          "topic_date": "2026-11-24",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2"
-        }
-      ]
+      "samples": []
     },
     "https://forums.d2jsp.org/topic.php?t=110768872&f=123": {
       "title": "Lo",
@@ -53021,7 +52924,1782 @@
       "completed": true,
       "status": "parsed",
       "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963887&f=123": {
+      "title": "Bring My Items , Paying Fg",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963887&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:23:01.975618+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963859&f=123": {
+      "title": "Sur",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963859&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:16:35.762354+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963760&f=123": {
+      "title": "Lo Rune",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963760&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:18:42.277219+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963739&f=123": {
+      "title": "Vex",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963739&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:16:24.106921+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963734&f=123": {
+      "title": "Iso 4os Crystal Sword - 4.96 Fg",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963734&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:21:18.306559+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963732&f=123": {
+      "title": "Jah+ber Package",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963732&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:19:19.164441+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963729&f=123": {
+      "title": "Happy New Year - Rune Package",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963729&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:21:43.627168+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963697&f=123": {
+      "title": "O Measured Wrath",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963697&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:17:57.448265+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963693&f=123": {
+      "title": "Looking For Ohm Rune",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963693&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:18:40.748078+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963690&f=123": {
+      "title": "Iso Shaftstop Lem Ko",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963690&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:20:37.273563+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963688&f=123": {
+      "title": "Grief Pb",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963688&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:22:39.521466+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963629&f=123": {
+      "title": "Pul+per Amet",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963629&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:17:24.679280+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963557&f=123": {
+      "title": "~ Weapon Bases ~",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963557&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:16:18.386288+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963534&f=123": {
+      "title": "Cham",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963534&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:22:49.197150+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963433&f=123": {
+      "title": "Selling Jah Rune",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963433&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:16:50.191825+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963427&f=123": {
+      "title": "Fresh Drop Rune",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963427&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:22:27.143802+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963419&f=123": {
+      "title": "Ber = 650fg",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963419&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:23:37.619780+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963393&f=123": {
+      "title": "Cham Rune Vs 375fg",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963393&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:22:44.108863+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963383&f=123": {
+      "title": "Lem+ist+io Package Iso",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963383&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:19:03.048223+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963368&f=123": {
+      "title": "Iso Lo Rune",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963368&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:20:45.039531+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963333&f=123": {
+      "title": "Ist Ft",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963333&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:19:59.735242+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963332&f=123": {
+      "title": "Pul For Anni",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963332&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:17:25.832296+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963319&f=123": {
+      "title": "Ber Rune",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963319&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:23:29.579694+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963307&f=123": {
+      "title": "1x Jah 1050 Fg",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963307&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:25:12.145887+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963306&f=123": {
+      "title": "Ber--650",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963306&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:23:16.164258+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963244&f=123": {
+      "title": "Unid Grief Pb",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963244&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:16:26.395110+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963198&f=123": {
+      "title": "Iso: Spirit Runes + Hel",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963198&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:20:11.597416+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963184&f=123": {
+      "title": "Iso Um Runes",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963184&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:20:23.954728+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963152&f=123": {
+      "title": "Eth 5os Rune Master 267% Ed (3 Off Perf)",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963152&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:22:28.398502+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963132&f=123": {
+      "title": "Ft: Cheap Hrs",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963132&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:22:03.014848+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963115&f=123": {
+      "title": "Runes",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963115&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:16:56.894386+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963058&f=123": {
+      "title": "Ft Sur Rune",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963058&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:22:08.615276+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963051&f=123": {
+      "title": "Um Rune X2",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963051&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:16:27.506192+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110963015&f=123": {
+      "title": "Read",
+      "url": "https://forums.d2jsp.org/topic.php?t=110963015&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:17:19.321499+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110962976&f=123": {
+      "title": "Ber And Sur Ft",
+      "url": "https://forums.d2jsp.org/topic.php?t=110962976&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:23:32.876446+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110962926&f=123": {
+      "title": "Jah Rune",
+      "url": "https://forums.d2jsp.org/topic.php?t=110962926&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:19:21.497239+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110962894&f=123": {
+      "title": "Ber Rune",
+      "url": "https://forums.d2jsp.org/topic.php?t=110962894&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:23:30.623036+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110962875&f=123": {
+      "title": "Fresh Jah",
+      "url": "https://forums.d2jsp.org/topic.php?t=110962875&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:22:22.432086+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110962864&f=123": {
+      "title": "Rune Set - Chains Of Honor",
+      "url": "https://forums.d2jsp.org/topic.php?t=110962864&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:17:09.552969+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110962858&f=123": {
+      "title": "Jah Ber Stock",
+      "url": "https://forums.d2jsp.org/topic.php?t=110962858&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:19:43.161803+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110962844&f=123": {
+      "title": "Iso X1 Ko Rune, X1 Lem Rune, X1 Perfect Diamond",
+      "url": "https://forums.d2jsp.org/topic.php?t=110962844&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:20:17.571342+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110962830&f=123": {
+      "title": "== Item Bazaar - Gear Your Characters ==",
+      "url": "https://forums.d2jsp.org/topic.php?t=110962830&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:23:43.040739+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110962829&f=123": {
+      "title": "Rune Staff 6 Sox",
+      "url": "https://forums.d2jsp.org/topic.php?t=110962829&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:17:05.144846+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110962714&f=123": {
+      "title": "2x Jah",
+      "url": "https://forums.d2jsp.org/topic.php?t=110962714&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:24:17.110950+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110962639&f=123": {
+      "title": "Ft Ohm Rune",
+      "url": "https://forums.d2jsp.org/topic.php?t=110962639&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:22:16.563145+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110962598&f=123": {
+      "title": "3 X Ber + Jah",
+      "url": "https://forums.d2jsp.org/topic.php?t=110962598&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:24:02.978083+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110962567&f=123": {
+      "title": "Ber Wtb",
+      "url": "https://forums.d2jsp.org/topic.php?t=110962567&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:23:21.419958+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110962538&f=123": {
+      "title": "Need Ik Glov Belt Eth Insight",
+      "url": "https://forums.d2jsp.org/topic.php?t=110962538&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:18:16.031613+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110962538&f=123&o=10": {
+      "title": "2",
+      "url": "https://forums.d2jsp.org/topic.php?t=110962538&f=123&o=10",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:24:24.505093+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110962453&f=123": {
+      "title": "Gul + Pul + 70 Pgems Ft",
+      "url": "https://forums.d2jsp.org/topic.php?t=110962453&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:21:49.966205+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110962450&f=123": {
+      "title": "Iso Cheap Arach Belt",
+      "url": "https://forums.d2jsp.org/topic.php?t=110962450&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:21:20.858282+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110962436&f=123": {
+      "title": "Rune Jah",
+      "url": "https://forums.d2jsp.org/topic.php?t=110962436&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:17:13.873952+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110962429&f=123": {
+      "title": "need Some Rune",
+      "url": "https://forums.d2jsp.org/topic.php?t=110962429&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:16:18.794819+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110962429&f=123&o=10": {
+      "title": "2",
+      "url": "https://forums.d2jsp.org/topic.php?t=110962429&f=123&o=10",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:24:40.324653+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110962396&f=123": {
+      "title": "Big Shop - Rune/charm/bases/uniq/key/set/statuette",
+      "url": "https://forums.d2jsp.org/topic.php?t=110962396&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:23:10.337395+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110962353&f=123": {
+      "title": "Lo + 2x Ohm",
+      "url": "https://forums.d2jsp.org/topic.php?t=110962353&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:18:53.059331+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110962333&f=123": {
+      "title": "Little Need List",
+      "url": "https://forums.d2jsp.org/topic.php?t=110962333&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:18:58.298532+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110962333&f=123&o=10": {
+      "title": "2",
+      "url": "https://forums.d2jsp.org/topic.php?t=110962333&f=123&o=10",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:24:32.296511+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110962319&f=123": {
+      "title": "Selling Runes/torches",
+      "url": "https://forums.d2jsp.org/topic.php?t=110962319&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:16:41.597744+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110962262&f=123": {
+      "title": "Iso 2 Bk Ring+ Spirit Shield=122fg Um Mal",
+      "url": "https://forums.d2jsp.org/topic.php?t=110962262&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:21:26.220533+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110962227&f=123": {
+      "title": "O High Runes Pack",
+      "url": "https://forums.d2jsp.org/topic.php?t=110962227&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:18:04.165425+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110962167&f=123": {
+      "title": "2vex 110fg",
+      "url": "https://forums.d2jsp.org/topic.php?t=110962167&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:24:27.251606+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110962166&f=123": {
+      "title": "Ft Sur 360fg",
+      "url": "https://forums.d2jsp.org/topic.php?t=110962166&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:22:12.783341+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110962092&f=123": {
+      "title": "Iso Runes",
+      "url": "https://forums.d2jsp.org/topic.php?t=110962092&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:20:44.864619+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110962084&f=123": {
+      "title": "Vex",
+      "url": "https://forums.d2jsp.org/topic.php?t=110962084&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:16:25.182552+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110962015&f=123": {
+      "title": "Item Shop",
+      "url": "https://forums.d2jsp.org/topic.php?t=110962015&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:19:58.732568+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110961984&f=123": {
+      "title": "2x Um Runes",
+      "url": "https://forums.d2jsp.org/topic.php?t=110961984&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:24:15.304187+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110961948&f=123": {
+      "title": "Lil Shop",
+      "url": "https://forums.d2jsp.org/topic.php?t=110961948&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:19:06.213754+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110961933&f=123": {
+      "title": "Sur 340fg",
+      "url": "https://forums.d2jsp.org/topic.php?t=110961933&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:16:34.924265+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110961914&f=123": {
+      "title": "Buying Um Rune",
+      "url": "https://forums.d2jsp.org/topic.php?t=110961914&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:22:55.109410+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110961883&f=123": {
+      "title": "Sur Here",
+      "url": "https://forums.d2jsp.org/topic.php?t=110961883&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:16:28.612766+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110961823&f=123": {
+      "title": "20x Jah",
+      "url": "https://forums.d2jsp.org/topic.php?t=110961823&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:24:23.511405+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110961802&f=123": {
+      "title": "Corns Offer List",
+      "url": "https://forums.d2jsp.org/topic.php?t=110961802&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:22:34.189760+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110961758&f=123": {
+      "title": "Ohm / Cham",
+      "url": "https://forums.d2jsp.org/topic.php?t=110961758&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:17:37.758576+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110961729&f=123": {
+      "title": "5 Fg For Your Spirit Rune Set + Hel Rune",
+      "url": "https://forums.d2jsp.org/topic.php?t=110961729&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:24:02.164518+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110961726&f=123": {
+      "title": "Jah",
+      "url": "https://forums.d2jsp.org/topic.php?t=110961726&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:19:49.769297+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110961520&f=123": {
+      "title": "Iso Eth 4os White/gray Great Poleaxe",
+      "url": "https://forums.d2jsp.org/topic.php?t=110961520&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:21:11.951162+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110961499&f=123": {
+      "title": "Iso List",
+      "url": "https://forums.d2jsp.org/topic.php?t=110961499&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:21:00.781464+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110961499&f=123&o=10": {
+      "title": "2",
+      "url": "https://forums.d2jsp.org/topic.php?t=110961499&f=123&o=10",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:24:36.629485+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110961426&f=123": {
+      "title": "Gul = 35, Sur = 375",
+      "url": "https://forums.d2jsp.org/topic.php?t=110961426&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:21:44.704816+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110961425&f=123": {
+      "title": "Iso Lo Rune",
+      "url": "https://forums.d2jsp.org/topic.php?t=110961425&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:20:49.693197+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110961412&f=123": {
+      "title": "Jah Ohm",
+      "url": "https://forums.d2jsp.org/topic.php?t=110961412&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:19:37.831216+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110961379&f=123": {
+      "title": "Hc Left Overs",
+      "url": "https://forums.d2jsp.org/topic.php?t=110961379&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:21:42.565020+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110961338&f=123": {
+      "title": "Jah Ber Pack",
+      "url": "https://forums.d2jsp.org/topic.php?t=110961338&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:20:33.462000+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110961300&f=123": {
+      "title": "Ber",
+      "url": "https://forums.d2jsp.org/topic.php?t=110961300&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:23:38.617743+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110961287&f=123": {
+      "title": "Crafting Stuff",
+      "url": "https://forums.d2jsp.org/topic.php?t=110961287&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:22:33.157108+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110961278&f=123": {
+      "title": "= Iso Lo + Mal =",
+      "url": "https://forums.d2jsp.org/topic.php?t=110961278&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:23:48.533965+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110961272&f=123": {
+      "title": "Need Jah",
+      "url": "https://forums.d2jsp.org/topic.php?t=110961272&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:18:10.492639+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110961270&f=123": {
+      "title": "Iso Ohm Rune",
+      "url": "https://forums.d2jsp.org/topic.php?t=110961270&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:20:43.936028+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110961244&f=123": {
+      "title": "Wtb Lem 1",
+      "url": "https://forums.d2jsp.org/topic.php?t=110961244&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:16:21.423080+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110961231&f=123": {
+      "title": "Iso: A Few Runes",
+      "url": "https://forums.d2jsp.org/topic.php?t=110961231&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:20:12.645490+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110961224&f=123": {
+      "title": "Runes Ft",
+      "url": "https://forums.d2jsp.org/topic.php?t=110961224&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:16:55.911656+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110961192&f=123": {
+      "title": "30/-20 Meph Book Ft",
+      "url": "https://forums.d2jsp.org/topic.php?t=110961192&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:23:58.224431+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110961160&f=123": {
+      "title": "Wtb Jahand Ohm",
+      "url": "https://forums.d2jsp.org/topic.php?t=110961160&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:16:21.004364+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110961156&f=123": {
+      "title": "Iso Some Runes And Socketable Gear",
+      "url": "https://forums.d2jsp.org/topic.php?t=110961156&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:20:32.719979+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110961156&f=123&o=10": {
+      "title": "2",
+      "url": "https://forums.d2jsp.org/topic.php?t=110961156&f=123&o=10",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:24:41.156741+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110961110&f=123": {
+      "title": "Iso: Um Rune",
+      "url": "https://forums.d2jsp.org/topic.php?t=110961110&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:20:05.719958+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110961007&f=123": {
+      "title": "Iso List",
+      "url": "https://forums.d2jsp.org/topic.php?t=110961007&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:21:08.589045+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960994&f=123": {
+      "title": "1 Vex",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960994&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:25:18.713465+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960985&f=123": {
+      "title": "Iso List",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960985&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:21:05.592629+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960978&f=123": {
+      "title": "Sur",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960978&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:16:40.511004+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960959&f=123": {
+      "title": "Mal Ist Ohm",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960959&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:18:37.109929+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960947&f=123": {
+      "title": "Warlock Iso",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960947&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:16:24.259316+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960922&f=123": {
+      "title": "Jah,sur,veil Of Steel, Ars Diabolos, Tgod, Ss",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960922&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:19:17.371373+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960903&f=123": {
+      "title": "2x Um",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960903&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:24:12.223068+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960900&f=123": {
+      "title": "Mal Rune",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960900&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:18:30.169477+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960897&f=123": {
+      "title": "Ohm Rune",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960897&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:17:32.033093+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960880&f=123": {
+      "title": "Ohm",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960880&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:17:39.137488+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960861&f=123": {
+      "title": "Fresh Lo",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960861&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:22:17.624639+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960816&f=123": {
+      "title": "Jah Ber",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960816&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:19:48.636871+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960704&f=123": {
+      "title": "Selling Items With Bin Prices",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960704&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:16:59.853996+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960645&f=123": {
+      "title": "Cham Rune",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960645&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:22:50.890179+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960643&f=123": {
+      "title": "Iso Ko, Lem, Pdiamond",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960643&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:21:06.629193+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960606&f=123": {
+      "title": "Jah Rune Bin 1000",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960606&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:19:24.193811+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960554&f=123": {
+      "title": "Iso Vex",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960554&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:20:18.674241+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960536&f=123": {
+      "title": "Jah Rune",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960536&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:19:33.670054+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960411&f=123": {
+      "title": "Iso Spirit Rolls",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960411&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:20:31.693341+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960380&f=123": {
+      "title": "Iso 40 Hoto",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960380&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:21:29.635798+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960372&f=123": {
+      "title": "Botd Chronicle",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960372&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:23:09.314043+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960372&f=123&o=10": {
+      "title": "2",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960372&f=123&o=10",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:24:45.102064+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960338&f=123": {
+      "title": "100fg Pack",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960338&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:25:17.405638+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960323&f=123": {
+      "title": "Iso Lo Ber Jah",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960323&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:20:56.818627+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960270&f=123": {
+      "title": "Offer",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960270&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:17:45.844856+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960236&f=123": {
+      "title": "Need Jah Ber",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960236&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:18:09.265900+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960235&f=123": {
+      "title": "O Items",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960235&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:17:59.584835+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960228&f=123": {
+      "title": "Jah Rune Bin 1050 Obo",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960228&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:19:20.429133+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960207&f=123": {
+      "title": "The Freshest Sur 380fg",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960207&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:16:29.213620+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960201&f=123": {
+      "title": "Items Ft",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960201&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:19:55.620120+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960166&f=123": {
+      "title": "Iso Um",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960166&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:20:25.009898+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960154&f=123": {
+      "title": "Jah",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960154&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:19:50.773161+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960124&f=123": {
+      "title": "Gul",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960124&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:21:50.999008+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960103&f=123": {
+      "title": "N Deaths Web And Trangs Hat",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960103&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:18:23.464345+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960029&f=123": {
+      "title": "N Jah + Ber Rune",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960029&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:18:18.293203+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110960029&f=123&o=10": {
+      "title": "2",
+      "url": "https://forums.d2jsp.org/topic.php?t=110960029&f=123&o=10",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:24:42.362189+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110959986&f=123": {
+      "title": "Jah Rune",
+      "url": "https://forums.d2jsp.org/topic.php?t=110959986&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:19:29.653352+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110959961&f=123": {
+      "title": "Cheap Jah And Infi Tresher",
+      "url": "https://forums.d2jsp.org/topic.php?t=110959961&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:22:39.146245+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110959937&f=123": {
+      "title": "O Lo",
+      "url": "https://forums.d2jsp.org/topic.php?t=110959937&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:17:58.522097+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110959900&f=123": {
+      "title": "Jah Rune Bin 1200 Obo",
+      "url": "https://forums.d2jsp.org/topic.php?t=110959900&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:19:18.448527+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110959794&f=123": {
+      "title": "Low Shop With Bins",
+      "url": "https://forums.d2jsp.org/topic.php?t=110959794&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:18:35.450773+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110959646&f=123": {
+      "title": "N Ber 4s Scythe Griffons",
+      "url": "https://forums.d2jsp.org/topic.php?t=110959646&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:18:24.511581+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110959626&f=123": {
+      "title": "Offer Jah",
+      "url": "https://forums.d2jsp.org/topic.php?t=110959626&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:17:44.148804+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110959625&f=123": {
+      "title": "Buying Ohm Vex Mal Pul",
+      "url": "https://forums.d2jsp.org/topic.php?t=110959625&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:23:16.196059+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110959622&f=123": {
+      "title": "Ber Une",
+      "url": "https://forums.d2jsp.org/topic.php?t=110959622&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:23:21.507060+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110959589&f=123": {
+      "title": "Buying Vex And 2 Shako",
+      "url": "https://forums.d2jsp.org/topic.php?t=110959589&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:22:50.432084+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110959497&f=123": {
+      "title": "Jah Rune",
+      "url": "https://forums.d2jsp.org/topic.php?t=110959497&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:19:30.698075+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110959440&f=123": {
+      "title": "Sur",
+      "url": "https://forums.d2jsp.org/topic.php?t=110959440&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:16:47.943751+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110959346&f=123": {
+      "title": "Hc Runes Ft",
+      "url": "https://forums.d2jsp.org/topic.php?t=110959346&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:21:55.242295+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110959310&f=123": {
+      "title": "Wtb 8 Mal And 8 Ist",
+      "url": "https://forums.d2jsp.org/topic.php?t=110959310&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:16:22.812072+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110959271&f=123": {
+      "title": "Iso: Zod Rune",
+      "url": "https://forums.d2jsp.org/topic.php?t=110959271&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:20:04.705790+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110959257&f=123": {
+      "title": "Sur 370fg",
+      "url": "https://forums.d2jsp.org/topic.php?t=110959257&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:16:30.253246+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110959153&f=123": {
+      "title": "Hc Liquidation",
+      "url": "https://forums.d2jsp.org/topic.php?t=110959153&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:21:37.975786+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110959153&f=123&o=10": {
+      "title": "2",
+      "url": "https://forums.d2jsp.org/topic.php?t=110959153&f=123&o=10",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:24:54.015381+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110959136&f=123": {
+      "title": "Rune Jah",
+      "url": "https://forums.d2jsp.org/topic.php?t=110959136&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:17:14.703097+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110959075&f=123": {
+      "title": "Veil Of Steel 22 Pdr 31 Mr",
+      "url": "https://forums.d2jsp.org/topic.php?t=110959075&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:16:27.136329+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110958997&f=123": {
+      "title": "I O Read",
+      "url": "https://forums.d2jsp.org/topic.php?t=110958997&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:21:33.458592+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110958943&f=123": {
+      "title": "Read",
+      "url": "https://forums.d2jsp.org/topic.php?t=110958943&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": null,
+      "completed": false,
+      "status": "pending",
+      "samples": [],
+      "last_attempt_at": "2026-12-31T17:18:34.470260+00:00",
+      "last_error": "429 Too Many Requests (5/5)"
+    },
+    "https://forums.d2jsp.org/topic.php?t=110958878&f=123": {
+      "title": "Ohm Here",
+      "url": "https://forums.d2jsp.org/topic.php?t=110958878&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:17:33.169518+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110958847&f=123": {
+      "title": "Iso Black Cleft + Recipe + Um Rune",
+      "url": "https://forums.d2jsp.org/topic.php?t=110958847&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:21:17.321283+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110958836&f=123": {
+      "title": "Lmk Fair Price",
+      "url": "https://forums.d2jsp.org/topic.php?t=110958836&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:18:53.683266+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110958796&f=123": {
+      "title": "Iso 1 X Vex",
+      "url": "https://forums.d2jsp.org/topic.php?t=110958796&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:21:27.232483+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110958794&f=123": {
+      "title": "Ft: Sur Rune 375fg Bin",
+      "url": "https://forums.d2jsp.org/topic.php?t=110958794&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:22:02.052747+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110958783&f=123": {
+      "title": "Need Ber",
+      "url": "https://forums.d2jsp.org/topic.php?t=110958783&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:18:17.217582+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110958713&f=123": {
+      "title": "Vex",
+      "url": "https://forums.d2jsp.org/topic.php?t=110958713&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:16:25.270127+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110958662&f=123": {
+      "title": "Lo, +3 Wc Sticks, 2 X Vex, 1 X Gul",
+      "url": "https://forums.d2jsp.org/topic.php?t=110958662&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:18:48.601816+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110958654&f=123": {
+      "title": "Ft: Zod Ber Lo",
+      "url": "https://forums.d2jsp.org/topic.php?t=110958654&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:22:00.295470+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110958644&f=123": {
+      "title": "Sur 370",
+      "url": "https://forums.d2jsp.org/topic.php?t=110958644&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:16:31.056283+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110958638&f=123": {
+      "title": "Zod 700",
+      "url": "https://forums.d2jsp.org/topic.php?t=110958638&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:16:19.704289+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110958635&f=123": {
+      "title": "= All Must Go =",
+      "url": "https://forums.d2jsp.org/topic.php?t=110958635&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:23:51.638524+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110958635&f=123&o=10": {
+      "title": "2",
+      "url": "https://forums.d2jsp.org/topic.php?t=110958635&f=123&o=10",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:24:53.991439+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110958612&f=123": {
+      "title": "4 Ist",
+      "url": "https://forums.d2jsp.org/topic.php?t=110958612&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:23:57.168117+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110958453&f=123": {
+      "title": "Mal Ohm",
+      "url": "https://forums.d2jsp.org/topic.php?t=110958453&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:18:31.202250+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110958427&f=123": {
+      "title": "O Sur Rune",
+      "url": "https://forums.d2jsp.org/topic.php?t=110958427&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:17:52.229852+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110958414&f=123": {
+      "title": "Paying 150 Fgs For Gul + Ohm",
+      "url": "https://forums.d2jsp.org/topic.php?t=110958414&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:17:27.134090+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110958380&f=123": {
+      "title": "Jah For 1200fg",
+      "url": "https://forums.d2jsp.org/topic.php?t=110958380&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:19:39.020059+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110958319&f=123": {
+      "title": "O Zod For Fg",
+      "url": "https://forums.d2jsp.org/topic.php?t=110958319&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:17:51.079514+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110958231&f=123": {
+      "title": "Lo Rune",
+      "url": "https://forums.d2jsp.org/topic.php?t=110958231&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:18:47.727515+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110958212&f=123": {
+      "title": "Ft Runes Sur Lo Ohm Vex Gul",
+      "url": "https://forums.d2jsp.org/topic.php?t=110958212&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:22:13.811524+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110958116&f=123": {
+      "title": "Runes",
+      "url": "https://forums.d2jsp.org/topic.php?t=110958116&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:17:08.840710+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110958097&f=123": {
+      "title": "Ber Rune",
+      "url": "https://forums.d2jsp.org/topic.php?t=110958097&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:23:31.721415+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110957998&f=123": {
+      "title": "Latent Cold Script",
+      "url": "https://forums.d2jsp.org/topic.php?t=110957998&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:19:09.142215+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110957988&f=123": {
+      "title": "Sur Ft",
+      "url": "https://forums.d2jsp.org/topic.php?t=110957988&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:16:30.053896+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110957977&f=123": {
+      "title": "Zod",
+      "url": "https://forums.d2jsp.org/topic.php?t=110957977&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:16:19.823366+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110957976&f=123": {
+      "title": "Sell Runes Lo Ohm Cham",
+      "url": "https://forums.d2jsp.org/topic.php?t=110957976&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:16:51.363189+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110957956&f=123": {
+      "title": "Iso List Bo Barb And Necro Killed",
+      "url": "https://forums.d2jsp.org/topic.php?t=110957956&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:20:55.859626+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110957956&f=123&o=10": {
+      "title": "2",
+      "url": "https://forums.d2jsp.org/topic.php?t=110957956&f=123&o=10",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:24:55.038001+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110957956&f=123&o=20": {
+      "title": "3",
+      "url": "https://forums.d2jsp.org/topic.php?t=110957956&f=123&o=20",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:24:07.138503+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110957930&f=123": {
+      "title": "250 @ Lo",
+      "url": "https://forums.d2jsp.org/topic.php?t=110957930&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:24:18.192466+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110957894&f=123": {
+      "title": "Brg Ith",
+      "url": "https://forums.d2jsp.org/topic.php?t=110957894&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:23:04.271499+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110957885&f=123": {
+      "title": "Buying Ber N Lo",
+      "url": "https://forums.d2jsp.org/topic.php?t=110957885&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:23:00.438411+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110957873&f=123": {
+      "title": "Iso Lo",
+      "url": "https://forums.d2jsp.org/topic.php?t=110957873&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:20:50.694706+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110957817&f=123": {
+      "title": "Ber Rune N Fg",
+      "url": "https://forums.d2jsp.org/topic.php?t=110957817&f=123",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:23:46.508708+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110957172&f=123&o=10": {
+      "title": "2",
+      "url": "https://forums.d2jsp.org/topic.php?t=110957172&f=123&o=10",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:24:58.839683+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110955975&f=123&o=10": {
+      "title": "2",
+      "url": "https://forums.d2jsp.org/topic.php?t=110955975&f=123&o=10",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:25:47.662575+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110954217&f=123&o=10": {
+      "title": "2",
+      "url": "https://forums.d2jsp.org/topic.php?t=110954217&f=123&o=10",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:25:00.282917+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110953557&f=123&o=10": {
+      "title": "2",
+      "url": "https://forums.d2jsp.org/topic.php?t=110953557&f=123&o=10",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:25:05.679990+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110952216&f=123&o=10": {
+      "title": "2",
+      "url": "https://forums.d2jsp.org/topic.php?t=110952216&f=123&o=10",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:25:06.709529+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?t=110951574&f=123&o=10": {
+      "title": "2",
+      "url": "https://forums.d2jsp.org/topic.php?t=110951574&f=123&o=10",
+      "first_seen_at": "2026-12-31T17:15:40.316098+00:00",
+      "last_checked_at": "2026-12-31T17:25:11.130972+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": []
     }
   },
-  "updated_at": "2026-12-31T06:34:45.326721+00:00"
+  "updated_at": "2026-12-31T17:25:57.664174+00:00"
 }

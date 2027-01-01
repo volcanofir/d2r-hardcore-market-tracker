@@ -1,12 +1,12 @@
 {
-  "updated_at": "2027-01-01T17:33:52.463806+00:00",
+  "updated_at": "2027-01-01T23:55:34.792018+00:00",
   "forum": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-  "topic_count": 0,
-  "cached_topics": 5028,
-  "parsed_topics": 5028,
-  "completed_topics": 4729,
-  "parsed_this_run": 12,
-  "sample_count": 374,
+  "topic_count": 372,
+  "cached_topics": 5220,
+  "parsed_topics": 5218,
+  "completed_topics": 4931,
+  "parsed_this_run": 202,
+  "sample_count": 373,
   "legacy_sample_count": 0,
   "market": [
     {
@@ -2113,11 +2113,11 @@
       "kind": "rune",
       "id": "Ohm",
       "label": "Ohm",
-      "fair_fg": 230.0,
+      "fair_fg": 225.0,
       "iso_fg": 465.0,
-      "ft_fg": 230.0,
+      "ft_fg": 225.0,
       "trade_fg": 220.0,
-      "samples": 27,
+      "samples": 26,
       "confidence": "high",
       "last_seen_at": "2026-12-06T00:17:30.840495+00:00",
       "sources": [
@@ -2349,20 +2349,6 @@
           "kind": "rune",
           "id": "Ohm",
           "label": "Ohm",
-          "side": "ft",
-          "price_fg": 490.0,
-          "title": "Ohm 490fg",
-          "url": "https://forums.d2jsp.org/topic.php?t=110700347&f=123",
-          "observed_at": "2026-11-20T20:26:22.741077+00:00",
-          "topic_date": "2026-11-19",
-          "parser_v5": true,
-          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
-          "topic_time": "2026/11/19 13:04"
-        },
-        {
-          "kind": "rune",
-          "id": "Ohm",
-          "label": "Ohm",
           "side": "iso",
           "price_fg": 590.0,
           "title": "Wtb Hc Rune Ohm1 590fg",
@@ -2456,6 +2442,20 @@
           "parser_v5": true,
           "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
           "topic_time": "2026/11/19 12:33"
+        },
+        {
+          "kind": "rune",
+          "id": "Ohm",
+          "label": "Ohm",
+          "side": "unknown",
+          "price_fg": 450.0,
+          "title": "Runes & Items",
+          "url": "https://forums.d2jsp.org/topic.php?t=110701170&f=123",
+          "observed_at": "2026-11-20T02:23:41.923129+00:00",
+          "topic_date": "2026-11-19",
+          "parser_v5": true,
+          "rune_source": "https://forums.d2jsp.org/forum.php?f=123&c=2",
+          "topic_time": "2026/11/19 14:07"
         }
       ]
     },
@@ -6149,8 +6149,8 @@
   "price_parser": "season15-runes-c2-full-v5",
   "item_source_policy": "season15-items-static-catalog-v7-uber-keys",
   "item_catalog_count": 589,
-  "item_topic_count": 41,
-  "item_cached_topics": 2368,
+  "item_topic_count": 262,
+  "item_cached_topics": 2576,
   "item_parsed_topics": 21,
   "item_sample_count": 2
 }

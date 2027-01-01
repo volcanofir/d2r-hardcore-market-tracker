@@ -1,22 +1,22 @@
 {
-  "updated_at": "2027-01-01T17:33:52.476122+00:00",
+  "updated_at": "2027-01-01T23:55:34.794548+00:00",
   "source_policy": "season15-items-static-catalog-v7-uber-keys",
   "catalog_items": 589,
   "forum_pages": [
     {
       "url": "https://forums.d2jsp.org/forum.php?f=123",
       "offset": 0,
-      "topics": 0,
-      "reader_bytes": 1587,
+      "topics": 32,
+      "reader_bytes": 11050,
       "direct_bytes": 0,
       "reader_error": null,
-      "direct_error": "403 Client Error: Forbidden for url: https://forums.d2jsp.org/forum.php?f=123"
+      "direct_error": null
     },
     {
       "url": "https://forums.d2jsp.org/forum.php?f=123&o=25",
       "offset": 25,
-      "topics": 40,
-      "reader_bytes": 8400,
+      "topics": 37,
+      "reader_bytes": 8141,
       "direct_bytes": 0,
       "reader_error": null,
       "direct_error": null
@@ -24,60 +24,60 @@
     {
       "url": "https://forums.d2jsp.org/forum.php?f=123&o=50",
       "offset": 50,
-      "topics": 0,
-      "reader_bytes": 1602,
+      "topics": 33,
+      "reader_bytes": 10943,
       "direct_bytes": 0,
       "reader_error": null,
-      "direct_error": "403 Client Error: Forbidden for url: https://forums.d2jsp.org/forum.php?f=123&o=50"
+      "direct_error": null
     },
     {
       "url": "https://forums.d2jsp.org/forum.php?f=123&o=75",
       "offset": 75,
-      "topics": 0,
-      "reader_bytes": 1602,
+      "topics": 33,
+      "reader_bytes": 11124,
       "direct_bytes": 0,
       "reader_error": null,
-      "direct_error": "403 Client Error: Forbidden for url: https://forums.d2jsp.org/forum.php?f=123&o=75"
+      "direct_error": null
     },
     {
       "url": "https://forums.d2jsp.org/forum.php?f=123&o=100",
       "offset": 100,
-      "topics": 0,
-      "reader_bytes": 1605,
+      "topics": 33,
+      "reader_bytes": 11153,
       "direct_bytes": 0,
       "reader_error": null,
-      "direct_error": "403 Client Error: Forbidden for url: https://forums.d2jsp.org/forum.php?f=123&o=100"
+      "direct_error": null
     },
     {
       "url": "https://forums.d2jsp.org/forum.php?f=123&o=125",
       "offset": 125,
-      "topics": 0,
-      "reader_bytes": 1605,
+      "topics": 36,
+      "reader_bytes": 11336,
       "direct_bytes": 0,
       "reader_error": null,
-      "direct_error": "403 Client Error: Forbidden for url: https://forums.d2jsp.org/forum.php?f=123&o=125"
+      "direct_error": null
     },
     {
       "url": "https://forums.d2jsp.org/forum.php?f=123&o=150",
       "offset": 150,
-      "topics": 0,
-      "reader_bytes": 1605,
+      "topics": 29,
+      "reader_bytes": 10637,
       "direct_bytes": 0,
       "reader_error": null,
-      "direct_error": "403 Client Error: Forbidden for url: https://forums.d2jsp.org/forum.php?f=123&o=150"
+      "direct_error": null
     },
     {
       "url": "https://forums.d2jsp.org/forum.php?f=123&o=175",
       "offset": 175,
-      "topics": 0,
-      "reader_bytes": 1605,
+      "topics": 28,
+      "reader_bytes": 10704,
       "direct_bytes": 0,
       "reader_error": null,
-      "direct_error": "403 Client Error: Forbidden for url: https://forums.d2jsp.org/forum.php?f=123&o=175"
+      "direct_error": null
     }
   ],
-  "discovered_topics": 41,
-  "cached_topics": 2368,
+  "discovered_topics": 262,
+  "cached_topics": 2576,
   "selected_topics": 1,
   "parsed_this_run": 1,
   "combined_samples": 3,

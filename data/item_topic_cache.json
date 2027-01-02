@@ -2,17 +2,6 @@
   "version": 2,
   "source_policy": "season15-items-static-catalog-v7-uber-keys",
   "topics": {
-    "https://forums.d2jsp.org/topic.php?f=123&t=110372497&v=1": {
-      "title": "Keys Ft",
-      "url": "https://forums.d2jsp.org/topic.php?f=123&t=110372497&v=1",
-      "first_seen_at": "2026-12-03T02:30:38.815015+00:00",
-      "last_checked_at": "2027-01-01T23:55:34.779768+00:00",
-      "completed": true,
-      "status": "parsed",
-      "samples": [],
-      "topic_date": null,
-      "last_attempt_at": "2026-12-30T23:54:11.093721+00:00"
-    },
     "https://forums.d2jsp.org/topic.php?t=110835019&f=123": {
       "title": "Phoenix High Roll",
       "url": "https://forums.d2jsp.org/topic.php?t=110835019&f=123",
@@ -23248,7 +23237,17 @@
       "completed": false,
       "status": "pending",
       "samples": []
+    },
+    "https://forums.d2jsp.org/topic.php?f=123&t=110372497&v=1": {
+      "title": "Keys Ft",
+      "url": "https://forums.d2jsp.org/topic.php?f=123&t=110372497&v=1",
+      "first_seen_at": "2027-01-02T06:34:04.710052+00:00",
+      "last_checked_at": "2027-01-02T06:34:09.643001+00:00",
+      "completed": true,
+      "status": "parsed",
+      "samples": [],
+      "topic_date": null
     }
   },
-  "updated_at": "2027-01-01T23:55:34.780580+00:00"
+  "updated_at": "2027-01-02T06:34:09.644578+00:00"
 }
